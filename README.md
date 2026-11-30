@@ -2,9 +2,13 @@
 
 [![CI](https://github.com/hieudoanm/monkey/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/hieudoanm/monkey/actions/workflows/ci.yaml?branch=master) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+Topics: `garmin`, `connect-iq`, `monkey-c`, `cli`, `rust`, `vscode`, `zed`
+
 **The modern, Rust-powered developer toolchain for Garmin Connect IQ and Monkey C.**
 
 **Live demo:** <https://hieudoanm.github.io/monkey/>
+
+![monkey — Monkey C toolchain](assets/branding/png/og.png)
 
 Monkey provides a fast, zero-dependency CLI plus editor extensions for Monkey C
 development:
@@ -118,3 +122,7 @@ cargo build --release -p monkey-cli
 ```
 
 See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for conventions.
+
+## License
+
+[MIT](LICENSE)
