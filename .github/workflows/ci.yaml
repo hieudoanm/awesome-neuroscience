@@ -294,7 +294,7 @@ jobs:
           git push origin :refs/tags/latest || true
 
       - name: Create or update latest release
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: latest
           name: "Monkey C (latest)"
