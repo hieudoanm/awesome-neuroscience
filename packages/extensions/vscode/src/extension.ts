@@ -1,6 +1,10 @@
 import * as vscode from 'vscode';
 import { LanguageClient } from 'vscode-languageclient/node';
-import { formatJungle, formatMonkeyC, type FormatOptions } from './format-monkeyc';
+import {
+  formatJungle,
+  formatMonkeyC,
+  type FormatOptions,
+} from './format-monkeyc';
 import { registerMonkeyCommands } from './commands';
 import { MonkeyLintProvider } from './lint-monkeyc';
 import { startLanguageClient } from './lsp-client';
@@ -11,14 +15,17 @@ function fullRange(document: vscode.TextDocument): vscode.Range {
   return new vscode.Range(0, 0, last.range.end.line, last.range.end.character);
 }
 
-function makeEdit(document: vscode.TextDocument, formatted: string): vscode.TextEdit[] {
+function makeEdit(
+  document: vscode.TextDocument,
+  formatted: string
+): vscode.TextEdit[] {
   if (formatted === document.getText()) return [];
   return [vscode.TextEdit.replace(fullRange(document), formatted)];
 }
 
 function formattingOptions(
   options: vscode.FormattingOptions,
-  document: vscode.TextDocument,
+  document: vscode.TextDocument
 ): FormatOptions {
   return {
     insertSpaces: options.insertSpaces,
@@ -39,7 +46,11 @@ export function activate(context: vscode.ExtensionContext): void {
     .get<boolean>('lintEnabled', true);
 
   const ensureClient = async (): Promise<void> => {
-    if (vscode.workspace.getConfiguration('monkeyC').get<boolean>('lspEnabled', true) === false) {
+    if (
+      vscode.workspace
+        .getConfiguration('monkeyC')
+        .get<boolean>('lspEnabled', true) === false
+    ) {
       if (useLintFallback && !lintProvider) {
         lintProvider = new MonkeyLintProvider();
         context.subscriptions.push(lintProvider);
@@ -66,35 +77,47 @@ export function activate(context: vscode.ExtensionContext): void {
       const old = client;
       client = null;
       void old?.stop().then(() => ensureClient());
-    }),
+    })
   );
 
   const monkeyc = vscode.languages.registerDocumentFormattingEditProvider(
     { language: 'monkeyc', scheme: 'file' },
     {
       provideDocumentFormattingEdits(document, options) {
-        const formatted = formatMonkeyC(document.getText(), formattingOptions(options, document));
+        const formatted = formatMonkeyC(
+          document.getText(),
+          formattingOptions(options, document)
+        );
         return makeEdit(document, formatted);
       },
-    },
+    }
   );
 
   const jungle = vscode.languages.registerDocumentFormattingEditProvider(
     { language: 'jungle', scheme: 'file' },
     {
       provideDocumentFormattingEdits(document, options) {
-        const formatted = formatJungle(document.getText(), formattingOptions(options, document));
+        const formatted = formatJungle(
+          document.getText(),
+          formattingOptions(options, document)
+        );
         return makeEdit(document, formatted);
       },
-    },
+    }
   );
 
-  const formatCommand = vscode.commands.registerCommand('monkeyc.formatDocument', async () => {
-    await vscode.commands.executeCommand('editor.action.formatDocument');
-  });
-  const previewCommand = vscode.commands.registerCommand('monkeyc.runtimePreview', async () => {
-    await runtimePreview(context);
-  });
+  const formatCommand = vscode.commands.registerCommand(
+    'monkeyc.formatDocument',
+    async () => {
+      await vscode.commands.executeCommand('editor.action.formatDocument');
+    }
+  );
+  const previewCommand = vscode.commands.registerCommand(
+    'monkeyc.runtimePreview',
+    async () => {
+      await runtimePreview(context);
+    }
+  );
 
   registerMonkeyCommands(context);
 

@@ -16,7 +16,11 @@ const COMMANDS: MonkeyCommand[] = [
   { id: 'monkeyc.export', title: 'Export .iq', args: ['export'] },
   { id: 'monkeyc.debug', title: 'Debug (Monkeybrains)', args: ['debug'] },
   { id: 'monkeyc.clean', title: 'Clean Build Output', args: ['clean'] },
-  { id: 'monkeyc.projectInfo', title: 'Project Info', args: ['project', 'info'] },
+  {
+    id: 'monkeyc.projectInfo',
+    title: 'Project Info',
+    args: ['project', 'info'],
+  },
   { id: 'monkeyc.doctor', title: 'Doctor (SDK/Key Check)', args: ['doctor'] },
 ];
 
@@ -28,7 +32,10 @@ function channel(): vscode.OutputChannel {
 }
 
 function cliPath(): string {
-  return vscode.workspace.getConfiguration('monkeyC').get<string>('cliPath') || 'monkey';
+  return (
+    vscode.workspace.getConfiguration('monkeyC').get<string>('cliPath') ||
+    'monkey'
+  );
 }
 
 /// Nearest directory containing monkey.jungle + manifest.xml from the active
@@ -60,7 +67,7 @@ async function execMonkey(spec: MonkeyCommand): Promise<void> {
   const dir = projectDir();
   if (!dir) {
     vscode.window.showErrorMessage(
-      'No workspace folder or Connect IQ package found (needs monkey.jungle and manifest.xml).',
+      'No workspace folder or Connect IQ package found (needs monkey.jungle and manifest.xml).'
     );
     return;
   }
@@ -73,24 +80,26 @@ async function execMonkey(spec: MonkeyCommand): Promise<void> {
         title: `Monkey C: ${spec.title}`,
         cancellable: false,
       },
-      () => run([...spec.args, dir], dir),
+      () => run([...spec.args, dir], dir)
     );
     if (code !== 0) {
       vscode.window.showErrorMessage(
-        `Monkey C: ${spec.title} failed (exit ${code}) — see the Monkey output channel.`,
+        `Monkey C: ${spec.title} failed (exit ${code}) — see the Monkey output channel.`
       );
     }
   } catch (e) {
     const message = e instanceof Error ? e.message : String(e);
     out.appendLine(e instanceof Error ? e.stack || e.message : String(e));
     vscode.window.showErrorMessage(
-      `Monkey C: ${spec.title} failed: ${message}. Is the 'monkey' CLI on PATH?`,
+      `Monkey C: ${spec.title} failed: ${message}. Is the 'monkey' CLI on PATH?`
     );
   }
 }
 
 export function registerMonkeyCommands(context: vscode.ExtensionContext): void {
   for (const spec of COMMANDS) {
-    context.subscriptions.push(vscode.commands.registerCommand(spec.id, () => execMonkey(spec)));
+    context.subscriptions.push(
+      vscode.commands.registerCommand(spec.id, () => execMonkey(spec))
+    );
   }
 }

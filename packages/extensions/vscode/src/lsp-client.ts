@@ -10,9 +10,11 @@ import { LanguageClient, TransportKind } from 'vscode-languageclient/node';
  * (caller should fall back to the lint provider).
  */
 export async function startLanguageClient(
-  context: vscode.ExtensionContext,
+  context: vscode.ExtensionContext
 ): Promise<LanguageClient | null> {
-  const cliPath = vscode.workspace.getConfiguration('monkeyC').get<string>('cliPath', 'monkey');
+  const cliPath = vscode.workspace
+    .getConfiguration('monkeyC')
+    .get<string>('cliPath', 'monkey');
 
   const client = new LanguageClient(
     'monkeyc',
@@ -36,7 +38,7 @@ export async function startLanguageClient(
       synchronize: {
         configurationSection: 'monkeyC',
       },
-    },
+    }
   );
 
   try {

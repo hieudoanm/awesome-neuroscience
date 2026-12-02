@@ -30,7 +30,9 @@ describe('parseFindings', () => {
   });
 
   it('drops entries without a message', () => {
-    expect(parseFindings('[{"code":"x"},{"message":"ok","code":"y"}]')).toHaveLength(1);
+    expect(
+      parseFindings('[{"code":"x"},{"message":"ok","code":"y"}]')
+    ).toHaveLength(1);
   });
 });
 

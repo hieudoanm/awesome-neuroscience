@@ -90,17 +90,26 @@ function finalizeCodeSpacing(out: string): string {
   return out
     .replace(/\s+\./g, '.')
     .replace(/\.\s+/g, '.')
-    .replace(/([A-Za-z0-9_\])])\s*\(/g, (m, p1: string, offset: number, src: string) => {
-      const before = src.slice(0, offset + p1.length).match(/(\b[A-Za-z_]\w*)$/);
-      if (before && /^(if|for|while|switch|catch|function)$/.test(before[1])) return m;
-      return `${p1}(`;
-    })
+    .replace(
+      /([A-Za-z0-9_\])])\s*\(/g,
+      (m, p1: string, offset: number, src: string) => {
+        const before = src
+          .slice(0, offset + p1.length)
+          .match(/(\b[A-Za-z_]\w*)$/);
+        if (before && /^(if|for|while|switch|catch|function)$/.test(before[1]))
+          return m;
+        return `${p1}(`;
+      }
+    )
     .replace(/\b(if|for|while|switch|catch)\s*\(/g, '$1 (')
     .replace(/\)\s*\{/g, ') {')
-    .replace(/\b(class|enum|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g, '$1 $2 {')
+    .replace(
+      /\b(class|enum|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g,
+      '$1 $2 {'
+    )
     .replace(
       /\b(class|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s+extends\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g,
-      '$1 $2 extends $3 {',
+      '$1 $2 extends $3 {'
     )
     .replace(/\belse\s*\{/g, 'else {')
     .replace(/\btry\s*\{/g, 'try {')
@@ -306,8 +315,12 @@ function splitStatements(trimmed: string): string[] {
   return parts;
 }
 
-export function formatMonkeyC(text: string, options: FormatOptions = {}): string {
-  const indentUnit = options.insertSpaces === false ? '\t' : ' '.repeat(options.tabSize || 2);
+export function formatMonkeyC(
+  text: string,
+  options: FormatOptions = {}
+): string {
+  const indentUnit =
+    options.insertSpaces === false ? '\t' : ' '.repeat(options.tabSize || 2);
   const newline = options.eol || '\n';
   const rawLines = text.replace(/\r\n?/g, '\n').split('\n');
   const lines: string[] = [];
@@ -339,19 +352,25 @@ export function formatMonkeyC(text: string, options: FormatOptions = {}): string
       const seg = part.trim();
       if (!seg) continue;
       if (seg === '}') indent = Math.max(0, indent - 1);
-      else if (/^(case\b|default\b)/.test(seg)) indent = Math.max(0, indent - 1);
+      else if (/^(case\b|default\b)/.test(seg))
+        indent = Math.max(0, indent - 1);
 
       const normalized = normalizeCodeSpacing(seg);
       const merged = lines.length ? lines[lines.length - 1] : '';
-      if (/^(else\b|catch\b|finally\b)/.test(normalized) && /^\s*\}\s*$/.test(merged)) {
+      if (
+        /^(else\b|catch\b|finally\b)/.test(normalized) &&
+        /^\s*\}\s*$/.test(merged)
+      ) {
         lines[lines.length - 1] = merged.replace(/\s*$/, '') + ' ' + normalized;
       } else {
         lines.push(indentUnit.repeat(indent) + normalized);
       }
 
       const masked = maskStringsAndComments(normalized);
-      indent += countChar(masked, '{') - (seg === '}' ? 0 : countChar(masked, '}'));
-      if (/^(case\b|default\b)/.test(seg) && normalized.includes(':')) indent += 1;
+      indent +=
+        countChar(masked, '{') - (seg === '}' ? 0 : countChar(masked, '}'));
+      if (/^(case\b|default\b)/.test(seg) && normalized.includes(':'))
+        indent += 1;
       if (indent < 0) indent = 0;
     }
   }
@@ -371,7 +390,10 @@ export function formatMonkeyC(text: string, options: FormatOptions = {}): string
   return compact.join(newline) + newline;
 }
 
-export function formatJungle(text: string, options: FormatOptions = {}): string {
+export function formatJungle(
+  text: string,
+  options: FormatOptions = {}
+): string {
   const newline = options.eol || '\n';
   const lines = text.replace(/\r\n?/g, '\n').split('\n');
   const out: string[] = [];
@@ -390,7 +412,9 @@ export function formatJungle(text: string, options: FormatOptions = {}): string 
       out.push(trimmed.replace(/[ \t]+/g, ' '));
       continue;
     }
-    out.push(`${trimmed.slice(0, eq).trim()} = ${trimmed.slice(eq + 1).trim()}`);
+    out.push(
+      `${trimmed.slice(0, eq).trim()} = ${trimmed.slice(eq + 1).trim()}`
+    );
   }
   while (out.length && out[out.length - 1] === '') out.pop();
   return out.join(newline) + newline;

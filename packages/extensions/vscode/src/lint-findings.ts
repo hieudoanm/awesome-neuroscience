@@ -29,7 +29,9 @@ export function parseFindings(json: string): MonkeyFinding[] {
     if (!Array.isArray(data)) return [];
     return data.filter(
       (d): d is MonkeyFinding =>
-        typeof d === 'object' && d !== null && typeof (d as MonkeyFinding).message === 'string',
+        typeof d === 'object' &&
+        d !== null &&
+        typeof (d as MonkeyFinding).message === 'string'
     );
   } catch {
     return [];
@@ -65,7 +67,8 @@ export function positionAtByte(src: string, byteOffset: number): Position {
     const code = src.charCodeAt(i);
     const isHigh = code >= 0xd800 && code <= 0xdbff;
     const chLen = isHigh && i + 1 < src.length ? 2 : 1;
-    const u8 = code === 10 ? 1 : code < 0x80 ? 1 : code < 0x800 ? 2 : isHigh ? 4 : 3;
+    const u8 =
+      code === 10 ? 1 : code < 0x80 ? 1 : code < 0x800 ? 2 : isHigh ? 4 : 3;
     if (code === 10) {
       // Newline: positions at or before it stay on the current line.
       if (target <= consumed) break;

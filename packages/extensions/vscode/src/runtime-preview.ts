@@ -19,12 +19,15 @@ function exists(p: string): boolean {
 }
 
 export function findSdk(): string | null {
-  const configured = vscode.workspace.getConfiguration('monkeyC').get<string>('sdkPath');
-  if (configured && exists(path.join(configured, 'bin', 'monkeyc'))) return configured;
+  const configured = vscode.workspace
+    .getConfiguration('monkeyC')
+    .get<string>('sdkPath');
+  if (configured && exists(path.join(configured, 'bin', 'monkeyc')))
+    return configured;
 
   const currentCfg = path.join(
     process.env.HOME || '',
-    'Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg',
+    'Library/Application Support/Garmin/ConnectIQ/current-sdk.cfg'
   );
   if (exists(currentCfg)) {
     const sdk = fs.readFileSync(currentCfg, 'utf8').trim();
@@ -33,7 +36,7 @@ export function findSdk(): string | null {
 
   const sdksDir = path.join(
     process.env.HOME || '',
-    'Library/Application Support/Garmin/ConnectIQ/Sdks',
+    'Library/Application Support/Garmin/ConnectIQ/Sdks'
   );
   if (exists(sdksDir)) {
     const entries = fs
@@ -62,12 +65,14 @@ export function findBuildable(startDir: string): Buildable | null {
 }
 
 function ensureKey(context: vscode.ExtensionContext): string {
-  const configured = vscode.workspace.getConfiguration('monkeyC').get<string>('developerKeyPath');
+  const configured = vscode.workspace
+    .getConfiguration('monkeyC')
+    .get<string>('developerKeyPath');
   if (configured && exists(configured)) return configured;
   const key = path.join(context.globalStorageUri.fsPath, 'developer_key.der');
   if (exists(key)) return key;
   throw new Error(
-    'No developer key found. Set monkeyC.developerKeyPath or generate one with the official Garmin Monkey C extension (Monkey C: Generate a Developer Key).',
+    'No developer key found. Set monkeyC.developerKeyPath or generate one with the official Garmin Monkey C extension (Monkey C: Generate a Developer Key).'
   );
 }
 
@@ -75,44 +80,55 @@ function run(
   cmd: string,
   args: string[],
   cwd: string,
-  output: vscode.OutputChannel,
+  output: vscode.OutputChannel
 ): Promise<void> {
   return new Promise((resolve, reject) => {
-    output.appendLine(`$ ${cmd} ${args.map((a) => (a.includes(' ') ? `"${a}"` : a)).join(' ')}`);
+    output.appendLine(
+      `$ ${cmd} ${args.map((a) => (a.includes(' ') ? `"${a}"` : a)).join(' ')}`
+    );
     const child = cp.spawn(cmd, args, { cwd, env: process.env });
-    child.stdout.on('data', (d: Buffer | string) => output.append(d.toString()));
-    child.stderr.on('data', (d: Buffer | string) => output.append(d.toString()));
+    child.stdout.on('data', (d: Buffer | string) =>
+      output.append(d.toString())
+    );
+    child.stderr.on('data', (d: Buffer | string) =>
+      output.append(d.toString())
+    );
     child.on('error', reject);
     child.on('close', (code) =>
-      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}`)),
+      code === 0
+        ? resolve()
+        : reject(new Error(`${path.basename(cmd)} exited with code ${code}`))
     );
   });
 }
 
-export async function runtimePreview(context: vscode.ExtensionContext): Promise<void> {
+export async function runtimePreview(
+  context: vscode.ExtensionContext
+): Promise<void> {
   const editor = vscode.window.activeTextEditor;
   if (!editor || editor.document.uri.scheme !== 'file') {
     vscode.window.showErrorMessage(
-      'Open a Monkey C or Jungle file in a buildable Connect IQ package to preview.',
+      'Open a Monkey C or Jungle file in a buildable Connect IQ package to preview.'
     );
     return;
   }
   const sdk = findSdk();
   if (!sdk) {
     vscode.window.showErrorMessage(
-      'Connect IQ SDK not found. Install the SDK or set monkeyC.sdkPath.',
+      'Connect IQ SDK not found. Install the SDK or set monkeyC.sdkPath.'
     );
     return;
   }
   const buildable = findBuildable(path.dirname(editor.document.uri.fsPath));
   if (!buildable) {
     vscode.window.showErrorMessage(
-      'No buildable Connect IQ package found (needs monkey.jungle and manifest.xml in the package directory).',
+      'No buildable Connect IQ package found (needs monkey.jungle and manifest.xml in the package directory).'
     );
     return;
   }
   const device =
-    vscode.workspace.getConfiguration('monkeyC').get<string>('previewDevice') || 'fr55';
+    vscode.workspace.getConfiguration('monkeyC').get<string>('previewDevice') ||
+    'fr55';
   let key: string;
   try {
     key = ensureKey(context);
@@ -147,21 +163,25 @@ export async function runtimePreview(context: vscode.ExtensionContext): Promise<
           monkeyc,
           ['-f', buildable.jungle, '-d', device, '-o', prg, '-y', key, '-w'],
           buildable.dir,
-          output,
+          output
         );
         progress.report({ message: 'Starting simulator...' });
         try {
-          cp.spawn(connectiq, [], { cwd: buildable.dir, detached: true, stdio: 'ignore' }).unref();
+          cp.spawn(connectiq, [], {
+            cwd: buildable.dir,
+            detached: true,
+            stdio: 'ignore',
+          }).unref();
         } catch {
           /* simulator may already be running */
         }
         await new Promise((r) => setTimeout(r, 2500));
         progress.report({ message: 'Launching app...' });
         await run(monkeydo, [prg, device], buildable.dir, output);
-      },
+      }
     );
     vscode.window.showInformationMessage(
-      `Monkey C preview launched: ${path.basename(buildable.dir)} (${device}).`,
+      `Monkey C preview launched: ${path.basename(buildable.dir)} (${device}).`
     );
   } catch (e) {
     const message = e instanceof Error ? e.message : String(e);

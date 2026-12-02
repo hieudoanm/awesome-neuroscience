@@ -1,6 +1,10 @@
 import * as vscode from 'vscode';
 import { spawn, type ChildProcess } from 'node:child_process';
-import { parseFindings, positionAtByte, type MonkeyFinding } from './lint-findings';
+import {
+  parseFindings,
+  positionAtByte,
+  type MonkeyFinding,
+} from './lint-findings';
 
 const COLLECTION = 'monkeyc';
 const DEBOUNCE_MS = 400;
@@ -19,18 +23,23 @@ function severityOf(s: string): vscode.DiagnosticSeverity {
 }
 
 /** Convert findings (computed against `src`) into VS Code diagnostics. */
-export function toDiagnostics(findings: MonkeyFinding[], src: string): vscode.Diagnostic[] {
+export function toDiagnostics(
+  findings: MonkeyFinding[],
+  src: string
+): vscode.Diagnostic[] {
   return findings.map((f) => {
     const line = Math.max(0, (f.line ?? 1) - 1);
     const col = Math.max(0, (f.column ?? 1) - 1);
-    const start = f.span ? positionAtByte(src, f.span.start) : { line, character: col };
+    const start = f.span
+      ? positionAtByte(src, f.span.start)
+      : { line, character: col };
     const end = f.span
       ? positionAtByte(src, f.span.end)
       : { line: start.line, character: start.character + 1 };
     const d = new vscode.Diagnostic(
       new vscode.Range(start.line, start.character, end.line, end.character),
       f.message,
-      severityOf(f.severity),
+      severityOf(f.severity)
     );
     d.code = f.code;
     d.source = 'monkey';
@@ -108,7 +117,8 @@ class LintServer {
 }
 
 export class MonkeyLintProvider implements vscode.Disposable {
-  private readonly collection = vscode.languages.createDiagnosticCollection(COLLECTION);
+  private readonly collection =
+    vscode.languages.createDiagnosticCollection(COLLECTION);
   private readonly timers = new Map<string, NodeJS.Timeout>();
   private readonly running = new Map<string, ChildProcess>();
   private server: LintServer | null = null;
@@ -118,12 +128,14 @@ export class MonkeyLintProvider implements vscode.Disposable {
   constructor() {
     this.subscriptions.push(
       vscode.workspace.onDidOpenTextDocument((d) => this.schedule(d)),
-      vscode.workspace.onDidChangeTextDocument((e) => this.schedule(e.document)),
+      vscode.workspace.onDidChangeTextDocument((e) =>
+        this.schedule(e.document)
+      ),
       vscode.workspace.onDidSaveTextDocument((d) => this.runNow(d)),
       vscode.workspace.onDidCloseTextDocument((d) => this.clear(d.uri)),
       vscode.workspace.onDidChangeConfiguration((e) => {
         if (e.affectsConfiguration('monkeyC')) this.refreshAll();
-      }),
+      })
     );
     for (const doc of vscode.workspace.textDocuments) this.schedule(doc);
   }
@@ -137,11 +149,15 @@ export class MonkeyLintProvider implements vscode.Disposable {
   }
 
   private enabled(): boolean {
-    return vscode.workspace.getConfiguration('monkeyC').get<boolean>('lintEnabled', true);
+    return vscode.workspace
+      .getConfiguration('monkeyC')
+      .get<boolean>('lintEnabled', true);
   }
 
   private cliPath(): string {
-    return vscode.workspace.getConfiguration('monkeyC').get<string>('cliPath', 'monkey');
+    return vscode.workspace
+      .getConfiguration('monkeyC')
+      .get<string>('cliPath', 'monkey');
   }
 
   /** Persistent lint server for the current cliPath (restarted on change). */
@@ -169,7 +185,7 @@ export class MonkeyLintProvider implements vscode.Disposable {
     if (existing) clearTimeout(existing);
     this.timers.set(
       key,
-      setTimeout(() => this.runNow(doc), DEBOUNCE_MS),
+      setTimeout(() => this.runNow(doc), DEBOUNCE_MS)
     );
   }
 
@@ -226,7 +242,7 @@ export class MonkeyLintProvider implements vscode.Disposable {
     key: string,
     label: string,
     src: string,
-    version: number,
+    version: number
   ): void {
     this.running.get(key)?.kill();
     let child: ChildProcess;
@@ -248,7 +264,7 @@ export class MonkeyLintProvider implements vscode.Disposable {
       const d = new vscode.Diagnostic(
         new vscode.Range(0, 0, 0, 1),
         `monkey lint unavailable: ${e.message}`,
-        vscode.DiagnosticSeverity.Warning,
+        vscode.DiagnosticSeverity.Warning
       );
       d.source = 'monkey';
       this.collection.set(doc.uri, [d]);
@@ -269,18 +285,24 @@ export class MonkeyLintProvider implements vscode.Disposable {
     src: string,
     version: number,
     out: string,
-    err: string,
+    err: string
   ): void {
     // Ignore results for stale document versions; a new run is scheduled.
-    const current = vscode.workspace.textDocuments.find((d) => d.uri.toString() === key);
+    const current = vscode.workspace.textDocuments.find(
+      (d) => d.uri.toString() === key
+    );
     if (!current || current.version !== version) return;
     const findings = parseFindings(out);
-    if (findings.length === 0 && err.trim() !== '' && !out.trim().startsWith('[')) {
+    if (
+      findings.length === 0 &&
+      err.trim() !== '' &&
+      !out.trim().startsWith('[')
+    ) {
       // CLI missing or crashed — show a hint once.
       const d = new vscode.Diagnostic(
         new vscode.Range(0, 0, 0, 1),
         `monkey lint unavailable: ${err.trim().split('\n')[0]}`,
-        vscode.DiagnosticSeverity.Warning,
+        vscode.DiagnosticSeverity.Warning
       );
       d.source = 'monkey';
       this.collection.set(doc.uri, [d]);
