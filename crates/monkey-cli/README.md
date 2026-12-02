@@ -7,8 +7,7 @@ over the `monkey-*` crates (`syntax`, `formatter`, `linter`, `parser`,
 ## Build
 
 ```bash
-cd crates
-cargo build --release        # binary: crates/target/release/monkey
+cargo build --release        # binary: target/release/monkey
 ```
 
 ## Commands
@@ -90,7 +89,7 @@ Paths may be files or directories; directories are searched recursively for
 ## Repo usage
 
 ```bash
-cd crates && cargo build --release
+cargo build --release
 ./target/release/monkey check ..    # lint + format-check the whole repo
 ./target/release/monkey format --write source/MyApp.mc
 ```

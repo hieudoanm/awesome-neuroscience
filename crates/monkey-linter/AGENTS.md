@@ -22,7 +22,6 @@ Diagnostic rules for Monkey C. Part of the `monkey-*` toolchain workspace.
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-linter
 cargo clippy -p monkey-linter
 ```

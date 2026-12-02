@@ -18,7 +18,6 @@ Lexer/token model for Monkey C. Part of the `monkey-*` toolchain workspace
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-syntax
 cargo clippy -p monkey-syntax
 ```

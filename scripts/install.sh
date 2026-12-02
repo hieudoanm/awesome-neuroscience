@@ -50,7 +50,7 @@ install_cli() {
     echo "Downloading ${asset}..."
     if ! curl -fsSL "${BASE_URL}/${asset}" -o "$TMP_DIR/monkey"; then
         echo "error: could not download ${BASE_URL}/${asset}" >&2
-        echo "hint: no prebuilt release yet — build locally: cd crates && cargo build --release" >&2
+        echo "hint: no prebuilt release yet — build locally: cargo build --release" >&2
         return 1
     fi
 

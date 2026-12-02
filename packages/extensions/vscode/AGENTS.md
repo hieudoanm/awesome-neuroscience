@@ -75,9 +75,9 @@ activation).
   Monkey C/Jungle cases (idempotency, comments, strings, braces/indentation,
   common control flow).
 - After formatter behavior changes, run extension tests and then run
-  `crates/target/release/monkey check ..` from the repo root if the change
-  affects `*.mc` formatting (the Rust formatter in `crates/` is the canonical
-  repo-wide formatter; keep it behaviorally aligned).
+  `target/release/monkey check ..` from the repo root if the change affects
+  `*.mc` formatting (the Rust formatter in `crates/` is the canonical repo-wide
+  formatter; keep it behaviorally aligned).
 - `tsconfig.json` currently uses CommonJS + `Node10` module resolution with
   `"ignoreDeprecations": "6.0"` for TS6 compatibility because the extension
   emits Node-consumed `out/*.js`. If migrating module settings, verify build

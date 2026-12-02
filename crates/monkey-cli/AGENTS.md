@@ -12,7 +12,7 @@ parsing is intentional — no clap).
   `monkey-mcp`/`monkey-lsp` crates (stdio servers; keep them dependency-light).
 - `build`/`run` (`src/build.rs`) orchestrate the official SDK exactly like the
   editor extensions: `monkeyc -f <jungle> -d <device> -o bin/<name>.prg -y
-  <key> -w`, then `connectiq` + `monkeydo <prg> <device>`. Device selection:
+<key> -w`, then `connectiq` + `monkeydo <prg> <device>`. Device selection:
   `--device` → `MONKEYC_DEVICE` → first manifest `<iq:product>`.
 - `format` default = stdout (rustfmt-style); `--check`/`--write`/`--stdin`
   are the only modes. Exit codes: 0 clean, 1 findings/diffs, 2 usage errors.
@@ -26,7 +26,6 @@ parsing is intentional — no clap).
 ## Validation
 
 ```bash
-cd crates
 cargo build --release -p monkey-cli
 cargo test --workspace
 ./target/release/monkey check ..   # repo root: must be clean

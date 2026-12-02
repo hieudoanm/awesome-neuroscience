@@ -33,7 +33,6 @@ Part of the `monkey-*` toolchain workspace.
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-lsp
 cargo clippy -p monkey-lsp
 ```

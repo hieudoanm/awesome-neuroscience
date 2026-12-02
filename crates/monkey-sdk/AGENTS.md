@@ -18,7 +18,6 @@ Garmin Connect IQ SDK, developer-key, and device discovery. Part of the
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-sdk
 cargo clippy -p monkey-sdk
 ./target/debug/monkey doctor   # smoke test against the local SDK

@@ -29,7 +29,6 @@ pnpm install        # workspace deps for extensions + landing
 ## Toolchain (`crates/`)
 
 ```bash
-cd crates
 cargo build --workspace
 cargo test --workspace
 ./target/release/monkey check ..   # lint + format-check the repo

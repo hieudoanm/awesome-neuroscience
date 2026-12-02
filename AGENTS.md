@@ -32,18 +32,18 @@ Garmin Connect IQ.
 - Keep changes focused and match existing project structure.
 - The `monkey` CLI, the VS Code formatter (`src/format-monkeyc.ts`), and the Zed formatter (`formatter/format-monkeyc.mjs`) must stay behaviorally aligned — the Rust formatter in `crates/` is canonical.
 - Do not commit secrets, developer keys, SDK credentials, or local machine paths as required defaults. Runtime preview must discover the SDK/key via settings, env vars, flags, and standard Garmin paths.
-- `crates/target/`, `packages/extensions/vscode/out/`, `packages/extensions/vscode/dist/`, `node_modules/`, `packages/landing/out/`, and generated artifacts should not be committed.
+- `target/`, `packages/extensions/vscode/out/`, `packages/extensions/vscode/dist/`, `node_modules/`, `packages/landing/out/`, and generated artifacts should not be committed.
 
 ## Commands
 
 ```bash
-cd crates && cargo build --release
+cargo build --release
 ./target/release/monkey check ..   # lint + format-check *.mc/*.jungle
 ./target/release/monkey format --write <paths>
 ```
 
 - `monkey check` must pass on the repo before considering edits complete.
-- Build: `cd crates && cargo build --workspace`; test: `cargo test --workspace`; binary at `crates/target/{debug,release}/monkey`.
+- Build: `cargo build --workspace`; test: `cargo test --workspace`; binary at `target/{debug,release}/monkey`.
 - The formatter is conservative (indentation/brace/common spacing). Review diffs after formatting.
 - The CLI has zero dependencies beyond the sibling crates; keep it that way.
 

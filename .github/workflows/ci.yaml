@@ -8,14 +8,14 @@ on:
     branches:
       - master
     paths:
-      - "crates/**"
-      - "packages/extensions/vscode/**"
-      - "packages/extensions/zed/**"
-      - "packages/extensions/jetbrains/**"
-      - "packages/landing/**"
-      - "packages/README.md"
-      - "scripts/**"
-      - ".github/workflows/ci.yaml"
+      - 'crates/**'
+      - 'packages/extensions/vscode/**'
+      - 'packages/extensions/zed/**'
+      - 'packages/extensions/jetbrains/**'
+      - 'packages/landing/**'
+      - 'packages/README.md'
+      - 'scripts/**'
+      - '.github/workflows/ci.yaml'
   workflow_dispatch:
 
 permissions:
@@ -68,10 +68,10 @@ jobs:
         run: pnpm run build
 
       - name: Build monkey toolchain
-        run: cargo build --release --manifest-path ../../../crates/Cargo.toml
+        run: cargo build --release --manifest-path ../../../Cargo.toml
 
       - name: Lint Monkey C sources
-        run: ../../../crates/target/release/monkey check ../../..
+        run: ../../../target/release/monkey check ../../..
 
       - name: Package extension
         run: pnpm exec vsce package --no-dependencies --out extension-vscode-monkey-c.vsix
@@ -170,17 +170,15 @@ jobs:
 
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2.9.3
-        with:
-          workspaces: crates
 
       - name: Check formatting
-        run: cargo fmt --manifest-path crates/Cargo.toml --all -- --check
+        run: cargo fmt --manifest-path Cargo.toml --all -- --check
 
       - name: Run clippy
-        run: cargo clippy --manifest-path crates/Cargo.toml --workspace --all-targets -- -D warnings
+        run: cargo clippy --manifest-path Cargo.toml --workspace --all-targets -- -D warnings
 
       - name: Run tests
-        run: cargo test --manifest-path crates/Cargo.toml --workspace
+        run: cargo test --manifest-path Cargo.toml --workspace
 
   cli-coverage:
     name: CLI - Coverage
@@ -194,8 +192,6 @@ jobs:
 
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2.9.3
-        with:
-          workspaces: crates
 
       - name: Install cargo-llvm-cov
         uses: taiki-e/install-action@cargo-llvm-cov
@@ -205,7 +201,7 @@ jobs:
       - name: Rust coverage
         run: |
           cargo llvm-cov \
-            --manifest-path crates/Cargo.toml \
+            --manifest-path Cargo.toml \
             --workspace \
             --tests \
             --fail-under-lines 50 \
@@ -244,20 +240,18 @@ jobs:
 
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2.9.3
-        with:
-          workspaces: crates
 
       - name: Build release binary
-        run: cargo build --release --manifest-path crates/Cargo.toml -p monkey-cli
+        run: cargo build --release --manifest-path Cargo.toml -p monkey-cli
 
       - name: Rename binary for release
         shell: bash
         run: |
           case "${{ matrix.os }}" in
-            ubuntu-latest) mv crates/target/release/monkey cli-monkey-x86_64-unknown-linux-gnu ;;
-            macos-latest) mv crates/target/release/monkey cli-monkey-aarch64-apple-darwin ;;
-            macos-15-intel) mv crates/target/release/monkey cli-monkey-x86_64-apple-darwin ;;
-            windows-latest) mv crates/target/release/monkey.exe cli-monkey-x86_64-pc-windows-msvc.exe ;;
+            ubuntu-latest) mv target/release/monkey cli-monkey-x86_64-unknown-linux-gnu ;;
+            macos-latest) mv target/release/monkey cli-monkey-aarch64-apple-darwin ;;
+            macos-15-intel) mv target/release/monkey cli-monkey-x86_64-apple-darwin ;;
+            windows-latest) mv target/release/monkey.exe cli-monkey-x86_64-pc-windows-msvc.exe ;;
           esac
 
       - name: Upload CLI binary
@@ -335,7 +329,7 @@ jobs:
         uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: latest
-          name: "Monkey C (latest)"
+          name: 'Monkey C (latest)'
           target_commitish: ${{ github.sha }}
           body_path: RELEASE.md
           files: dist/**

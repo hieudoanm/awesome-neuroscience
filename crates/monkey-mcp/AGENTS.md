@@ -22,7 +22,6 @@ stdio. Part of the `monkey-*` toolchain workspace.
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-mcp
 cargo clippy -p monkey-mcp
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' \

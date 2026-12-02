@@ -23,8 +23,7 @@ Recursive-descent parser and typed AST for Monkey C. Depends on
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-parser
 cargo clippy -p monkey-parser --all-targets -- -D warnings
-../crates/target/release/monkey parse --ast <file.mc>   # debug
+../target/release/monkey parse --ast <file.mc>   # debug
 ```

@@ -70,7 +70,7 @@ CLI on `PATH`.
 ### Build from source
 
 ```bash
-cd crates && cargo build --release   # binary: crates/target/release/monkey
+cargo build --release   # binary: target/release/monkey
 ```
 
 ### Documentation

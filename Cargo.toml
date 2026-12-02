@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/monkey-core",
+    "crates/monkey-syntax",
+    "crates/monkey-parser",
+    "crates/monkey-formatter",
+    "crates/monkey-linter",
+    "crates/monkey-project",
+    "crates/monkey-sdk",
+    "crates/monkey-mcp",
+    "crates/monkey-lsp",
+    "crates/monkey-cli",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/hieudoanm/monkey"

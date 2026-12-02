@@ -19,7 +19,6 @@ Connect IQ project model: `monkey.jungle` parsing, `manifest.xml` parsing
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-project
 cargo clippy -p monkey-project
 ```

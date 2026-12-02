@@ -17,8 +17,7 @@ Token-based formatter for Monkey C (`.mc`) and Jungle (`.jungle`).
 ## Validation
 
 ```bash
-cd crates
 cargo test -p monkey-formatter
 cargo build --release -p monkey-cli
-../crates/target/release/monkey format --check ../apps   # must be clean
+../target/release/monkey format --check ../apps   # must be clean
 ```
