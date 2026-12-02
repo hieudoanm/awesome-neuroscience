@@ -10,10 +10,10 @@ use std::path::{Path, PathBuf};
 use std::process::{Command, Output};
 
 fn monkey_bin() -> PathBuf {
-    let mut path = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
-    // Workspace target dir is `crates/target` (one level up from this crate).
-    path.push("../target/debug/monkey");
-    path
+    // `CARGO_BIN_EXE_<name>` is set by cargo for integration tests of the same
+    // package and points at the real binary regardless of the target dir —
+    // required because `cargo llvm-cov` builds into `target/llvm-cov-target`.
+    PathBuf::from(env!("CARGO_BIN_EXE_monkey"))
 }
 
 fn run(args: &[&str]) -> Output {
