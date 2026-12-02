@@ -182,6 +182,44 @@ jobs:
       - name: Run tests
         run: cargo test --manifest-path crates/Cargo.toml --workspace
 
+  cli-coverage:
+    name: CLI - Coverage
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache cargo
+        uses: Swatinem/rust-cache@v2.9.3
+        with:
+          workspaces: crates
+
+      - name: Install cargo-llvm-cov
+        uses: taiki-e/install-action@cargo-llvm-cov
+
+      # Interim gate: workspace line coverage is ~52% today (lsp/sdk crates
+      # drag the total down). Raise --fail-under-lines as coverage improves.
+      - name: Rust coverage
+        run: |
+          cargo llvm-cov \
+            --manifest-path crates/Cargo.toml \
+            --workspace \
+            --tests \
+            --fail-under-lines 50 \
+            --lcov --output-path lcov.info
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: test-coverage-rust
+          path: |
+            lcov.info
+          if-no-files-found: warn
+
   cli-build:
     name: CLI - Build (${{ matrix.os }})
     runs-on: ${{ matrix.os }}

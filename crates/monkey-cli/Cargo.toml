@@ -20,3 +20,6 @@ monkey-parser = { path = "../monkey-parser" }
 monkey-project = { path = "../monkey-project" }
 monkey-sdk = { path = "../monkey-sdk" }
 monkey-syntax = { path = "../monkey-syntax" }
+
+[dev-dependencies]
+tempfile = "=3.27.0"
