@@ -2,12 +2,12 @@
 
 Guidance for coding agents working in this repository.
 
-## Repository purpose
+## Overview
 
 Toolchain and editor extensions for **Monkey C / Jungle**, the languages of
 Garmin Connect IQ.
 
-## Layout
+## Structure
 
 - `crates/` — Rust workspace with the `monkey-*` toolchain (path dependencies only; `monkey-sdk`/`monkey-mcp`/`monkey-lsp` use `serde_json`):
   - `monkey-core` — shared `Span`, `SourceMap`, `Diagnostic`, terminal/JSON/SARIF renderers.
@@ -27,14 +27,14 @@ Garmin Connect IQ.
 - `scripts/` — repo-level helper scripts (`install.sh`, `install-local.sh`).
 - `.github/workflows/ci.yaml` — tests the toolchain and extensions; on `master`/`main` publishes the rolling `latest` release with `cli-monkey-*` CLI binaries, `extension-vscode-monkey-c.vsix`, and `extension-zed-monkey-c.tar.gz`.
 
-## Working conventions
+## Conventions
 
 - Keep changes focused and match existing project structure.
 - The `monkey` CLI, the VS Code formatter (`src/format-monkeyc.ts`), and the Zed formatter (`formatter/format-monkeyc.mjs`) must stay behaviorally aligned — the Rust formatter in `crates/` is canonical.
 - Do not commit secrets, developer keys, SDK credentials, or local machine paths as required defaults. Runtime preview must discover the SDK/key via settings, env vars, flags, and standard Garmin paths.
 - `crates/target/`, `packages/extensions/vscode/out/`, `packages/extensions/vscode/dist/`, `node_modules/`, `packages/landing/out/`, and generated artifacts should not be committed.
 
-## Monkey C toolchain (`crates/`)
+## Commands
 
 ```bash
 cd crates && cargo build --release
@@ -100,8 +100,13 @@ pnpm run build   # static export → out/
 - Update `README.md`, extension READMEs, or `packages/landing/docs/` when behavior/commands/structure change.
 - Keep `RELEASE.md` in sync with what the `latest` release actually ships.
 
-## Connect IQ SDK workflows
+## Connect IQ SDK
 
 - The Connect IQ SDK (`monkeyc`, `connectiq`, `monkeydo`) and a developer key are required to build/run PRGs or use editor runtime preview. Do not claim an app build/run succeeded unless you actually ran it in an environment with the required SDK/key.
 - Typical build: `monkeyc -f monkey.jungle -d <device> -o bin/<pkg>.prg -y <developer_key> -w` then `monkeydo bin/<pkg>.prg <device>`.
 - The default preview device is `fr55`; users override via `monkeyC.previewDevice`, `MONKEYC_DEVICE`, or the `--device` flag.
+
+## Validation
+
+`monkey check` must pass on the repo before considering edits complete;
+per-package checks in each package's `AGENTS.md`.

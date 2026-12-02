@@ -10,5 +10,10 @@
   },
   "scripts": {
     "test": "node --test ."
+  },
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
   }
 }

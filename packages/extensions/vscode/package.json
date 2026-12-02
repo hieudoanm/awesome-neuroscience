@@ -4,7 +4,11 @@
   "description": "Monkey C and Jungle syntax highlighting, formatting, dark color theme, and file icons for Garmin Connect IQ.",
   "version": "0.0.1",
   "publisher": "hieudoanm",
-  "author": "hieudoanm",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
   "license": "MIT",
   "packageManager": "pnpm@12.25.1",
   "engines": {

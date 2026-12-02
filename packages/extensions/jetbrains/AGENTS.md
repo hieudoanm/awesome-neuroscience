@@ -3,7 +3,7 @@
 JetBrains IDE plugin (IntelliJ Platform, Kotlin) for Monkey C/Jungle support.
 Part of the `monkey-*` toolchain workspace.
 
-## Purpose
+## Overview
 
 - File types + syntax highlighting for Monkey C (`.mc`, `.mb`, `.mcgen`) and
   Jungle (`.jungle`).

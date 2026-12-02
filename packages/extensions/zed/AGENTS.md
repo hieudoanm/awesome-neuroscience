@@ -2,7 +2,7 @@
 
 Guidance for coding agents working in `packages/extensions/zed`.
 
-## Purpose
+## Overview
 
 Zed extension providing Monkey C/Jungle editor support for Connect IQ Monkey C/Jungle
 projects:
@@ -18,7 +18,7 @@ This is a declarative Zed extension: there is deliberately no `Cargo.toml` or
 Rust/WASM code. Zed extensions can provide languages, themes, and icon themes
 without custom Rust.
 
-## Source layout
+## Structure
 
 - `extension.toml` — extension metadata and grammar revisions.
 - `languages/monkeyc/` — language config, Tree-sitter queries, and tasks.
@@ -37,7 +37,7 @@ without custom Rust.
 - `icon_themes/monkey-c.json` — dark/light file icon mapping.
 - `icons/`, `samples/` — shared assets copied from the VS Code extension.
 
-## Tooling
+## Toolchain
 
 - Node.js 26+ (no npm dependencies).
 - Tree-sitter CLI `0.27.1` via `npx`.
@@ -65,7 +65,7 @@ npx --yes tree-sitter-cli@0.27.1 test
 Commit the generated `src/parser.c`, `src/grammar.json`, `src/node-types.json`,
 and `src/tree_sitter/*.h` files.
 
-## Implementation notes
+## Conventions
 
 - Zed uses Tree-sitter, not TextMate. Keep `highlights.scm` captures limited to
   documented Zed captures; dotted captures fall back to their parent style.
@@ -88,7 +88,7 @@ and `src/tree_sitter/*.h` files.
 - Keep the theme structurally complete (all style keys) rather than a partial
   theme so it works across Zed versions.
 
-## Validation checklist
+## Validation
 
 Before finishing extension changes:
 
