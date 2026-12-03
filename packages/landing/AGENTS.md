@@ -1,8 +1,8 @@
 # AGENTS.md — packages/landing
 
 Next.js 16 (App Router) static-export landing page + Tailwind CSS v4 + DaisyUI
-5, deployed to GitHub Pages at `https://hieudoanm.github.io/monkey/` (project site
-— `basePath: "/monkey"`, `assetPrefix` likewise in production).
+5, deployed to GitHub Pages at `https://hieudoanm.github.io/monkey/` (project
+site — `basePath: "/monkey"`, `assetPrefix` likewise in production).
 
 ## Commands
 
@@ -22,8 +22,8 @@ pnpm run lint
   `CTA`, `Footer`, `SectionHead`, `Terminal`). These files are **byte-identical
   across all `hieudoanm/*/packages/landing` repos** — do not fork them; pass
   content via props instead.
-- `src/app/globals.css` — Tailwind v4 imports + the custom DaisyUI `monkey` light
-  theme.
+- `src/app/globals.css` — Tailwind v4 imports + the custom DaisyUI `monkey`
+  light theme.
 - `public/` — `favicon.ico`, `favicon.svg`, `logo.*`, `og.png`, `robots.txt`,
   `sitemap.xml`, `humans.txt`, served under `/monkey/` in production.
 - `public/watchfaces/*.svg` — vendored copies of `assets/design/svg/*.svg` from
@@ -39,8 +39,8 @@ pnpm run lint
 - `basePath`/`assetPrefix` are `/monkey` in production builds; `next/link` and
   metadata get it automatically, raw `<img src>` paths must include it (see the
   `LOGO` constant in `layout.tsx`).
-- Theme is light-only via `data-theme="monkey"` on `<html>`; accent colours differ
-  per repo but every theme is light.
+- Themes are `monkey-light`/`monkey-dark` (dark default) via `data-theme` on
+  `<html>`; accent colours differ per repo
 - Fonts: Inter via `next/font`; mono stack for terminal/code only.
 - Design follows the "AI unslop" rules: no filler badges, monospace only for
   code/commands, real CLI output in demos.
