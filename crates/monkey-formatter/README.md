@@ -1,7 +1,7 @@
 # monkey-formatter
 
 Monkey C and Jungle source formatter — the Rust counterpart of
-`packages/extensions/vscode/src/format-monkeyc.ts`.
+`packages/extensions/editors/vscode/src/format-monkeyc.ts`.
 
 Zero dependencies beyond `monkey-syntax`.
 

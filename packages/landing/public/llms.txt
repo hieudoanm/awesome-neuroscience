@@ -8,10 +8,10 @@ This repository provides:
 - **`monkey` CLI** (`crates/`) — `format`, `lint`, `check`, and `tokens`
   subcommands for `.mc`/`.mb`/`.mcgen`/`.jungle` files, with prebuilt binaries
   for Linux, macOS, and Windows on the rolling `latest` GitHub release.
-- **VS Code extension** (`packages/extensions/vscode`) — syntax highlighting,
+- **VS Code extension** (`packages/extensions/editors/vscode`) — syntax highlighting,
   document formatting, dark theme, file icons, and Connect IQ simulator
   preview. Distributed as `extension-vscode-monkey-c.vsix`.
-- **Zed extension** (`packages/extensions/zed`) — Tree-sitter languages,
+- **Zed extension** (`packages/extensions/editors/zed`) — Tree-sitter languages,
   external formatter, theme/icons, and runtime-preview tasks. Installed as a
   dev extension; `extension-zed-monkey-c.zip` is a source snapshot.
 

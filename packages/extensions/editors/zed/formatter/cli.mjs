@@ -31,15 +31,17 @@ Environment:
 function parseArgs(argv) {
   /** @type {{ lang?: string, path?: string, tabSize: number, insertSpaces: boolean, eol?: string }} */
   const options = {
-    tabSize: Number.parseInt(process.env.MONKEYC_FORMAT_TAB_SIZE || '2', 10) || 2,
-    insertSpaces: !/^(1|true|yes)$/i.test(process.env.MONKEYC_FORMAT_TABS || ''),
+    tabSize:
+      Number.parseInt(process.env.MONKEYC_FORMAT_TAB_SIZE || '2', 10) || 2,
+    insertSpaces: !/^(1|true|yes)$/i.test(process.env.MONKEYC_FORMAT_TABS || '')
   };
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
-    const [name, inlineValue] = arg.startsWith('--') && arg.includes('=')
-      ? [arg.slice(0, arg.indexOf('=')), arg.slice(arg.indexOf('=') + 1)]
-      : [arg, undefined];
+    const [name, inlineValue] =
+      arg.startsWith('--') && arg.includes('=')
+        ? [arg.slice(0, arg.indexOf('=')), arg.slice(arg.indexOf('=') + 1)]
+        : [arg, undefined];
     const value = () => {
       if (inlineValue != null) return inlineValue;
       i += 1;
@@ -56,7 +58,8 @@ function parseArgs(argv) {
         break;
       case '--tab-size': {
         const tabSize = Number.parseInt(value(), 10);
-        if (!Number.isFinite(tabSize) || tabSize < 1) throw new Error('--tab-size must be a positive integer');
+        if (!Number.isFinite(tabSize) || tabSize < 1)
+          throw new Error('--tab-size must be a positive integer');
         options.tabSize = tabSize;
         break;
       }
@@ -68,7 +71,8 @@ function parseArgs(argv) {
         break;
       case '--eol': {
         const eol = value().toLowerCase();
-        if (eol !== 'lf' && eol !== 'crlf') throw new Error('--eol must be lf or crlf');
+        if (eol !== 'lf' && eol !== 'crlf')
+          throw new Error('--eol must be lf or crlf');
         options.eol = eol === 'crlf' ? '\r\n' : '\n';
         break;
       }
@@ -92,7 +96,8 @@ function parseArgs(argv) {
 function detectLanguage(options) {
   const requested = options.lang?.toLowerCase();
   if (requested) {
-    if (['monkeyc', 'monkey-c', 'mc', 'mb', 'mcgen'].includes(requested)) return 'monkeyc';
+    if (['monkeyc', 'monkey-c', 'mc', 'mb', 'mcgen'].includes(requested))
+      return 'monkeyc';
     if (['jungle', 'jungle-file'].includes(requested)) return 'jungle';
     throw new Error(`Unsupported language: ${options.lang}`);
   }
@@ -108,17 +113,20 @@ function main() {
   const formatOptions = {
     insertSpaces: options.insertSpaces,
     tabSize: options.tabSize,
-    eol: options.eol,
+    eol: options.eol
   };
-  const output = language === 'jungle'
-    ? formatJungle(input, formatOptions)
-    : formatMonkeyC(input, formatOptions);
+  const output =
+    language === 'jungle'
+      ? formatJungle(input, formatOptions)
+      : formatMonkeyC(input, formatOptions);
   process.stdout.write(output);
 }
 
 try {
   main();
 } catch (error) {
-  process.stderr.write(`monkey-c-format: ${error instanceof Error ? error.message : String(error)}\n`);
+  process.stderr.write(
+    `monkey-c-format: ${error instanceof Error ? error.message : String(error)}\n`
+  );
   process.exit(1);
 }

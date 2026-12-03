@@ -43,7 +43,7 @@ built with the `org.jetbrains.intellij.platform` Gradle plugin.
 ## Build & run
 
 ```bash
-cd packages/extensions/jetbrains
+cd packages/extensions/editors/jetbrains
 ./gradlew runIde    # launches a sandbox IDE with the plugin installed
 ./gradlew buildPlugin  # produces a distributable plugin zip
 ./gradlew test         # unit tests (lint JSON parsing, lexers)

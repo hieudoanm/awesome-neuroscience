@@ -74,7 +74,7 @@ Behavior:
 
 ### From source (development)
 
-1. Open `packages/extensions/vscode` in VS Code.
+1. Open `packages/extensions/editors/vscode` in VS Code.
 2. Press `F5` to launch the Extension Development Host.
 3. Open a `.mc` or `.jungle` file.
 4. Run **Format Document** or select **Preferences: Color Theme → Monkey C**.
@@ -82,7 +82,7 @@ Behavior:
 ### Packaged VSIX
 
 ```bash
-cd packages/extensions/vscode
+cd packages/extensions/editors/vscode
 npm install
 npx @vscode/vsce package --out dist/monkey-c.vsix
 code --install-extension dist/monkey-c.vsix --force
@@ -107,7 +107,7 @@ code --install-extension dist/monkey-c.vsix --force
 ## Layout
 
 ```text
-packages/extensions/vscode/
+packages/extensions/editors/vscode/
 ├── package.json
 ├── languages/
 │   ├── monkeyc/language-configuration.json
@@ -132,7 +132,7 @@ packages/extensions/vscode/
 ## Development checks
 
 ```bash
-cd packages/extensions/vscode
+cd packages/extensions/editors/vscode
 npm run test:format
 node -e "JSON.parse(require('fs').readFileSync('package.json','utf8')); console.log('ok')"
 node -e "JSON.parse(require('fs').readFileSync('syntaxes/jungle.tmLanguage.json','utf8')); console.log('ok')"

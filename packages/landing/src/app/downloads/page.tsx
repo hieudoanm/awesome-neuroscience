@@ -111,7 +111,7 @@ const EDITOR_EXT: Cell[] = [
     assets: [
       {
         // Versioned asset name — bump together with pluginVersion in
-        // packages/extensions/jetbrains/gradle.properties.
+        // packages/extensions/editors/jetbrains/gradle.properties.
         label: 'JetBrains (.zip)',
         href: `${RELEASES}/extension-jetbrains-monkey-c-0.0.1.zip`,
       },

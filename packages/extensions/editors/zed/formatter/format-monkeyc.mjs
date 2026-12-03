@@ -2,7 +2,7 @@
  * Lightweight Monkey C/Jungle formatter.
  * Conservative and not Garmin's official formatter.
  *
- * Ported from `packages/extensions/vscode/src/format-monkeyc.ts` so the VS Code and Zed
+ * Ported from `packages/extensions/editors/vscode/src/format-monkeyc.ts` so the VS Code and Zed
  * extensions share the same formatting behavior.
  */
 
@@ -109,16 +109,22 @@ function finalizeCodeSpacing(out) {
     .replace(/\s+\./g, '.')
     .replace(/\.\s+/g, '.')
     .replace(/([A-Za-z0-9_\])])\s*\(/g, (m, p1, offset, src) => {
-      const before = src.slice(0, offset + p1.length).match(/(\b[A-Za-z_]\w*)$/);
-      if (before && /^(if|for|while|switch|catch|function)$/.test(before[1])) return m;
+      const before = src
+        .slice(0, offset + p1.length)
+        .match(/(\b[A-Za-z_]\w*)$/);
+      if (before && /^(if|for|while|switch|catch|function)$/.test(before[1]))
+        return m;
       return `${p1}(`;
     })
     .replace(/\b(if|for|while|switch|catch)\s*\(/g, '$1 (')
     .replace(/\)\s*\{/g, ') {')
-    .replace(/\b(class|enum|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g, '$1 $2 {')
+    .replace(
+      /\b(class|enum|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g,
+      '$1 $2 {'
+    )
     .replace(
       /\b(class|module)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s+extends\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\s*\{/g,
-      '$1 $2 extends $3 {',
+      '$1 $2 extends $3 {'
     )
     .replace(/\belse\s*\{/g, 'else {')
     .replace(/\btry\s*\{/g, 'try {')
@@ -167,7 +173,12 @@ function normalizeCodeSpacing(line) {
         continue;
       }
       if (/\s/.test(ch)) {
-        if (out.length && !/[\s([{,;:]$/.test(out) && next && !/[\s)\]}.,;:]/.test(next))
+        if (
+          out.length &&
+          !/[\s([{,;:]$/.test(out) &&
+          next &&
+          !/[\s)\]}.,;:]/.test(next)
+        )
           out += ' ';
         i += 1;
         while (i < line.length && /\s/.test(line[i])) i += 1;
@@ -320,7 +331,8 @@ function splitStatements(trimmed) {
  * @returns {string}
  */
 export function formatMonkeyC(text, options = {}) {
-  const indentUnit = options.insertSpaces === false ? '\t' : ' '.repeat(options.tabSize || 2);
+  const indentUnit =
+    options.insertSpaces === false ? '\t' : ' '.repeat(options.tabSize || 2);
   const newline = options.eol || '\n';
   const rawLines = text.replace(/\r\n?/g, '\n').split('\n');
   /** @type {string[]} */
@@ -353,19 +365,25 @@ export function formatMonkeyC(text, options = {}) {
       const seg = part.trim();
       if (!seg) continue;
       if (seg === '}') indent = Math.max(0, indent - 1);
-      else if (/^(case\b|default\b)/.test(seg)) indent = Math.max(0, indent - 1);
+      else if (/^(case\b|default\b)/.test(seg))
+        indent = Math.max(0, indent - 1);
 
       const normalized = normalizeCodeSpacing(seg);
       const merged = lines.length ? lines[lines.length - 1] : '';
-      if (/^(else\b|catch\b|finally\b)/.test(normalized) && /^\s*\}\s*$/.test(merged)) {
+      if (
+        /^(else\b|catch\b|finally\b)/.test(normalized) &&
+        /^\s*\}\s*$/.test(merged)
+      ) {
         lines[lines.length - 1] = merged.replace(/\s*$/, '') + ' ' + normalized;
       } else {
         lines.push(indentUnit.repeat(indent) + normalized);
       }
 
       const masked = maskStringsAndComments(normalized);
-      indent += countChar(masked, '{') - (seg === '}' ? 0 : countChar(masked, '}'));
-      if (/^(case\b|default\b)/.test(seg) && normalized.includes(':')) indent += 1;
+      indent +=
+        countChar(masked, '{') - (seg === '}' ? 0 : countChar(masked, '}'));
+      if (/^(case\b|default\b)/.test(seg) && normalized.includes(':'))
+        indent += 1;
       if (indent < 0) indent = 0;
     }
   }
@@ -411,7 +429,9 @@ export function formatJungle(text, options = {}) {
       out.push(trimmed.replace(/[ \t]+/g, ' '));
       continue;
     }
-    out.push(`${trimmed.slice(0, eq).trim()} = ${trimmed.slice(eq + 1).trim()}`);
+    out.push(
+      `${trimmed.slice(0, eq).trim()} = ${trimmed.slice(eq + 1).trim()}`
+    );
   }
   while (out.length && out[out.length - 1] === '') out.pop();
   return out.join(newline) + newline;

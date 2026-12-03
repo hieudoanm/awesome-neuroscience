@@ -43,7 +43,7 @@ code --install-extension extension-vscode-monkey-c.vsix
 Or build from source:
 
 ```bash
-cd packages/extensions/vscode
+cd packages/extensions/editors/vscode
 pnpm install --frozen-lockfile
 pnpm exec vsce package --no-dependencies --out monkey-c.vsix
 ```
@@ -55,12 +55,12 @@ extension:
 
 ```bash
 git clone https://github.com/hieudoanm/monkey.git
-cd monkey/packages/extensions/zed
+cd monkey/packages/extensions/editors/zed
 ./scripts/install.sh   # symlink monkey-c-format / monkey-c-preview into ~/.local/bin
 ```
 
 Then in Zed: **Extensions → Install Dev Extension** and select
-`packages/extensions/zed`.
+`packages/extensions/editors/zed`.
 
 The `extension-zed-monkey-c.tar.gz` release asset is a source snapshot of the
 same directory if you prefer not to clone.

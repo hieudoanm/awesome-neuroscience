@@ -12,7 +12,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-EXT_DIR="$REPO_ROOT/packages/extensions/vscode"
+EXT_DIR="$REPO_ROOT/packages/extensions/editors/vscode"
 VSIX="$EXT_DIR/monkey-c.vsix"
 
 if ! command -v code >/dev/null 2>&1; then

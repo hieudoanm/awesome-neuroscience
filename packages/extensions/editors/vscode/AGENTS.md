@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for coding agents working in `packages/extensions/vscode`.
+Guidance for coding agents working in `packages/extensions/editors/vscode`.
 
 ## Overview
 
@@ -49,7 +49,7 @@ is not a replacement for Garmin's official Connect IQ SDK/toolchain workflows.
 
 ## Commands
 
-Run from `packages/extensions/vscode`:
+Run from `packages/extensions/editors/vscode`:
 
 ```bash
 pnpm install

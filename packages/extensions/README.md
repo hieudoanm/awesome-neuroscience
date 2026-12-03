@@ -2,7 +2,7 @@
 
 ## VS Code
 
-`packages/extensions/vscode` provides editor support for Connect IQ files:
+`packages/extensions/editors/vscode` provides editor support for Connect IQ files:
 
 - Monkey C (`.mc`, `.mb`, `.mcgen`) syntax highlighting, language config, icons, and breakpoints.
 - Jungle (`.jungle`) syntax highlighting and language config.
@@ -17,11 +17,11 @@
 It adapts editor-facing Jungle grammar/language patterns from the official
 `garmin.monkey-c` extension.
 
-See [`extensions/vscode/README.md`](vscode/README.md) for details and packaging instructions.
+See [`extensions/editors/vscode/README.md`](editors/vscode/README.md) for details and packaging instructions.
 
 ## Zed
 
-`packages/extensions/zed` provides the same editor-facing surface as the VS Code extension using Zed's Tree-sitter and task systems:
+`packages/extensions/editors/zed` provides the same editor-facing surface as the VS Code extension using Zed's Tree-sitter and task systems:
 
 - Monkey C (`.mc`, `.mb`, `.mcgen`) and Jungle (`.jungle`) tree-sitter languages with highlighting, brackets, indentation, folds, outline, and text objects.
 - External formatter (`monkey-c-format`) for Monkey C and Jungle.
@@ -36,11 +36,11 @@ Zed constraints and equivalents:
 - The proprietary Garmin language server/debugger is not available; the
   editor-independent `monkey lsp` is used instead.
 
-See [`extensions/zed/README.md`](zed/README.md) for installation, formatter settings, task usage, and the vendored Jungle grammar requirement.
+See [`extensions/editors/zed/README.md`](editors/zed/README.md) for installation, formatter settings, task usage, and the vendored Jungle grammar requirement.
 
 ## JetBrains
 
-`packages/extensions/jetbrains` is an IntelliJ Platform plugin (Kotlin) for
+`packages/extensions/editors/jetbrains` is an IntelliJ Platform plugin (Kotlin) for
 JetBrains IDEs 2024.3+:
 
 - Monkey C (`.mc`, `.mb`, `.mcgen`) and Jungle (`.jungle`) file types with
@@ -53,5 +53,5 @@ JetBrains IDEs 2024.3+:
 The platform LSP client API is not available in IntelliJ IDEA Community, so
 hover/completion/rename are not provided yet — diagnostics come from the CLI.
 
-See [`extensions/jetbrains/README.md`](jetbrains/README.md) for build/run
+See [`extensions/editors/jetbrains/README.md`](editors/jetbrains/README.md) for build/run
 instructions and known limitations.

@@ -20,9 +20,9 @@ Garmin Connect IQ.
   - `monkey-mcp` — MCP server (stdio JSON-RPC `2024-11-05`) exposing lint/parse/format/project/sdk/device tools.
   - `monkey-lsp` — minimal LSP server publishing lint diagnostics (full sync, UTF-16 positions).
   - `monkey-cli` — `monkey` binary: `format`, `lint`, `check`, `tokens`, `parse`, `doctor`, `sdk`, `device`, `project`, `build`, `run`, `mcp`, `lsp` subcommands.
-- `packages/extensions/vscode/` — VS Code extension for Monkey C/Jungle (TypeScript). Has its own `AGENTS.md` and README.
-- `packages/extensions/zed/` — Zed extension for Monkey C/Jungle (Tree-sitter, theme, icons, formatter CLI, runtime-preview task). Has its own `AGENTS.md` and README.
-- `packages/extensions/jetbrains/` — JetBrains IDE plugin (Kotlin/IntelliJ Platform): file types, highlighting, lint inspections, CLI actions. Has its own `AGENTS.md` and README.
+- `packages/extensions/editors/vscode/` — VS Code extension for Monkey C/Jungle (TypeScript). Has its own `AGENTS.md` and README.
+- `packages/extensions/editors/zed/` — Zed extension for Monkey C/Jungle (Tree-sitter, theme, icons, formatter CLI, runtime-preview task). Has its own `AGENTS.md` and README.
+- `packages/extensions/editors/jetbrains/` — JetBrains IDE plugin (Kotlin/IntelliJ Platform): file types, highlighting, lint inspections, CLI actions. Has its own `AGENTS.md` and README.
 - `packages/landing/` — Next.js static-export landing page deployed to GitHub Pages. Has its own `AGENTS.md`.
 - `scripts/` — repo-level helper scripts (`install.sh`, `install-local.sh`).
 - `.github/workflows/ci.yaml` — tests the toolchain and extensions; on `master`/`main` publishes the rolling `latest` release with `cli-monkey-*` CLI binaries, `extension-vscode-monkey-c.vsix`, and `extension-zed-monkey-c.tar.gz`.
@@ -32,7 +32,7 @@ Garmin Connect IQ.
 - Keep changes focused and match existing project structure.
 - The `monkey` CLI, the VS Code formatter (`src/format-monkeyc.ts`), and the Zed formatter (`formatter/format-monkeyc.mjs`) must stay behaviorally aligned — the Rust formatter in `crates/` is canonical.
 - Do not commit secrets, developer keys, SDK credentials, or local machine paths as required defaults. Runtime preview must discover the SDK/key via settings, env vars, flags, and standard Garmin paths.
-- `target/`, `packages/extensions/vscode/out/`, `packages/extensions/vscode/dist/`, `node_modules/`, `packages/landing/out/`, and generated artifacts should not be committed.
+- `target/`, `packages/extensions/editors/vscode/out/`, `packages/extensions/editors/vscode/dist/`, `node_modules/`, `packages/landing/out/`, and generated artifacts should not be committed.
 
 ## Commands
 
@@ -47,12 +47,12 @@ cargo build --release
 - The formatter is conservative (indentation/brace/common spacing). Review diffs after formatting.
 - The CLI has zero dependencies beyond the sibling crates; keep it that way.
 
-## VS Code extension (`packages/extensions/vscode`)
+## VS Code extension (`packages/extensions/editors/vscode`)
 
-Use pnpm in `packages/extensions/vscode`:
+Use pnpm in `packages/extensions/editors/vscode`:
 
 ```bash
-cd packages/extensions/vscode
+cd packages/extensions/editors/vscode
 pnpm install
 pnpm run format:check
 pnpm run lint
@@ -61,22 +61,22 @@ pnpm run test
 pnpm run build
 ```
 
-CI runs these checks for extension changes. See `packages/extensions/vscode/AGENTS.md` for TypeScript/tooling details.
+CI runs these checks for extension changes. See `packages/extensions/editors/vscode/AGENTS.md` for TypeScript/tooling details.
 
-## Zed extension (`packages/extensions/zed`)
+## Zed extension (`packages/extensions/editors/zed`)
 
 No package install is required; the formatter uses Node built-ins and the grammar uses the Tree-sitter CLI via `npx`:
 
 ```bash
-cd packages/extensions/zed
+cd packages/extensions/editors/zed
 make test                 # node --test formatter/ + Jungle grammar corpus
 ./scripts/install.sh      # symlink monkey-c-format / monkey-c-preview into ~/.local/bin
 ```
 
 - Zed uses Tree-sitter queries under `languages/*/` and a vendored Jungle grammar under `grammars/tree-sitter-jungle/`. Commit generated parser files after editing `grammar.js`.
 - The Jungle grammar is fetched from this repository at `rev = "master"`. It must be committed and pushed before a Zed dev install or release can resolve it; pin `rev` to a commit for releases.
-- `scripts/runtime-preview.mjs` mirrors `packages/extensions/vscode/src/runtime-preview.ts` and discovers the SDK/key via flags, env vars, and standard Garmin paths.
-- See `packages/extensions/zed/AGENTS.md` for details.
+- `scripts/runtime-preview.mjs` mirrors `packages/extensions/editors/vscode/src/runtime-preview.ts` and discovers the SDK/key via flags, env vars, and standard Garmin paths.
+- See `packages/extensions/editors/zed/AGENTS.md` for details.
 
 ## Landing page (`packages/landing`)
 
@@ -91,7 +91,7 @@ pnpm run build   # static export → out/
 
 ## CI/release
 
-- CI triggers on changes under `crates/**`, `packages/extensions/vscode/**`, `packages/extensions/zed/**`, `packages/extensions/jetbrains/**`, `packages/landing/**`, `scripts/**`, and workflow dispatch.
+- CI triggers on changes under `crates/**`, `packages/extensions/editors/vscode/**`, `packages/extensions/editors/zed/**`, `packages/extensions/editors/jetbrains/**`, `packages/landing/**`, `scripts/**`, and workflow dispatch.
 - On pushes to `master`/`main`, CI updates GitHub release tag `latest` with `extension-vscode-monkey-c.vsix`, `extension-zed-monkey-c.tar.gz`, and `cli-monkey-*` CLI binaries; release notes come from `RELEASE.md`.
 - Be careful changing `.github/workflows/ci.yaml`: pnpm must be available before `actions/setup-node` when using `cache: pnpm`.
 

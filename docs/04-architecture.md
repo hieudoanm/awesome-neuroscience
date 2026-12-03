@@ -8,8 +8,8 @@ See [`architecture.md`](architecture.md) for details.
 - **`crates/monkey-lsp`** — language server (diagnostics, formatting,
   navigation) consumed by editor extensions.
 - **`crates/monkey-mcp`** — MCP server exposing toolchain tools.
-- **`packages/extensions/vscode`** — TypeScript extension → `.vsix`.
-- **`packages/extensions/zed`** — Zed extension (WASM/Rust-backed).
+- **`packages/extensions/editors/vscode`** — TypeScript extension → `.vsix`.
+- **`packages/extensions/editors/zed`** — Zed extension (WASM/Rust-backed).
 - **`packages/landing`** — Next.js static site → GitHub Pages.
 - **`scripts/install.sh`** — downloads `latest` release artifacts
   (CLI binary, `.vsix`, Zed tarball).

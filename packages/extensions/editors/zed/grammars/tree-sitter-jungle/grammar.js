@@ -15,14 +15,15 @@ module.exports = grammar({
     document: ($) =>
       seq(
         repeat(choice($._newline, $.comment, seq($.pair, $._newline))),
-        optional($.pair),
+        optional($.pair)
       ),
 
     _newline: () => /\r?\n/,
 
     comment: () => token(seq('#', /[^\r\n]*/)),
 
-    pair: ($) => seq(field('key', $.key), '=', field('value', optional($.value))),
+    pair: ($) =>
+      seq(field('key', $.key), '=', field('value', optional($.value))),
 
     key: ($) => seq($.key_segment, repeat(seq('.', $.key_segment))),
 
@@ -36,6 +37,6 @@ module.exports = grammar({
 
     path_separator: () => token(/[;:]/),
 
-    value_text: () => token(/[^$;:\s\r\n][^$;:\r\n]*/),
-  },
+    value_text: () => token(/[^$;:\s\r\n][^$;:\r\n]*/)
+  }
 });

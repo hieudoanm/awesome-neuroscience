@@ -1,4 +1,4 @@
-# AGENTS.md — packages/extensions/jetbrains
+# AGENTS.md — packages/extensions/editors/jetbrains
 
 JetBrains IDE plugin (IntelliJ Platform, Kotlin) for Monkey C/Jungle support.
 Part of the `monkey-*` toolchain workspace.
@@ -30,7 +30,7 @@ Part of the `monkey-*` toolchain workspace.
 ## Commands
 
 ```bash
-cd packages/extensions/jetbrains
+cd packages/extensions/editors/jetbrains
 ./gradlew test          # JUnit tests (lint JSON, lexers)
 ./gradlew buildPlugin   # plugin zip in build/distributions/
 ./gradlew runIde        # sandbox IDE (downloads IC on first run)

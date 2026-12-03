@@ -7,8 +7,8 @@ Thanks for contributing to the Monkey toolchain repo.
 This repo contains:
 
 - `crates/*` — the `monkey-*` Rust toolchain and the `monkey` CLI.
-- `packages/extensions/vscode` — VS Code extension for Monkey C/Jungle (TypeScript).
-- `packages/extensions/zed` — Zed extension for Monkey C/Jungle (Tree-sitter).
+- `packages/extensions/editors/vscode` — VS Code extension for Monkey C/Jungle (TypeScript).
+- `packages/extensions/editors/zed` — Zed extension for Monkey C/Jungle (Tree-sitter).
 - `packages/landing` — GitHub Pages landing page (Next.js static export).
 - `scripts/*` — repo-level install helpers.
 
@@ -38,10 +38,10 @@ Keep `monkey check ..` clean before opening a PR.
 
 The formatter is conservative; review diffs after `monkey format --write`.
 
-## VS Code extension (`packages/extensions/vscode`)
+## VS Code extension (`packages/extensions/editors/vscode`)
 
 ```bash
-cd packages/extensions/vscode
+cd packages/extensions/editors/vscode
 pnpm install
 pnpm run format:check
 pnpm run lint
@@ -53,15 +53,15 @@ pnpm run build
 When changing `src/format-monkeyc.ts`, keep behavior aligned with the Rust
 formatter and the Zed formatter, and update the Vitest tests.
 
-## Zed extension (`packages/extensions/zed`)
+## Zed extension (`packages/extensions/editors/zed`)
 
 ```bash
-cd packages/extensions/zed
+cd packages/extensions/editors/zed
 make test
 ```
 
 Commit regenerated Tree-sitter parser files after editing
-`grammars/tree-sitter-jungle/grammar.js`. See `packages/extensions/zed/AGENTS.md`.
+`grammars/tree-sitter-jungle/grammar.js`. See `packages/extensions/editors/zed/AGENTS.md`.
 
 ## Landing page (`packages/landing`)
 

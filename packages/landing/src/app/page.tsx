@@ -129,7 +129,7 @@ const STEPS = [
   },
   {
     title: 'Wire up your editor',
-    body: 'Install the VS Code .vsix, or load packages/extensions/zed as a dev extension in Zed. Formatters share the same rules as the CLI.',
+    body: 'Install the VS Code .vsix, or load packages/extensions/editors/zed as a dev extension in Zed. Formatters share the same rules as the CLI.',
     snippet: 'code --install-extension extension-vscode-monkey-c.vsix',
   },
   {
@@ -248,11 +248,11 @@ const HomePage: NextPage = () => (
               icons; Runtime Preview / Build PRG tasks.
             </p>
             <a
-              href={`${GITHUB}/tree/master/packages/extensions/zed`}
+              href={`${GITHUB}/tree/master/packages/extensions/editors/zed`}
               target="_blank"
               rel="noreferrer"
               className="text-primary mt-4 inline-block text-sm font-semibold">
-              packages/extensions/zed →
+              packages/extensions/editors/zed →
             </a>
           </article>
         </div>
@@ -282,8 +282,8 @@ const HomePage: NextPage = () => (
         <Terminal lines={INSTALL_LINES} />
         <p className="text-base-content/60 mt-6 text-center text-sm">
           For Zed: open the Extensions page, choose{' '}
-          <em>Install Dev Extension</em>, and select packages/extensions/zed —{' '}
-          or use the{' '}
+          <em>Install Dev Extension</em>, and select
+          packages/extensions/editors/zed — or use the{' '}
           <code className="font-mono text-xs">extension-zed-monkey-c.zip</code>{' '}
           asset as a source snapshot. See the{' '}
           <a

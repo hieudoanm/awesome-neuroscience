@@ -10,8 +10,8 @@ Garmin Connect IQ — plus editor extensions for VS Code and Zed.
   and the `monkey-core`, `monkey-syntax`, `monkey-parser`, `monkey-formatter`,
   `monkey-linter`, `monkey-project`, `monkey-sdk`, `monkey-mcp`, and
   `monkey-lsp` crates.
-- **`packages/extensions/vscode/`** — Monkey C/Jungle VS Code extension.
-- **`packages/extensions/zed/`** — Monkey C/Jungle Zed extension.
+- **`packages/extensions/editors/vscode/`** — Monkey C/Jungle VS Code extension.
+- **`packages/extensions/editors/zed/`** — Monkey C/Jungle Zed extension.
 - **`packages/landing/`** — this site.
 
 ## Sections

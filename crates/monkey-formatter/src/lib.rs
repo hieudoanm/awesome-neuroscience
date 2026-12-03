@@ -1,11 +1,11 @@
 //! Token-based formatter for Monkey C and Jungle source.
 //!
-//! Behaviour mirrors `packages/extensions/vscode/src/format-monkeyc.ts`:
+//! Behaviour mirrors `packages/extensions/editors/vscode/src/format-monkeyc.ts`:
 //! conservative, line-preserving, brace-aware indentation, `} else {` merging,
 //! and blank-line collapsing. It operates on the token stream rather than raw
 //! text, so strings and comments are handled structurally.
 
-use monkey_syntax::{is_control_keyword, lex, Token, TokenKind};
+use monkey_syntax::{Token, TokenKind, is_control_keyword, lex};
 
 /// Formatting options.
 #[derive(Clone, Debug)]

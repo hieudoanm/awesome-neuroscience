@@ -210,7 +210,7 @@ importers:
         specifier: 2.11.13
         version: 2.11.13
 
-  packages/extensions/vscode:
+  packages/extensions/editors/vscode:
     dependencies:
       vscode-languageclient:
         specifier: 12.0.0
@@ -250,9 +250,9 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.11)(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  packages/extensions/zed/formatter: {}
+  packages/extensions/editors/zed/formatter: {}
 
-  packages/extensions/zed/grammars/tree-sitter-jungle:
+  packages/extensions/editors/zed/grammars/tree-sitter-jungle:
     devDependencies:
       tree-sitter-cli:
         specifier: 0.27.2

@@ -9,9 +9,9 @@ on:
       - master
     paths:
       - 'crates/**'
-      - 'packages/extensions/vscode/**'
-      - 'packages/extensions/zed/**'
-      - 'packages/extensions/jetbrains/**'
+      - 'packages/extensions/editors/vscode/**'
+      - 'packages/extensions/editors/zed/**'
+      - 'packages/extensions/editors/jetbrains/**'
       - 'packages/landing/**'
       - 'packages/README.md'
       - 'scripts/**'
@@ -31,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: packages/extensions/vscode
+        working-directory: packages/extensions/editors/vscode
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -80,7 +80,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: extension-vscode-vsix
-          path: packages/extensions/vscode/extension-vscode-monkey-c.vsix
+          path: packages/extensions/editors/vscode/extension-vscode-monkey-c.vsix
           if-no-files-found: error
 
   extension-zed:
@@ -88,7 +88,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: packages/extensions/zed
+        working-directory: packages/extensions/editors/zed
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -105,7 +105,7 @@ jobs:
         run: python3 -c 'import json,pathlib,tomllib; [json.loads(p.read_text()) for p in pathlib.Path(".").rglob("*.json")]; [tomllib.loads(p.read_text()) for p in pathlib.Path(".").rglob("*.toml")]; print("json/toml ok")'
 
       - name: Test Jungle grammar
-        working-directory: packages/extensions/zed/grammars/tree-sitter-jungle
+        working-directory: packages/extensions/editors/zed/grammars/tree-sitter-jungle
         run: npx --yes tree-sitter-cli@0.27.1 test
 
       - name: Check install script
@@ -120,7 +120,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: extension-zed
-          path: packages/extensions/zed/download/*.tar.gz
+          path: packages/extensions/editors/zed/download/*.tar.gz
           if-no-files-found: error
 
   extension-jetbrains:
@@ -142,18 +142,18 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('packages/extensions/jetbrains/**/*.gradle*', 'packages/extensions/jetbrains/gradle/wrapper/gradle-wrapper.properties') }}
+          key: ${{ runner.os }}-gradle-${{ hashFiles('packages/extensions/editors/jetbrains/**/*.gradle*', 'packages/extensions/editors/jetbrains/gradle/wrapper/gradle-wrapper.properties') }}
           restore-keys: ${{ runner.os }}-gradle-
 
       - name: Build plugin and run tests
-        working-directory: packages/extensions/jetbrains
+        working-directory: packages/extensions/editors/jetbrains
         run: ./gradlew buildPlugin test --no-daemon --console=plain
 
       - name: Upload plugin artifact
         uses: actions/upload-artifact@v7.0.2
         with:
           name: extension-jetbrains-plugin
-          path: packages/extensions/jetbrains/build/distributions/*.zip
+          path: packages/extensions/editors/jetbrains/build/distributions/*.zip
           if-no-files-found: error
 
   cli-quality:

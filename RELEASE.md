@@ -26,7 +26,7 @@ key, and project setup.
 on `PATH` (configurable via `monkeyC.cliPath`).
 
 **Zed:** the extension is declarative — clone the repo and run
-`./scripts/install.sh` inside `packages/extensions/zed`, or use the
+`./scripts/install.sh` inside `packages/extensions/editors/zed`, or use the
 `extension-zed-monkey-c.tar.gz` asset as a source snapshot. The lint/check tasks
 also need the `monkey` CLI on `PATH`.
 
@@ -77,4 +77,4 @@ cargo build --release   # binary: target/release/monkey
 
 - [Repo README](https://github.com/hieudoanm/monkey#readme)
 - [CLI reference](https://hieudoan.github.io/monkey/docs/guides/cli-reference)
-- [Extension README](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/vscode)
+- [Extension README](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/editors/vscode)

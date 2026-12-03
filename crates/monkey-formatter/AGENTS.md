@@ -5,7 +5,7 @@ Token-based formatter for Monkey C (`.mc`) and Jungle (`.jungle`).
 ## Conventions
 
 - Behaviour must stay in parity with
-  `packages/extensions/vscode/src/format-monkeyc.ts` — when changing either
+  `packages/extensions/editors/vscode/src/format-monkeyc.ts` — when changing either
   formatter, check the other and keep observable output aligned.
 - Operates on `monkey-syntax` tokens, not raw text — strings and comments are
   structural, never re-lexed.

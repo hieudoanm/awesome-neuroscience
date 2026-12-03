@@ -3,11 +3,17 @@
  * Connect IQ runtime preview: find the SDK, build the nearest buildable
  * package, start the simulator, and launch the PRG with `monkeydo`.
  *
- * Ported from `packages/extensions/vscode/src/runtime-preview.ts`. Zed cannot expose
+ * Ported from `packages/extensions/editors/vscode/src/runtime-preview.ts`. Zed cannot expose
  * VS Code-style commands, so this runs as a task instead.
  */
 import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  statSync
+} from 'node:fs';
 import { homedir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
 
@@ -61,17 +67,21 @@ function parseArgs(argv) {
     file: process.env.ZED_FILE || process.cwd(),
     sdk: process.env.MONKEYC_SDK_PATH || undefined,
     key: process.env.MONKEYC_DEVELOPER_KEY || undefined,
-    device: process.env.MONKEYC_DEVICE || process.env.MONKEYC_PREVIEW_DEVICE || DEFAULT_DEVICE,
+    device:
+      process.env.MONKEYC_DEVICE ||
+      process.env.MONKEYC_PREVIEW_DEVICE ||
+      DEFAULT_DEVICE,
     buildOnly: false,
     startSimulator: true,
-    waitMs: 2500,
+    waitMs: 2500
   };
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
-    const [name, inlineValue] = arg.startsWith('--') && arg.includes('=')
-      ? [arg.slice(0, arg.indexOf('=')), arg.slice(arg.indexOf('=') + 1)]
-      : [arg, undefined];
+    const [name, inlineValue] =
+      arg.startsWith('--') && arg.includes('=')
+        ? [arg.slice(0, arg.indexOf('=')), arg.slice(arg.indexOf('=') + 1)]
+        : [arg, undefined];
     const value = () => {
       if (inlineValue != null) return inlineValue;
       i += 1;
@@ -101,7 +111,8 @@ function parseArgs(argv) {
         break;
       case '--wait': {
         const waitMs = Number.parseInt(value(), 10);
-        if (!Number.isFinite(waitMs) || waitMs < 0) throw new Error('--wait must be a non-negative integer');
+        if (!Number.isFinite(waitMs) || waitMs < 0)
+          throw new Error('--wait must be a non-negative integer');
         options.waitMs = waitMs;
         break;
       }
@@ -125,7 +136,10 @@ function parseArgs(argv) {
  * @returns {string | null}
  */
 function executable(sdk, name) {
-  const candidates = process.platform === 'win32' ? [`${name}.bat`, `${name}.exe`, name] : [name];
+  const candidates =
+    process.platform === 'win32'
+      ? [`${name}.bat`, `${name}.exe`, name]
+      : [name];
   for (const candidate of candidates) {
     const file = join(sdk, 'bin', candidate);
     if (exists(file)) return file;
@@ -148,10 +162,12 @@ function connectIqDirs() {
   const home = homedir();
   const dirs = [
     join(home, 'Library', 'Application Support', 'Garmin', 'ConnectIQ'),
-    join(home, '.Garmin', 'ConnectIQ'),
+    join(home, '.Garmin', 'ConnectIQ')
   ];
-  if (process.env.LOCALAPPDATA) dirs.push(join(process.env.LOCALAPPDATA, 'Garmin', 'ConnectIQ'));
-  if (process.env.APPDATA) dirs.push(join(process.env.APPDATA, 'Garmin', 'ConnectIQ'));
+  if (process.env.LOCALAPPDATA)
+    dirs.push(join(process.env.LOCALAPPDATA, 'Garmin', 'ConnectIQ'));
+  if (process.env.APPDATA)
+    dirs.push(join(process.env.APPDATA, 'Garmin', 'ConnectIQ'));
   return [...new Set(dirs)];
 }
 
@@ -163,7 +179,9 @@ function findSdk(configured) {
   if (configured) {
     const sdk = resolve(expandHome(configured));
     if (isSdkRoot(sdk)) return sdk;
-    throw new Error(`Connect IQ SDK not found at ${sdk} (expected bin/monkeyc).`);
+    throw new Error(
+      `Connect IQ SDK not found at ${sdk} (expected bin/monkeyc).`
+    );
   }
 
   for (const root of connectIqDirs()) {
@@ -230,14 +248,39 @@ function ensureKey(configured) {
   const candidates = [
     join(home, '.config', 'garmin', 'developer_key'),
     join(home, '.config', 'garmin', 'developer_key.der'),
-    join(home, 'Library', 'Application Support', 'Garmin', 'ConnectIQ', 'developer_key.der'),
-    join(home, 'Library', 'Application Support', 'Code', 'User', 'globalStorage', 'hieudoanm.monkey-c', 'developer_key.der'),
-    join(home, 'Library', 'Application Support', 'Cursor', 'User', 'globalStorage', 'hieudoanm.monkey-c', 'developer_key.der'),
+    join(
+      home,
+      'Library',
+      'Application Support',
+      'Garmin',
+      'ConnectIQ',
+      'developer_key.der'
+    ),
+    join(
+      home,
+      'Library',
+      'Application Support',
+      'Code',
+      'User',
+      'globalStorage',
+      'hieudoanm.monkey-c',
+      'developer_key.der'
+    ),
+    join(
+      home,
+      'Library',
+      'Application Support',
+      'Cursor',
+      'User',
+      'globalStorage',
+      'hieudoanm.monkey-c',
+      'developer_key.der'
+    )
   ];
   for (const candidate of candidates) if (exists(candidate)) return candidate;
 
   throw new Error(
-    'No developer key found. Set MONKEYC_DEVELOPER_KEY (or pass --key), or place a key at ~/.config/garmin/developer_key. Generate one with the official Garmin Monkey C extension or the Connect IQ SDK.',
+    'No developer key found. Set MONKEYC_DEVELOPER_KEY (or pass --key), or place a key at ~/.config/garmin/developer_key. Generate one with the official Garmin Monkey C extension or the Connect IQ SDK.'
   );
 }
 
@@ -248,7 +291,9 @@ function ensureKey(configured) {
  * @returns {Promise<void>}
  */
 function run(cmd, args, cwd) {
-  const printable = [cmd, ...args].map((part) => (part.includes(' ') ? JSON.stringify(part) : part)).join(' ');
+  const printable = [cmd, ...args]
+    .map((part) => (part.includes(' ') ? JSON.stringify(part) : part))
+    .join(' ');
   console.log(`$ ${printable}`);
   return new Promise((resolvePromise, reject) => {
     const child = spawn(cmd, args, { cwd, env: process.env, stdio: 'inherit' });
@@ -289,14 +334,14 @@ async function main() {
   const sdk = findSdk(options.sdk);
   if (!sdk) {
     throw new Error(
-      'Connect IQ SDK not found. Install the SDK, set MONKEYC_SDK_PATH, or pass --sdk.',
+      'Connect IQ SDK not found. Install the SDK, set MONKEYC_SDK_PATH, or pass --sdk.'
     );
   }
 
   const buildable = findBuildable(options.file);
   if (!buildable) {
     throw new Error(
-      'No buildable Connect IQ package found (needs monkey.jungle and manifest.xml in the package directory).',
+      'No buildable Connect IQ package found (needs monkey.jungle and manifest.xml in the package directory).'
     );
   }
 
@@ -320,7 +365,7 @@ async function main() {
   await run(
     monkeyc,
     ['-f', buildable.jungle, '-d', options.device, '-o', prg, '-y', key, '-w'],
-    buildable.dir,
+    buildable.dir
   );
 
   if (options.buildOnly) {
@@ -330,16 +375,23 @@ async function main() {
 
   if (options.startSimulator) {
     if (connectiq) startSimulator(connectiq, buildable.dir);
-    else console.warn('Warning: bin/connectiq not found; assuming the simulator is already running.');
+    else
+      console.warn(
+        'Warning: bin/connectiq not found; assuming the simulator is already running.'
+      );
     await sleep(options.waitMs);
   }
 
   await run(monkeydo, [prg, options.device], buildable.dir);
-  console.log(`Monkey C preview launched: ${basename(buildable.dir)} (${options.device}).`);
+  console.log(
+    `Monkey C preview launched: ${basename(buildable.dir)} (${options.device}).`
+  );
 }
 
 main().catch((error) => {
-  process.stderr.write(`monkey-c-preview: ${error instanceof Error ? error.message : String(error)}\n`);
+  process.stderr.write(
+    `monkey-c-preview: ${error instanceof Error ? error.message : String(error)}\n`
+  );
   if (error instanceof Error && error.stack && process.env.MONKEYC_DEBUG) {
     process.stderr.write(`${error.stack}\n`);
   }

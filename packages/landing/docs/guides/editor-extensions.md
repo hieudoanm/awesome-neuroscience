@@ -5,7 +5,7 @@ see in the editor matches `monkey format`.
 
 ## VS Code
 
-[`packages/extensions/vscode`](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/vscode)
+[`packages/extensions/editors/vscode`](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/editors/vscode)
 provides:
 
 - Syntax highlighting and language config for `.mc`, `.mb`, `.mcgen`, and
@@ -36,7 +36,7 @@ see [Install](../getting-started/install.md#vscode).
 
 ## Zed
 
-[`packages/extensions/zed`](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/zed)
+[`packages/extensions/editors/zed`](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/editors/zed)
 provides the same surface via Zed's Tree-sitter and task systems:
 
 - Monkey C/Jungle highlighting, brackets, indentation, folds, outline, and text
@@ -45,8 +45,8 @@ provides the same surface via Zed's Tree-sitter and task systems:
   **Settings → Languages → Monkey C/Jungle → Formatter**.
 - Dark theme and file icon theme.
 - **Monkey C: Runtime Preview** and **Monkey C: Build PRG** tasks.
-- **Monkey C: Lint File** and **Monkey C: Check Project** tasks — these call
-  the `monkey` CLI, which must be on `PATH`.
+- **Monkey C: Lint File** and **Monkey C: Check Project** tasks — these call the
+  `monkey` CLI, which must be on `PATH`.
 
 Install as a dev extension — see [Install](../getting-started/install.md#zed).
 `./scripts/install.sh` symlinks `monkey-c-format` and `monkey-c-preview` into
@@ -61,5 +61,5 @@ Install as a dev extension — see [Install](../getting-started/install.md#zed).
 | `MONKEYC_SDK_PATH` / flags  | SDK and developer-key discovery |
 
 See the
-[Zed extension README](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/zed)
+[Zed extension README](https://github.com/hieudoanm/monkey/tree/master/packages/extensions/editors/zed)
 for the full list.

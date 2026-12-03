@@ -35,12 +35,12 @@ Or install each piece manually:
   put it on your `PATH` (e.g. `~/.local/bin`), or build from source:
   `cargo install --path crates/monkey-cli`.
 - **VS Code**: install `extension-vscode-monkey-c.vsix` from the same release, or
-  build with `pnpm run package` inside `packages/extensions/vscode`.
+  build with `pnpm run package` inside `packages/extensions/editors/vscode`.
 - **Zed**: install `extension-zed-monkey-c.tar.gz` from the same release, or add
-  the extension as a dev extension (see `packages/extensions/zed/README.md`).
+  the extension as a dev extension (see `packages/extensions/editors/zed/README.md`).
 - **JetBrains**: install `extension-jetbrains-monkey-c-<version>.zip` from the
   same release via **Settings → Plugins → Install Plugin from Disk** (see
-  `packages/extensions/jetbrains/README.md`).
+  `packages/extensions/editors/jetbrains/README.md`).
 
 Verify your setup with `monkey doctor` — it checks the SDK, developer key,
 device profiles, and project discovery.
@@ -54,9 +54,9 @@ device profiles, and project discovery.
   - `monkey-formatter` — Monkey C + Jungle formatter (parity with the VS Code extension formatter).
   - `monkey-linter` — lint rules (`no-trailing-whitespace`, `no-multiple-empty-lines`, `use-space-indent`, `eof-newline`, `no-request-update-in-onupdate`).
   - `monkey-cli` — the `monkey` binary: `format`, `lint`, `check`, `tokens`, `parse`.
-- **[`packages/extensions/vscode/`](packages/extensions/vscode/)** — Monkey C/Jungle VS Code extension: syntax highlighting, document formatting, theme, icons, and a Connect IQ SDK/simulator runtime preview.
-- **[`packages/extensions/zed/`](packages/extensions/zed/)** — Monkey C/Jungle Zed extension: Tree-sitter highlighting, external formatter, theme, icons, runtime-preview tasks.
-- **[`packages/extensions/jetbrains/`](packages/extensions/jetbrains/)** — JetBrains IDE plugin: file types, syntax highlighting, lint inspections, formatting, and CLI actions (Kotlin/IntelliJ Platform).
+- **[`packages/extensions/editors/vscode/`](packages/extensions/editors/vscode/)** — Monkey C/Jungle VS Code extension: syntax highlighting, document formatting, theme, icons, and a Connect IQ SDK/simulator runtime preview.
+- **[`packages/extensions/editors/zed/`](packages/extensions/editors/zed/)** — Monkey C/Jungle Zed extension: Tree-sitter highlighting, external formatter, theme, icons, runtime-preview tasks.
+- **[`packages/extensions/editors/jetbrains/`](packages/extensions/editors/jetbrains/)** — JetBrains IDE plugin: file types, syntax highlighting, lint inspections, formatting, and CLI actions (Kotlin/IntelliJ Platform).
 - **[`packages/landing/`](packages/landing/)** — landing/docs site deployed to GitHub Pages.
 - **[`scripts/`](scripts/)** — install helpers (`install.sh`, `install-local.sh`).
 - **[`.github/workflows/ci.yaml`](.github/workflows/ci.yaml)** — Rust checks, extension packaging, and the rolling `latest` GitHub release.

@@ -33,8 +33,8 @@ monkeyc -f monkey.jungle -d <device> -o bin/<package>.prg -y <developer_key> -w
 monkeydo bin/<package>.prg <device>
 ```
 
-The `monkey` tool in this repo wraps `monkeyc`/`monkeydo`/`connectiq` for
-builds and simulator runs (`monkey build`, `monkey run`), and adds:
+The `monkey` tool in this repo wraps `monkeyc`/`monkeydo`/`connectiq` for builds
+and simulator runs (`monkey build`, `monkey run`), and adds:
 
 - Formatting, linting, parsing, and checking of `*.mc`/`*.jungle` files
 - Project/SDK/device discovery
@@ -47,6 +47,7 @@ It orchestrates the official SDK; it does not replace it.
   - Formatting, linting, parsing, and checking of `*.mc`/`*.jungle` files
   - Project/SDK/device discovery (`doctor`, `sdk`, `device`, `project`)
   - Editor-friendly `--stdin`/`--check` modes
-- `packages/extensions/vscode/` and `packages/extensions/zed/` — editor support:
+- `packages/extensions/editors/vscode/` and `packages/extensions/editors/zed/` —
+  editor support:
   - Highlighting, formatting, themes, icons
   - Optional simulator preview that wraps the SDK commands above
