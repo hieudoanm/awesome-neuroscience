@@ -497,11 +497,11 @@ impl Visitor for AssignTypes<'_> {
     }
 
     fn visit_expr(&mut self, e: &Expr) {
-        if let Expr::Assign { target, value, .. } = e {
-            if let Expr::Ident(i) = target.as_ref() {
-                let ty = self.infer(value);
-                self.assigns.push((i.text.clone(), ty, i.span));
-            }
+        if let Expr::Assign { target, value, .. } = e
+            && let Expr::Ident(i) = target.as_ref()
+        {
+            let ty = self.infer(value);
+            self.assigns.push((i.text.clone(), ty, i.span));
         }
         // Recurse — mirrors the default Visitor::visit_expr walk.
         match e {
@@ -626,11 +626,11 @@ pub fn collect_decls(src: &str) -> Vec<Decl> {
         }
         if found.is_none() && decl_scope.is_none() {
             for (name, ty, _) in &at.assigns {
-                if name == &d.name {
-                    if let Some(t) = ty {
-                        found = Some(t.clone());
-                        break;
-                    }
+                if name == &d.name
+                    && let Some(t) = ty
+                {
+                    found = Some(t.clone());
+                    break;
                 }
             }
         }
@@ -1019,10 +1019,10 @@ fn collect_supers(file: &SourceFile) -> std::collections::HashMap<String, String
     }
     impl Visitor for V {
         fn visit_class(&mut self, d: &ClassDecl) {
-            if let Some(s) = &d.superclass {
-                if let Some(n) = type_name_of(s) {
-                    self.map.insert(d.name.text.clone(), n);
-                }
+            if let Some(s) = &d.superclass
+                && let Some(n) = type_name_of(s)
+            {
+                self.map.insert(d.name.text.clone(), n);
             }
             for a in &d.annotations {
                 self.visit_annotation(a);
@@ -1268,10 +1268,10 @@ impl Visitor for UseCollector {
         // `new Foo()` / `as Foo` type paths count as uses of the type name.
         match t {
             TypeRef::Path { path, .. } => {
-                if let Some(last) = path.last() {
-                    if last.text == self.name {
-                        self.uses.push(last.span);
-                    }
+                if let Some(last) = path.last()
+                    && last.text == self.name
+                {
+                    self.uses.push(last.span);
                 }
             }
             TypeRef::Array { elems, .. } => {
@@ -1285,10 +1285,10 @@ impl Visitor for UseCollector {
                 }
             }
             TypeRef::Generic { path, args, .. } => {
-                if let Some(last) = path.last() {
-                    if last.text == self.name {
-                        self.uses.push(last.span);
-                    }
+                if let Some(last) = path.last()
+                    && last.text == self.name
+                {
+                    self.uses.push(last.span);
                 }
                 for a in args {
                     self.visit_type(a);
@@ -1302,10 +1302,10 @@ impl Visitor for UseCollector {
             TypeRef::Method {
                 path, params, ret, ..
             } => {
-                if let Some(last) = path.last() {
-                    if last.text == self.name {
-                        self.uses.push(last.span);
-                    }
+                if let Some(last) = path.last()
+                    && last.text == self.name
+                {
+                    self.uses.push(last.span);
                 }
                 for p in params {
                     self.visit_type(p);
@@ -1427,21 +1427,19 @@ pub fn class_at(src: &str, offset: usize) -> Option<ClassDecl> {
 pub fn class_members(src: &str, class_name: &str) -> Vec<(String, &'static str)> {
     let parsed = monkey_parser::parse(src);
     for item in &parsed.file.items {
-        if let Item::Class(c) = item {
-            if c.name.text == class_name {
-                return c
-                    .members
-                    .iter()
-                    .filter_map(|m| match m {
-                        ClassMember::Field(f) => Some((f.name.text.clone(), "field")),
-                        ClassMember::Function(f) => Some((f.name.text.clone(), "method")),
-                        ClassMember::Enum(_) | ClassMember::Class(_) | ClassMember::Typedef(_) => {
-                            None
-                        }
-                        _ => None,
-                    })
-                    .collect();
-            }
+        if let Item::Class(c) = item
+            && c.name.text == class_name
+        {
+            return c
+                .members
+                .iter()
+                .filter_map(|m| match m {
+                    ClassMember::Field(f) => Some((f.name.text.clone(), "field")),
+                    ClassMember::Function(f) => Some((f.name.text.clone(), "method")),
+                    ClassMember::Enum(_) | ClassMember::Class(_) | ClassMember::Typedef(_) => None,
+                    _ => None,
+                })
+                .collect();
         }
     }
     Vec::new()
@@ -1459,25 +1457,26 @@ pub fn var_call_target(src: &str, name: &str) -> Option<(String, String)> {
     }
     impl Visitor for V<'_> {
         fn visit_var_decl(&mut self, d: &VarDecl) {
-            if self.found.is_none() && d.name.text == self.name {
-                if let Some(Expr::Call { callee, .. }) = &d.init {
-                    match callee.as_ref() {
-                        Expr::Path { segments, .. } if segments.len() >= 2 => {
-                            if let Some(last) = segments.last() {
-                                let member = last.text.clone();
-                                let owner = segments[..segments.len() - 1]
-                                    .iter()
-                                    .map(|s| s.text.as_str())
-                                    .collect::<Vec<_>>()
-                                    .join(".");
-                                self.found = Some((owner, member));
-                            }
+            if self.found.is_none()
+                && d.name.text == self.name
+                && let Some(Expr::Call { callee, .. }) = &d.init
+            {
+                match callee.as_ref() {
+                    Expr::Path { segments, .. } if segments.len() >= 2 => {
+                        if let Some(last) = segments.last() {
+                            let member = last.text.clone();
+                            let owner = segments[..segments.len() - 1]
+                                .iter()
+                                .map(|s| s.text.as_str())
+                                .collect::<Vec<_>>()
+                                .join(".");
+                            self.found = Some((owner, member));
                         }
-                        Expr::Member { name, .. } => {
-                            self.found = Some((String::new(), name.text.clone()));
-                        }
-                        _ => {}
                     }
+                    Expr::Member { name, .. } => {
+                        self.found = Some((String::new(), name.text.clone()));
+                    }
+                    _ => {}
                 }
             }
             if let Some(i) = &d.init {
@@ -1986,10 +1985,11 @@ pub fn calls_in_function(src: &str, fn_span: Span) -> Vec<(String, Span)> {
     }
     impl Visitor for C {
         fn visit_expr(&mut self, e: &Expr) {
-            if e.span().start >= self.fn_span.start && e.span().end <= self.fn_span.end {
-                if let Expr::Call { callee, .. } = e {
-                    self.calls.push((callee_name(callee), e.span()));
-                }
+            if e.span().start >= self.fn_span.start
+                && e.span().end <= self.fn_span.end
+                && let Expr::Call { callee, .. } = e
+            {
+                self.calls.push((callee_name(callee), e.span()));
             }
             // Recurse — same traversal as the default visit_expr.
             match e {

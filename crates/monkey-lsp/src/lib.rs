@@ -377,10 +377,10 @@ impl Server {
         let Some((word, a, b)) = self.word_at(&src, off) else {
             return Value::Null;
         };
-        if let Some(prefix) = Self::dotted_prefix(&src, a) {
-            if let Some(h) = self.toybox_doc(&prefix, &word, &src, a, b) {
-                return h;
-            }
+        if let Some(prefix) = Self::dotted_prefix(&src, a)
+            && let Some(h) = self.toybox_doc(&prefix, &word, &src, a, b)
+        {
+            return h;
         }
         // Cross-file fallback: resolve the identifier under the cursor to a
         // project-wide declaration (preferring same-file decls).
@@ -1130,10 +1130,9 @@ impl Server {
             for (cls, sup) in intel::class_inheritance(&f.src) {
                 if sup.as_deref() == Some(name.as_str())
                     && seen.insert((f.uri.clone(), cls.clone()))
+                    && let Some(it) = Self::type_item(&f.uri, &f.src, &cls)
                 {
-                    if let Some(it) = Self::type_item(&f.uri, &f.src, &cls) {
-                        out.push(it);
-                    }
+                    out.push(it);
                 }
             }
         }
@@ -1286,10 +1285,10 @@ impl Server {
         let mut doc = db
             .doc(&format!("Toybox.{}", prefix), member)
             .or_else(|| db.doc(prefix, member));
-        if doc.is_none() {
-            if let Some(owner) = db.find_owner(prefix) {
-                doc = db.doc(&owner, member);
-            }
+        if doc.is_none()
+            && let Some(owner) = db.find_owner(prefix)
+        {
+            doc = db.doc(&owner, member);
         }
         let doc = doc?;
         Some(json!({
@@ -1316,10 +1315,10 @@ impl Server {
             return json!({"isIncomplete": false, "items": []});
         }
         // Member completion after `X.` — resolve X's declared type.
-        if let Some(off) = self.offset_param(params, &src) {
-            if let Some(base) = Self::member_base(&src, off) {
-                return self.member_completion(&src, off, &base);
-            }
+        if let Some(off) = self.offset_param(params, &src)
+            && let Some(base) = Self::member_base(&src, off)
+        {
+            return self.member_completion(&src, off, &base);
         }
         // Keywords + file decls + project decl names.
         let mut result = intel::completion(&src);
@@ -1391,10 +1390,10 @@ impl Server {
         if members.is_empty() && class_name.is_none() {
             // `var x = Math.cos(..)` — resolve the Toybox method's return
             // type, then complete members of that type.
-            if let Some((owner, member)) = intel::var_call_target(src, base) {
-                if let Some(rt) = self.toybox_return_type(&owner, &member) {
-                    members = self.toybox_members(&rt);
-                }
+            if let Some((owner, member)) = intel::var_call_target(src, base)
+                && let Some(rt) = self.toybox_return_type(&owner, &member)
+            {
+                members = self.toybox_members(&rt);
             }
         }
         if members.is_empty() {
@@ -1501,14 +1500,13 @@ impl Server {
 /// Extract the workspace root from `initialize` params
 /// (`workspaceFolders[0].uri`, falling back to `rootUri`).
 fn workspace_root(params: &Value) -> Option<PathBuf> {
-    if let Some(folders) = params.get("workspaceFolders").and_then(Value::as_array) {
-        if let Some(uri) = folders
+    if let Some(folders) = params.get("workspaceFolders").and_then(Value::as_array)
+        && let Some(uri) = folders
             .first()
             .and_then(|f| f.get("uri"))
             .and_then(Value::as_str)
-        {
-            return index::uri_to_path(uri);
-        }
+    {
+        return index::uri_to_path(uri);
     }
     params
         .get("rootUri")

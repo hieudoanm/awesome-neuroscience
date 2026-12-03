@@ -234,10 +234,10 @@ pub fn validate(project: &Project) -> Vec<FileApiDiags> {
     // Load each product's API surface once.
     let mut surfaces: Vec<(String, ApiSurface)> = Vec::new();
     for pid in &products {
-        if let Some(d) = find_device(pid) {
-            if let Some(s) = d.api_surface() {
-                surfaces.push((pid.clone(), s));
-            }
+        if let Some(d) = find_device(pid)
+            && let Some(s) = d.api_surface()
+        {
+            surfaces.push((pid.clone(), s));
         }
     }
     if surfaces.is_empty() {

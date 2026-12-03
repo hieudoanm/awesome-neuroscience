@@ -44,14 +44,14 @@ pub fn sdk_version(root: &Path) -> Option<String> {
         }
     }
     let info = root.join("bin").join("compilerInfo.xml");
-    if let Ok(xml) = fs::read_to_string(&info) {
-        if let Some(start) = xml.find("<version>") {
-            let rest = &xml[start + "<version>".len()..];
-            if let Some(end) = rest.find("</version>") {
-                let v = rest[..end].trim();
-                if !v.is_empty() {
-                    return Some(v.to_string());
-                }
+    if let Ok(xml) = fs::read_to_string(&info)
+        && let Some(start) = xml.find("<version>")
+    {
+        let rest = &xml[start + "<version>".len()..];
+        if let Some(end) = rest.find("</version>") {
+            let v = rest[..end].trim();
+            if !v.is_empty() {
+                return Some(v.to_string());
             }
         }
     }
@@ -153,10 +153,10 @@ pub fn find_sdk(configured: Option<&Path>) -> Option<Sdk> {
         return is_sdk_root(&p).then(|| sdk_at(p, false));
     }
     for key in ["MONKEYC_SDK_PATH", "MONKEY_SDK"] {
-        if let Ok(v) = env::var(key) {
-            if !v.is_empty() {
-                return find_sdk(Some(Path::new(&v)));
-            }
+        if let Ok(v) = env::var(key)
+            && !v.is_empty()
+        {
+            return find_sdk(Some(Path::new(&v)));
         }
     }
     list_sdks().into_iter().next()
@@ -165,10 +165,10 @@ pub fn find_sdk(configured: Option<&Path>) -> Option<Sdk> {
 /// Expand a leading `~` in a path.
 pub fn expand_home(path: &Path) -> PathBuf {
     let s = path.to_string_lossy();
-    if let Some(rest) = s.strip_prefix("~/") {
-        if let Some(home) = env::var_os("HOME").or_else(|| env::var_os("USERPROFILE")) {
-            return PathBuf::from(home).join(rest);
-        }
+    if let Some(rest) = s.strip_prefix("~/")
+        && let Some(home) = env::var_os("HOME").or_else(|| env::var_os("USERPROFILE"))
+    {
+        return PathBuf::from(home).join(rest);
     }
     path.to_path_buf()
 }
@@ -202,12 +202,12 @@ pub fn find_developer_key(configured: Option<&Path>) -> Option<PathBuf> {
         return p.is_file().then_some(p);
     }
     for key in ["MONKEYC_DEVELOPER_KEY", "MONKEY_KEY"] {
-        if let Ok(v) = env::var(key) {
-            if !v.is_empty() {
-                let p = expand_home(Path::new(&v));
-                if p.is_file() {
-                    return Some(p);
-                }
+        if let Ok(v) = env::var(key)
+            && !v.is_empty()
+        {
+            let p = expand_home(Path::new(&v));
+            if p.is_file() {
+                return Some(p);
             }
         }
     }

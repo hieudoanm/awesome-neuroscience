@@ -179,21 +179,20 @@ impl Visitor for AstLinter<'_> {
         if let Expr::Binary {
             op, left, right, ..
         } = e
-        {
-            if matches!(
+            && matches!(
                 op,
                 BinOp::Eq | BinOp::Ne | BinOp::Lt | BinOp::Le | BinOp::Gt | BinOp::Ge
-            ) && self.expr_text(left) == self.expr_text(right)
-                && !self.expr_text(left).is_empty()
-            {
-                self.diags.push(
-                    Diagnostic::warning(
-                        "identical-operands",
-                        format!("both sides of '{}' are identical", op.as_str()),
-                    )
-                    .with_span(e.span()),
-                );
-            }
+            )
+            && self.expr_text(left) == self.expr_text(right)
+            && !self.expr_text(left).is_empty()
+        {
+            self.diags.push(
+                Diagnostic::warning(
+                    "identical-operands",
+                    format!("both sides of '{}' are identical", op.as_str()),
+                )
+                .with_span(e.span()),
+            );
         }
 
         // Default recursion (mirrors visit::Visitor::visit_expr).

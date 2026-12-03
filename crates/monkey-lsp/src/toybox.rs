@@ -264,10 +264,10 @@ impl ToyboxDb {
         let mut out = BTreeSet::new();
         let head = format!("{}.", prefix);
         for key in self.members.keys() {
-            if let Some(rest) = key.strip_prefix(&head) {
-                if let Some(first) = rest.split('.').next() {
-                    out.insert(first.to_string());
-                }
+            if let Some(rest) = key.strip_prefix(&head)
+                && let Some(first) = rest.split('.').next()
+            {
+                out.insert(first.to_string());
             }
         }
         out.into_iter().collect()

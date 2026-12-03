@@ -51,10 +51,10 @@ impl LintConfig {
                         cfg.disabled.insert(id.to_string());
                     }
                 }
-            } else if let Some(id) = k.strip_prefix("lint.severity.") {
-                if let Some(sev) = LintConfig::parse_severity(v) {
-                    cfg.severity.insert(id.to_string(), sev);
-                }
+            } else if let Some(id) = k.strip_prefix("lint.severity.")
+                && let Some(sev) = LintConfig::parse_severity(v)
+            {
+                cfg.severity.insert(id.to_string(), sev);
             }
         }
         cfg

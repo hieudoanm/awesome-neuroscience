@@ -102,30 +102,30 @@ pub fn validate(project: &Project) -> Vec<Diagnostic> {
     }
 
     // minApiLevel must not exceed a device's API level.
-    if let (Some(min), false) = (&app.min_api_level, devices.is_empty()) {
-        if let Some(want) = api_tuple(min) {
-            let mut incompatible = Vec::new();
-            for d in &devices {
-                if let Some(have) = d.api_level.as_deref().and_then(api_tuple) {
-                    if have < want {
-                        incompatible.push(format!(
-                            "{} ({})",
-                            d.id,
-                            d.api_level.as_deref().unwrap_or("?")
-                        ));
-                    }
-                }
-            }
-            if !incompatible.is_empty() {
-                diags.push(Diagnostic::warning(
-                    "manifest-api-level",
-                    format!(
-                        "minApiLevel {} exceeds the API level of: {}",
-                        min,
-                        incompatible.join(", ")
-                    ),
+    if let (Some(min), false) = (&app.min_api_level, devices.is_empty())
+        && let Some(want) = api_tuple(min)
+    {
+        let mut incompatible = Vec::new();
+        for d in &devices {
+            if let Some(have) = d.api_level.as_deref().and_then(api_tuple)
+                && have < want
+            {
+                incompatible.push(format!(
+                    "{} ({})",
+                    d.id,
+                    d.api_level.as_deref().unwrap_or("?")
                 ));
             }
+        }
+        if !incompatible.is_empty() {
+            diags.push(Diagnostic::warning(
+                "manifest-api-level",
+                format!(
+                    "minApiLevel {} exceeds the API level of: {}",
+                    min,
+                    incompatible.join(", ")
+                ),
+            ));
         }
     }
 

@@ -50,10 +50,10 @@ fn pick_device(project: &Project, flag: Option<&str>) -> Result<String, String> 
     if let Some(d) = flag {
         return Ok(d.to_string());
     }
-    if let Ok(d) = env::var("MONKEYC_DEVICE") {
-        if !d.is_empty() {
-            return Ok(d);
-        }
+    if let Ok(d) = env::var("MONKEYC_DEVICE")
+        && !d.is_empty()
+    {
+        return Ok(d);
     }
     project
         .products()

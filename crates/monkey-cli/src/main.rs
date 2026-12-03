@@ -557,12 +557,12 @@ fn take_flags(args: &[String], flags: &[&str]) -> (Vec<(String, String)>, Vec<St
     let mut i = 0;
     while i < args.len() {
         let a = &args[i];
-        if flags.iter().any(|f| a == f) {
-            if let Some(v) = args.get(i + 1) {
-                found.push((a.clone(), v.clone()));
-                i += 2;
-                continue;
-            }
+        if flags.iter().any(|f| a == f)
+            && let Some(v) = args.get(i + 1)
+        {
+            found.push((a.clone(), v.clone()));
+            i += 2;
+            continue;
         }
         if flags.iter().any(|f| a.starts_with(&format!("{}=", f))) {
             let v = a.split_once('=').map(|(_, v)| v.to_string());
