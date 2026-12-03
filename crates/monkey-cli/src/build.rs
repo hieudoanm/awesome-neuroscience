@@ -10,7 +10,7 @@ use std::process::{Command, Stdio};
 use std::thread;
 use std::time::Duration;
 
-use monkey_project::{discover_from, Project};
+use monkey_project::{Project, discover_from};
 use monkey_sdk::{find_developer_key, find_sdk};
 
 /// Resolved inputs for a build.

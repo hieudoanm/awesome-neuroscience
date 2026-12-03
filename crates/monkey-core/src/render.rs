@@ -225,8 +225,8 @@ fn json_string(s: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::span::Span;
     use crate::Severity;
+    use crate::span::Span;
 
     #[test]
     fn terminal_format() {

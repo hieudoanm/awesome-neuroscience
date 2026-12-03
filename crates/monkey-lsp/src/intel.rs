@@ -7,7 +7,7 @@
 use monkey_core::Span;
 use monkey_parser::ast::*;
 use monkey_parser::visit::Visitor;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 use crate::position_at_byte;
 
@@ -767,11 +767,7 @@ impl Sym {
 }
 
 fn member_kind(f: &FieldDecl) -> i64 {
-    if f.mutable {
-        KIND_FIELD
-    } else {
-        KIND_VARIABLE
-    }
+    if f.mutable { KIND_FIELD } else { KIND_VARIABLE }
 }
 
 fn symbols_for_items(items: &[Item]) -> Vec<Sym> {
@@ -2140,10 +2136,12 @@ mod tests {
     fn hover_param() {
         let offset = SRC.find("dc as Dc").unwrap();
         let h = hover(SRC, offset).unwrap();
-        assert!(h["contents"]["value"]
-            .as_str()
-            .unwrap()
-            .contains("parameter"));
+        assert!(
+            h["contents"]["value"]
+                .as_str()
+                .unwrap()
+                .contains("parameter")
+        );
     }
 
     #[test]
@@ -2169,9 +2167,11 @@ mod tests {
         assert_eq!(arr[0]["name"], "App");
         assert_eq!(arr[0]["kind"], KIND_CLASS);
         let children = arr[0]["children"].as_array().unwrap();
-        assert!(children
-            .iter()
-            .any(|c| c["name"] == "onUpdate" && c["kind"] == KIND_METHOD));
+        assert!(
+            children
+                .iter()
+                .any(|c| c["name"] == "onUpdate" && c["kind"] == KIND_METHOD)
+        );
         assert!(children.iter().any(|c| c["name"] == "counter"));
     }
 
@@ -2236,8 +2236,7 @@ mod tests {
 
     #[test]
     fn enum_member_uses_filtered_by_owner() {
-        let src =
-            "enum Color {\n  RED,\n  BLUE\n}\nenum Size {\n  RED,\n  BIG\n}\nvar c = Color.RED;\nvar s = Size.RED;\n";
+        let src = "enum Color {\n  RED,\n  BLUE\n}\nenum Size {\n  RED,\n  BIG\n}\nvar c = Color.RED;\nvar s = Size.RED;\n";
         let uses = uses_in_mode(src, "RED", true, Some(Span::new(0, 0)), Some("Color"));
         let texts: Vec<&str> = uses
             .iter()

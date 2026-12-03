@@ -5,7 +5,7 @@ use std::path::PathBuf;
 
 use monkey_parser::ast::*;
 use monkey_parser::visit::Visitor;
-use monkey_parser::{parse, ParseResult};
+use monkey_parser::{ParseResult, parse};
 
 fn fixture(name: &str) -> String {
     let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
@@ -271,10 +271,11 @@ fn path_expressions_collapse() {
 fn malformed_recovers_and_continues() {
     let r = parse_fixture("malformed.txt");
     assert!(!r.diagnostics.is_empty());
-    assert!(r
-        .diagnostics
-        .iter()
-        .all(|d| d.code == "PARSE001" || d.code.starts_with("LEX")));
+    assert!(
+        r.diagnostics
+            .iter()
+            .all(|d| d.code == "PARSE001" || d.code.starts_with("LEX"))
+    );
 
     // Both classes and the function after the broken one must survive.
     let cls = classes(&r);

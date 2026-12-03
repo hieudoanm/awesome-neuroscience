@@ -7,7 +7,7 @@
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use crate::intel::{collect_decls, Decl};
+use crate::intel::{Decl, collect_decls};
 
 /// One indexed source file.
 pub struct IndexedFile {

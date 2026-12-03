@@ -11,7 +11,7 @@ use monkey_core::{Diagnostic, Span};
 use monkey_parser::ast::*;
 use monkey_parser::visit::Visitor;
 use monkey_project::Project;
-use monkey_sdk::device::{find_device, ApiSurface};
+use monkey_sdk::device::{ApiSurface, find_device};
 
 /// One file's API diagnostics, ready for `print_diagnostics`.
 pub struct FileApiDiags {

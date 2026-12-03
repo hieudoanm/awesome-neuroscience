@@ -6,5 +6,5 @@
 mod lexer;
 mod token;
 
-pub use lexer::{is_control_keyword, lex, lex_full, LexResult};
-pub use token::{Token, TokenKind, CONTROL_KEYWORDS, KEYWORDS};
+pub use lexer::{LexResult, is_control_keyword, lex, lex_full};
+pub use token::{CONTROL_KEYWORDS, KEYWORDS, Token, TokenKind};

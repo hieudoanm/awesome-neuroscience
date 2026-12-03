@@ -6,7 +6,7 @@
 
 use monkey_core::Diagnostic;
 use monkey_project::Project;
-use monkey_sdk::device::{find_device, Device};
+use monkey_sdk::device::{Device, find_device};
 
 /// Normalize an app-type or compiler.json type for comparison:
 /// `watch-app`/`watchApp`/`WATCHFACE` all → `watchapp`/`watchface`.

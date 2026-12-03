@@ -12,7 +12,7 @@ mod text;
 
 pub use config::LintConfig;
 pub use monkey_core::Diagnostic;
-pub use registry::{rule, Category, Rule, RULES};
+pub use registry::{Category, RULES, Rule, rule};
 
 use monkey_parser::ast::SourceFile;
 use monkey_parser::parse;

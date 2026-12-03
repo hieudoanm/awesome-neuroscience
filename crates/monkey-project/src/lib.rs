@@ -11,5 +11,5 @@ pub mod xml;
 pub use jungle::Jungle;
 pub use manifest::{Application, Manifest};
 pub use project::{
-    check_files, discover, discover_from, is_project_root, load, Project, MAX_DEPTH,
+    MAX_DEPTH, Project, check_files, discover, discover_from, is_project_root, load,
 };

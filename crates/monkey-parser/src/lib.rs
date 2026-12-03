@@ -8,4 +8,4 @@ pub mod ast;
 mod parser;
 pub mod visit;
 
-pub use parser::{parse, ParseResult};
+pub use parser::{ParseResult, parse};

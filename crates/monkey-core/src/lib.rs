@@ -15,6 +15,6 @@ mod span;
 pub use diagnostic::{CodeSuggestion, Diagnostic, Severity};
 pub use map::SourceMap;
 pub use render::{
-    diagnostics_json, diagnostics_json_all, diagnostics_sarif, render_diagnostics, FileDiagnostics,
+    FileDiagnostics, diagnostics_json, diagnostics_json_all, diagnostics_sarif, render_diagnostics,
 };
 pub use span::Span;

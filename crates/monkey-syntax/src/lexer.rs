@@ -11,7 +11,7 @@
 
 use monkey_core::{Diagnostic, Span};
 
-use crate::token::{Token, TokenKind, CONTROL_KEYWORDS, KEYWORDS};
+use crate::token::{CONTROL_KEYWORDS, KEYWORDS, Token, TokenKind};
 
 /// Multi-character operators, longest first.
 const MULTI_PUNCT: &[&str] = &[
@@ -477,7 +477,9 @@ mod tests {
 
     #[test]
     fn lex_full_clean_source_has_no_diags() {
-        let r = lex_full("using Toybox.System;\nclass A {\n  function f() as Void {\n    var s = \"hi\";\n  }\n}\n");
+        let r = lex_full(
+            "using Toybox.System;\nclass A {\n  function f() as Void {\n    var s = \"hi\";\n  }\n}\n",
+        );
         assert!(r.diagnostics.is_empty());
         assert_eq!(r.tokens.last().unwrap().kind, TokenKind::Eof);
     }

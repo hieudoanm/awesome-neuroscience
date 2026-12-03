@@ -25,7 +25,7 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 use monkey_core::{
-    diagnostics_json_all, diagnostics_sarif, render_diagnostics, Diagnostic, FileDiagnostics,
+    Diagnostic, FileDiagnostics, diagnostics_json_all, diagnostics_sarif, render_diagnostics,
 };
 
 mod api_check;
@@ -33,8 +33,8 @@ mod build;
 mod manifest_check;
 mod manifest_edit;
 mod scaffold;
-use monkey_formatter::{format_source, FormatOptions, LineEnding};
-use monkey_linter::{lint_monkeyc_config, lint_text_config, LintConfig};
+use monkey_formatter::{FormatOptions, LineEnding, format_source};
+use monkey_linter::{LintConfig, lint_monkeyc_config, lint_text_config};
 
 const USAGE: &str = "\
 monkey — Monkey C toolchain
@@ -1129,7 +1129,9 @@ fn cmd_new(args: &[String]) -> ExitCode {
     let pos = positional(&rest);
     let Some(dir) = pos.first() else {
         eprintln!("monkey new: missing directory");
-        eprintln!("usage: monkey new <dir> [--name Name] [--type watchface|datafield|watchapp|widget|barrel] [--device id] [--min-api 1.2.0]");
+        eprintln!(
+            "usage: monkey new <dir> [--name Name] [--type watchface|datafield|watchapp|widget|barrel] [--device id] [--min-api 1.2.0]"
+        );
         return ExitCode::from(2);
     };
     let app_type = flag_value(&flags, "--type")
@@ -1167,7 +1169,9 @@ fn cmd_new(args: &[String]) -> ExitCode {
                 println!("created {}", f.display());
             }
             if no_devices {
-                println!("note: manifest has no <iq:product> entries — pass --device or edit manifest.xml");
+                println!(
+                    "note: manifest has no <iq:product> entries — pass --device or edit manifest.xml"
+                );
             }
             println!("next: cd {} && monkey doctor . && monkey build .", dir);
             ExitCode::SUCCESS

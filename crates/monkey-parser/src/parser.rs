@@ -6,7 +6,7 @@
 //! so editor integrations can keep working on incomplete code.
 
 use monkey_core::{Diagnostic, Span};
-use monkey_syntax::{lex_full, Token, TokenKind};
+use monkey_syntax::{Token, TokenKind, lex_full};
 
 use crate::ast::*;
 
@@ -851,7 +851,7 @@ impl Parser {
 
     fn parse_enum(&mut self, start: u32, annotations: Vec<Annotation>) -> EnumDecl {
         self.bump(); // enum
-                     // Anonymous enum (`enum { A, B }`) is allowed inside classes.
+        // Anonymous enum (`enum { A, B }`) is allowed inside classes.
         let name = if self.at("{") {
             Ident::new(self.cur_span(), "")
         } else {
@@ -1666,8 +1666,8 @@ impl Parser {
             }
             "new" => {
                 self.bump(); // new
-                             // Inside `new X(...)`, `X(...)` is a constructor call, not
-                             // a `Method(...)` type — disable method-type parsing here.
+                // Inside `new X(...)`, `X(...)` is a constructor call, not
+                // a `Method(...)` type — disable method-type parsing here.
                 let saved = self.method_type_ok;
                 self.method_type_ok = false;
                 let type_ = self.parse_type();

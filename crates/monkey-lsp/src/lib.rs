@@ -14,7 +14,7 @@ use std::io::{Read, Write};
 use std::path::PathBuf;
 use std::rc::Rc;
 
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
 pub mod data_files;
 mod index;
@@ -247,19 +247,21 @@ impl Server {
                     .doc_text(&params)
                     .filter(|(_, lang, _)| lang != "jungle")
                     .map(|(_, _, src)| {
-                        json!(intel::folding_ranges(&src)
-                            .iter()
-                            .map(|f| {
-                                let mut o = json!({
-                                    "startLine": f.start_line,
-                                    "endLine": f.end_line,
-                                });
-                                if let Some(k) = f.kind {
-                                    o["kind"] = json!(k);
-                                }
-                                o
-                            })
-                            .collect::<Vec<_>>())
+                        json!(
+                            intel::folding_ranges(&src)
+                                .iter()
+                                .map(|f| {
+                                    let mut o = json!({
+                                        "startLine": f.start_line,
+                                        "endLine": f.end_line,
+                                    });
+                                    if let Some(k) = f.kind {
+                                        o["kind"] = json!(k);
+                                    }
+                                    o
+                                })
+                                .collect::<Vec<_>>()
+                        )
                     })
                     .unwrap_or_else(|| json!([]));
                 out.response = Some(json!({"jsonrpc": "2.0", "id": id, "result": result}));
@@ -269,16 +271,18 @@ impl Server {
                     .doc_text(&params)
                     .filter(|(_, lang, _)| lang != "jungle")
                     .map(|(_, _, src)| {
-                        json!(intel::inlay_hints(&src)
-                            .iter()
-                            .map(|(pos, label)| json!({
-                                "position": position_at_byte(&src, *pos),
-                                "label": label,
-                                "kind": 1,
-                                "paddingLeft": false,
-                                "paddingRight": true,
-                            }))
-                            .collect::<Vec<_>>())
+                        json!(
+                            intel::inlay_hints(&src)
+                                .iter()
+                                .map(|(pos, label)| json!({
+                                    "position": position_at_byte(&src, *pos),
+                                    "label": label,
+                                    "kind": 1,
+                                    "paddingLeft": false,
+                                    "paddingRight": true,
+                                }))
+                                .collect::<Vec<_>>()
+                        )
                     })
                     .unwrap_or_else(|| json!([]));
                 out.response = Some(json!({"jsonrpc": "2.0", "id": id, "result": result}));
@@ -1177,36 +1181,38 @@ impl Server {
                 .then_with(|| a.0.path.cmp(&b.0.path))
         });
         decls.truncate(200);
-        json!(decls
-            .iter()
-            .map(|(f, d)| {
-                let kind = match d.kind {
-                    "class" => 5,
-                    "method" => 6,
-                    "field" => 8,
-                    "enum" => 10,
-                    "function" => 12,
-                    "enum-member" => 22,
-                    _ => 13, // variable/param
-                };
-                let mut detail = d.detail.clone();
-                if let Some(p) = &d.parent {
-                    detail = format!("{} — {}", detail, p);
-                }
-                json!({
-                    "name": d.name,
-                    "kind": kind,
-                    "detail": detail,
-                    "location": {
-                        "uri": f.uri,
-                        "range": {
-                            "start": position_at_byte(&f.src, d.name_span.start as usize),
-                            "end": position_at_byte(&f.src, d.name_span.end as usize),
+        json!(
+            decls
+                .iter()
+                .map(|(f, d)| {
+                    let kind = match d.kind {
+                        "class" => 5,
+                        "method" => 6,
+                        "field" => 8,
+                        "enum" => 10,
+                        "function" => 12,
+                        "enum-member" => 22,
+                        _ => 13, // variable/param
+                    };
+                    let mut detail = d.detail.clone();
+                    if let Some(p) = &d.parent {
+                        detail = format!("{} — {}", detail, p);
+                    }
+                    json!({
+                        "name": d.name,
+                        "kind": kind,
+                        "detail": detail,
+                        "location": {
+                            "uri": f.uri,
+                            "range": {
+                                "start": position_at_byte(&f.src, d.name_span.start as usize),
+                                "end": position_at_byte(&f.src, d.name_span.end as usize),
+                            },
                         },
-                    },
+                    })
                 })
-            })
-            .collect::<Vec<_>>())
+                .collect::<Vec<_>>()
+        )
     }
 
     /// Base identifier of a `X.` member-access prefix ending at `offset`,
@@ -1878,10 +1884,12 @@ mod tests {
             Some(3),
         ));
         let resp = out.response.unwrap();
-        assert!(resp["result"]["contents"]["value"]
-            .as_str()
-            .unwrap()
-            .contains("f("));
+        assert!(
+            resp["result"]["contents"]["value"]
+                .as_str()
+                .unwrap()
+                .contains("f(")
+        );
 
         let out = s.handle(&msg(
             "textDocument/completion",

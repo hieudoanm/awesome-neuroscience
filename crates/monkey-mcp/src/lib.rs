@@ -9,10 +9,10 @@
 
 use std::io::{BufRead, Write};
 
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 
-use monkey_core::{diagnostics_json_all, FileDiagnostics};
-use monkey_formatter::{format_source, FormatOptions};
+use monkey_core::{FileDiagnostics, diagnostics_json_all};
+use monkey_formatter::{FormatOptions, format_source};
 use monkey_linter::{lint_monkeyc, lint_text};
 
 const PROTOCOL_VERSION: &str = "2024-11-05";
