@@ -10,7 +10,7 @@
     "url": "https://hieudoanm.github.io"
   },
   "license": "MIT",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "vscode": "1.149.0"
   },
