@@ -295,4 +295,3 @@ PY
   preview task calls the `monkey-c-preview` command installed on `PATH`.
 - The graphics simulator requires a local Connect IQ SDK, a developer key, and a
   running graphical session.
-- Design previews for the watchfaces remain in [`assets/design`](../../../assets/design).
