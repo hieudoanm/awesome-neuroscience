@@ -99,7 +99,11 @@ not ship its own compiler or simulator.
 │   ├── monkey-syntax/          # lexer + tokens
 │   ├── monkey-parser/          # parser + AST + visitor
 │   ├── monkey-formatter/       # Monkey C / Jungle formatter
-│   └── monkey-linter/          # lint rules
+│   ├── monkey-linter/          # lint rules
+│   ├── monkey-project/         # project discovery: monkey.jungle + manifest.xml
+│   ├── monkey-sdk/             # Connect IQ SDK and device discovery
+│   ├── monkey-lsp/             # minimal language server (lint diagnostics)
+│   └── monkey-mcp/             # MCP server exposing the toolchain over stdio
 ├── packages/
 │   ├── README.md               # editor extensions overview
 │   ├── extensions/
