@@ -1,119 +1,146 @@
-// Validate resources.csv — the canonical dataset for awesome-neuroscience.
-// Run: node scripts/validate.ts  (Node 26 strips types natively)
+// Validate resources.csv + collections.json — the canonical dataset for
+// awesome-neuroscience. Run: node scripts/validate.ts
+// (Node 26 strips types natively)
+//
+// Errors fail CI; warnings are printed for human review and do not fail.
 
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const REQUIRED_COLUMNS = [
-  'name',
-  'description',
-  'city',
-  'country',
-  'category',
-  'subcategory',
-  'url',
-] as const;
-const OPTIONAL_URL_COLUMNS = [
-  'github_url',
-  'linkedin_url',
-  'instagram_url',
-  'twitter_url',
-  'youtube_url',
-] as const;
-const CSV_PATH = join(
-  dirname(fileURLToPath(import.meta.url)),
-  '..',
-  'resources.csv'
-);
+import { parseResources } from '../resources.ts';
 
-/** Minimal RFC-4180 parser: handles quoted fields, escaped quotes, CRLF. */
-const parseCsv = (text: string): string[][] => {
-  const rows: string[][] = [];
-  let field = '';
-  let row: string[] = [];
-  let inQuotes = false;
+const HERE = dirname(fileURLToPath(import.meta.url));
+const CSV_PATH = join(HERE, '..', 'resources.csv');
+const COLLECTIONS_PATH = join(HERE, '..', 'collections.json');
 
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (inQuotes) {
-      if (ch === '"') {
-        if (text[i + 1] === '"') {
-          field += '"';
-          i++;
-        } else {
-          inQuotes = false;
-        }
-      } else {
-        field += ch;
-      }
-    } else if (ch === '"') {
-      inQuotes = true;
-    } else if (ch === ',') {
-      row.push(field);
-      field = '';
-    } else if (ch === '\n' || ch === '\r') {
-      if (ch === '\r' && text[i + 1] === '\n') i++;
-      row.push(field);
-      field = '';
-      if (row.some((cell) => cell.trim() !== '')) rows.push(row);
-      row = [];
-    } else {
-      field += ch;
-    }
-  }
-  row.push(field);
-  if (row.some((cell) => cell.trim() !== '')) rows.push(row);
-  return rows;
-};
+const STATUSES = ['active', 'archived', 'discontinued', 'unknown'];
+const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
-const fail = (message: string): never => {
-  console.error(`resources.csv: ${message}`);
-  process.exit(1);
-};
-
-const rows = parseCsv(readFileSync(CSV_PATH, 'utf8'));
-const [header, ...records] = rows;
-if (!header) fail('empty file');
-
-const columns = header.map((h) => h.trim());
-for (const col of REQUIRED_COLUMNS) {
-  if (!columns.includes(col)) fail(`missing required column "${col}"`);
-}
-for (const col of OPTIONAL_URL_COLUMNS) {
-  if (!columns.includes(col)) fail(`missing column "${col}"`);
-}
-
-const urlColumns = ['url', ...OPTIONAL_URL_COLUMNS];
-const seenUrls = new Set<string>();
 const errors: string[] = [];
+const warnings: string[] = [];
 
-records.forEach((record, index) => {
-  const line = index + 2; // 1-based + header
-  const get = (name: string): string =>
-    record[columns.indexOf(name)]?.trim() ?? '';
+const items = parseResources(readFileSync(CSV_PATH, 'utf8'));
 
-  for (const col of REQUIRED_COLUMNS) {
-    if (get(col) === '') errors.push(`line ${line}: empty "${col}"`);
+const seenIds = new Set<string>();
+const seenUrls = new Set<string>();
+const seenNames = new Map<string, string>();
+
+for (const item of items) {
+  const label = item.id || item.name || '(unnamed)';
+
+  for (const field of [
+    'name',
+    'id',
+    'description',
+    'category',
+    'subcategory',
+    'url',
+  ] as const) {
+    if (item[field] === '') errors.push(`${label}: empty "${field}"`);
   }
-  for (const col of urlColumns) {
-    const value = get(col);
-    if (value !== '' && !/^https?:\/\//.test(value)) {
-      errors.push(`line ${line}: "${col}" is not an http(s) URL: ${value}`);
+
+  if (item.id !== '' && !ID_PATTERN.test(item.id)) {
+    errors.push(`${label}: id "${item.id}" is not lowercase-hyphen`);
+  }
+  if (seenIds.has(item.id)) errors.push(`${label}: duplicate id`);
+  seenIds.add(item.id);
+
+  if (seenUrls.has(item.url))
+    errors.push(`${label}: duplicate url ${item.url}`);
+  seenUrls.add(item.url);
+
+  for (const url of [
+    item.url,
+    item.githubUrl,
+    item.linkedinUrl,
+    item.instagramUrl,
+    item.twitterUrl,
+    item.youtubeUrl,
+  ]) {
+    if (url !== '' && !/^https?:\/\//.test(url)) {
+      errors.push(`${label}: not an http(s) URL: ${url}`);
     }
   }
-  const url = get('url');
-  if (url !== '') {
-    if (seenUrls.has(url)) errors.push(`line ${line}: duplicate url ${url}`);
-    seenUrls.add(url);
-  }
-});
 
+  if (!STATUSES.includes(item.status)) {
+    errors.push(
+      `${label}: invalid status "${item.status}" (expected ${STATUSES.join('|')})`
+    );
+  }
+  if (
+    item.lastVerified !== '' &&
+    (!DATE_PATTERN.test(item.lastVerified) ||
+      Number.isNaN(Date.parse(item.lastVerified)))
+  ) {
+    errors.push(`${label}: invalid last_verified "${item.lastVerified}"`);
+  }
+
+  const normName = item.name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const prev = seenNames.get(normName);
+  if (prev && prev !== item.id) {
+    warnings.push(
+      `${label}: same name as "${prev}" — confirm these are distinct resources`
+    );
+  }
+  seenNames.set(normName, item.id);
+
+  if (
+    item.category === 'Software' &&
+    /^(global|worldwide|online|remote|n\/a)$/i.test(
+      `${item.city} ${item.country}`.trim()
+    )
+  ) {
+    warnings.push(
+      `${label}: placeholder location "${item.city}, ${item.country}"`
+    );
+  }
+}
+
+// --- collections.json ---
+interface CollectionDef {
+  slug: string;
+  title: string;
+  description: string;
+  ids: string[];
+}
+const collections = (
+  JSON.parse(readFileSync(COLLECTIONS_PATH, 'utf8')) as {
+    collections: CollectionDef[];
+  }
+).collections;
+
+const seenCollectionSlugs = new Set<string>();
+for (const collection of collections) {
+  const cl = collection.slug || '(no slug)';
+  if (collection.title === '' || collection.description === '') {
+    errors.push(`collection ${cl}: missing title or description`);
+  }
+  if (seenCollectionSlugs.has(collection.slug)) {
+    errors.push(`collection ${cl}: duplicate slug`);
+  }
+  seenCollectionSlugs.add(collection.slug);
+
+  const seen = new Set<string>();
+  for (const id of collection.ids ?? []) {
+    if (seen.has(id)) {
+      errors.push(`collection ${cl}: duplicate member id "${id}"`);
+    }
+    seen.add(id);
+    if (!seenIds.has(id)) {
+      errors.push(`collection ${cl}: unknown resource id "${id}"`);
+    }
+  }
+}
+
+for (const warning of warnings) console.warn(`warning: ${warning}`);
 if (errors.length > 0) {
-  for (const error of errors) console.error(`resources.csv: ${error}`);
+  for (const error of errors) console.error(`error: ${error}`);
+  console.error(`${errors.length} error(s), ${warnings.length} warning(s)`);
   process.exit(1);
 }
 
 console.log(
-  `resources.csv OK — ${records.length} entr${records.length === 1 ? 'y' : 'ies'}`
+  `OK — ${items.length} resources, ${collections.length} collections, ${warnings.length} warning(s)`
 );

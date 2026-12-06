@@ -3,14 +3,20 @@
 
 export interface Resource {
   name: string;
+  /** Stable identifier — lowercase-hyphen slug, never renamed. Also the URL slug. */
+  id: string;
   description: string;
   city: string;
   country: string;
   category: string;
   subcategory: string;
+  /** Verification state: active | archived | discontinued | unknown. */
+  status: string;
+  /** ISO date (YYYY-MM-DD) of last manual verification, or empty. */
+  lastVerified: string;
   /** Derived resource kind (Software, Paper, Company, …) — see deriveType. */
   type: string;
-  /** Stable URL slug, unique across the catalogue. */
+  /** URL slug — identical to `id`. */
   slug: string;
   url: string;
   githubUrl: string;
@@ -22,11 +28,14 @@ export interface Resource {
 
 export const RESOURCES_CSV_COLUMNS = [
   'name',
+  'id',
   'description',
   'city',
   'country',
   'category',
   'subcategory',
+  'status',
+  'last_verified',
   'url',
   'github_url',
   'linkedin_url',
@@ -138,24 +147,23 @@ export const parseResources = (csvText: string): Resource[] => {
     RESOURCES_CSV_COLUMNS.map((col) => [col, index(col)])
   ) as Record<(typeof RESOURCES_CSV_COLUMNS)[number], number>;
 
-  const usedSlugs = new Map<string, number>();
   return records.map((record) => {
     const name = record[idx.name]?.trim() ?? '';
+    const id = record[idx.id]?.trim() ?? '';
     const category = record[idx.category]?.trim() ?? '';
     const subcategory = record[idx.subcategory]?.trim() ?? '';
-    const base = slugify(name) || 'resource';
-    const seen = usedSlugs.get(base) ?? 0;
-    usedSlugs.set(base, seen + 1);
-    const slug = seen === 0 ? base : `${base}-${seen + 1}`;
     return {
       name,
+      id,
       description: record[idx.description]?.trim() ?? '',
       city: record[idx.city]?.trim() ?? '',
       country: record[idx.country]?.trim() ?? '',
       category,
       subcategory,
+      status: record[idx.status]?.trim() ?? '',
+      lastVerified: record[idx.last_verified]?.trim() ?? '',
       type: deriveType(category, subcategory),
-      slug,
+      slug: id || slugify(name) || 'resource',
       url: record[idx.url]?.trim() ?? '',
       githubUrl: record[idx.github_url]?.trim() ?? '',
       linkedinUrl: record[idx.linkedin_url]?.trim() ?? '',

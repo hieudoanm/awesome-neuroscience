@@ -12,6 +12,7 @@
   },
   "packageManager": "pnpm@12.26.0",
   "scripts": {
+    "test": "node --test resources.test.ts",
     "validate": "node scripts/validate.ts",
     "export:json": "node scripts/to-json.ts",
     "export:sqlite": "node scripts/to-sqlite.ts",

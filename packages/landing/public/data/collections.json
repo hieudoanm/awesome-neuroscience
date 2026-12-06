@@ -4,131 +4,131 @@
       "slug": "computational-neuroscience",
       "title": "Computational Neuroscience",
       "description": "Simulation, dynamical-systems models and foundation models for understanding neural circuits and brain dynamics.",
-      "resources": [
-        "Brian2",
-        "CEBRA",
-        "LFADS",
-        "POYO",
-        "Neural Data Transformer 3",
-        "Theoretical Neuroscience",
-        "Neuronal Dynamics",
-        "Principles of Neural Science",
-        "Principles of Brain Dynamics",
-        "Spikes: Exploring the Neural Code"
+      "ids": [
+        "brian2-2",
+        "cebra-2",
+        "lfads-2",
+        "poyo",
+        "neural-data-transformer-3",
+        "theoretical-neuroscience",
+        "neuronal-dynamics-2",
+        "principles-of-neural-science",
+        "principles-of-brain-dynamics",
+        "spikes-exploring-the-neural-code"
       ]
     },
     {
       "slug": "neuroimaging-toolkit",
       "title": "Neuroimaging Toolkit",
       "description": "Open-source pipelines and standards for MRI, fMRI, EEG/MEG analysis and neuroimaging data management.",
-      "resources": [
-        "fMRIPrep",
-        "MRIQC",
-        "ANTsPy",
+      "ids": [
+        "fmriprep-2",
+        "mriqc-2",
+        "antspy",
         "dcm2niix",
-        "MRtrix3",
-        "FSL",
-        "FreeSurfer",
-        "SPM",
-        "Nilearn",
-        "Lead-DBS",
-        "The Brain Imaging Data Structure",
-        "NiBabel",
-        "Neurodata Without Borders"
+        "mrtrix3-2",
+        "fsl-2",
+        "freesurfer-2",
+        "spm-2",
+        "nilearn-2",
+        "lead-dbs",
+        "the-brain-imaging-data-structure",
+        "nibabel",
+        "neurodata-without-borders"
       ]
     },
     {
       "slug": "open-neuroscience-data",
       "title": "Open Neuroscience Data",
       "description": "Public archives, repositories and consortium datasets spanning neuroimaging, electrophysiology and anatomy.",
-      "resources": [
-        "OpenNeuro",
-        "OpenNeuro Datasets",
-        "DANDI Archive",
-        "PhysioNet",
-        "CRCNS",
-        "EBRAINS",
-        "GIN",
-        "NDA",
-        "BossDB",
-        "iEEG.org",
-        "BrainMap",
-        "Allen Brain Atlas",
-        "Allen Cell Types",
-        "Human Connectome Project"
+      "ids": [
+        "openneuro-2",
+        "openneuro-datasets",
+        "dandi-archive",
+        "physionet",
+        "crcns",
+        "ebrains",
+        "gin",
+        "nda",
+        "bossdb",
+        "ieegorg",
+        "brainmap",
+        "allen-brain-atlas",
+        "allen-cell-types",
+        "human-connectome-project-2"
       ]
     },
     {
       "slug": "brain-computer-interfaces",
       "title": "Brain–Computer Interfaces",
       "description": "Companies building non-invasive and implantable BCI hardware, from research headsets to clinical neurotechnology.",
-      "resources": [
-        "OpenBCI",
-        "EMOTIV",
-        "Neurable",
-        "Neurosity",
-        "Bitbrain",
-        "Cognixion",
-        "Neurolutions",
-        "Synchron",
-        "Paradromics",
-        "Precision Neuroscience",
-        "Neuralink",
-        "Blackrock Neurotech",
-        "Openwater"
+      "ids": [
+        "openbci",
+        "emotiv",
+        "neurable",
+        "neurosity",
+        "bitbrain",
+        "cognixion",
+        "neurolutions",
+        "synchron",
+        "paradromics",
+        "precision-neuroscience",
+        "neuralink",
+        "blackrock-neurotech",
+        "openwater"
       ]
     },
     {
       "slug": "neuroscience-with-python",
       "title": "Neuroscience with Python",
       "description": "Python libraries for neural data analysis — from spike sorting and calcium imaging to connectomics and behaviour.",
-      "resources": [
-        "MNE-Python",
-        "Nilearn",
-        "NiBabel",
-        "SpikeInterface",
-        "Suite2p",
-        "Suite2p Pipeline",
-        "CaImAn",
-        "DeepLabCut",
-        "SLEAP",
-        "ezTrack",
-        "MiniAn",
-        "VAME",
+      "ids": [
+        "mne-python-2",
+        "nilearn-2",
+        "nibabel",
+        "spikeinterface-2",
+        "suite2p",
+        "suite2p-pipeline",
+        "caiman-2",
+        "deeplabcut-2",
+        "sleap-2",
+        "eztrack",
+        "minian",
+        "vame",
         "spyglass",
-        "DataJoint",
-        "Neural Data Science in Python"
+        "datajoint",
+        "neural-data-science-in-python"
       ]
     },
     {
       "slug": "stroke-and-recovery-research",
       "title": "Stroke & Recovery Research",
       "description": "Clinical and computational research on post-stroke language outcome prediction and recovery.",
-      "resources": [
-        "PLORAS",
-        "The PLORAS Database",
-        "Predicting Language Outcome and Recovery After Stroke",
-        "Predicting Language Outcome After Stroke Using Machine Learning",
-        "Predicting Recovery Following Stroke with Deep Learning",
-        "Testing the Disconnectome Symptom Discoverer Model"
+      "ids": [
+        "ploras",
+        "the-ploras-database",
+        "predicting-language-outcome-and-recovery-after-stroke",
+        "predicting-language-outcome-after-stroke-using-machine-learning",
+        "predicting-recovery-following-stroke-with-deep-learning",
+        "testing-the-disconnectome-symptom-discoverer-model"
       ]
     },
     {
       "slug": "neural-recording",
       "title": "Neural Recording",
       "description": "Hardware and software for extracellular electrophysiology — acquisition, preprocessing and spike sorting.",
-      "resources": [
-        "Neuropixels",
-        "Neuropixels 2.0",
-        "SpikeGLX",
-        "Open Ephys",
-        "Kilosort",
-        "Bombcell",
-        "Trodes",
+      "ids": [
+        "neuropixels",
+        "neuropixels-20",
+        "spikeglx",
+        "open-ephys",
+        "kilosort",
+        "bombcell",
+        "trodes",
         "spyglass",
-        "SpikeInterface",
-        "Suite2p",
-        "CaImAn"
+        "spikeinterface-2",
+        "suite2p",
+        "caiman-2"
       ]
     }
   ]
