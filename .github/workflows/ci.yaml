@@ -34,6 +34,12 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Validate data
         run: pnpm --filter @awesome-neuroscience/data validate
+      - name: Regenerate exports and check freshness
+        run: |
+          pnpm --filter @awesome-neuroscience/data export:json
+          pnpm --filter @awesome-neuroscience/data export:sqlite
+          pnpm --filter @awesome-neuroscience/data export:readme
+          git diff --exit-code -- README.md packages/landing/src/data/resources.json packages/landing/public/data
       - name: Typecheck
         run: pnpm typecheck
       - name: Lint
