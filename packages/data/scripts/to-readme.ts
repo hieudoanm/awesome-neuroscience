@@ -36,7 +36,7 @@ const collections = (
       slug: string;
       title: string;
       description: string;
-      resources: string[];
+      ids: string[];
     }[];
   }
 ).collections;

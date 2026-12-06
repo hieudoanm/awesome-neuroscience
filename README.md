@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-407-2dd4bf)
+![resources](https://img.shields.io/badge/resources-401-2dd4bf)
 ![categories](https://img.shields.io/badge/categories-13-7c6cf0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE)
 [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors)
@@ -33,15 +33,15 @@ website, so the README and site stay consistent.
 
 ## At a glance
 
-| Resources         | Categories        | Types        | Countries        |
+|                   |                   |              |                  |
 | ----------------- | ----------------- | ------------ | ---------------- |
-| **407** resources | **13** categories | **17** types | **22** countries |
+| **401** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
 | Category                                         | Resources |
 | ------------------------------------------------ | --------: |
-| [BCI](#bci)                                      |        16 |
+| [BCI](#bci)                                      |        15 |
 | [Biotech](#biotech)                              |        21 |
 | [Books & Papers](#books--papers)                 |        70 |
 | [Data & Repositories](#data--repositories)       |        21 |
@@ -49,9 +49,9 @@ website, so the README and site stay consistent.
 | [Journals & Societies](#journals--societies)     |        27 |
 | [Neuroethics / Policy](#neuroethics--policy)     |         4 |
 | [Neuroimaging](#neuroimaging)                    |        12 |
-| [Neurotechnology](#neurotechnology)              |        22 |
+| [Neurotechnology](#neurotechnology)              |        18 |
 | [Open Science & Funding](#open-science--funding) |        11 |
-| [Pharma](#pharma)                                |        18 |
+| [Pharma](#pharma)                                |        17 |
 | [Research Institutes](#research-institutes)      |        13 |
 | [Software](#software)                            |        85 |
 
@@ -136,11 +136,10 @@ search, filtering by type and country, and a page per resource.
 ### Non-Invasive
 
 - **[Bitbrain](https://www.bitbrain.co/)** — Wearable EEG headset company
-  serving research, clinical and BCI applications · _Zaragoza, Spain_
+  serving research, clinical and BCI applications, with digital biomarkers for
+  mental health · _Zaragoza, Spain_
 - **[Cognixion](https://cognixion.com/)** — Developer of BoostAR, BCI-controlled
   augmented-reality glasses for ALS and paralysis · _Beverly, USA_
-- **[EMOTIV](https://www.emotiv.com/)** — EEG headset company for brain-computer
-  interfaces, research and mental fitness · _San Francisco, USA_
 - **[Neurolutions](https://neurolutions.com/)** — Developer of IpsiHand, a
   wearable BCI restoring hand function after stroke · _Waterloo, Canada_
 - **[Neurosity](https://neurosity.co/)** — Developer of the Notion EEG headset
@@ -163,8 +162,9 @@ search, filtering by type and country, and a page per resource.
   psilocybin therapy for treatment-resistant depression · _London, UK_
 - **[Cybin](https://cybin.com/)** — Psychedelic medicine company developing
   deuterated psilocybin and other CNS therapies · _Toronto, Canada_
-- **[GH Research](https://ghres.com/)** — Developer of ghrelin-receptor agonist
-  ulotaront for schizophrenia and related disorders · _Oxford, UK_
+- **[GH Research](https://ghres.com/)** — Clinical-stage biopharmaceutical
+  developing mebufotenin (5-MeO-DMT) therapies — GH001 (inhaled) and GH002 (IV)
+  — for treatment-resistant depression and related disorders · _Oxford, UK_
 - **[MindMed](https://mindmed.co/)** — Clinical-stage psychedelic medicine
   company developing MM120 for anxiety and other mental health conditions · _New
   York, USA_
@@ -901,8 +901,6 @@ search, filtering by type and country, and a page per resource.
   Bioelectronic medicine company — GSK and Verily joint venture · _London, UK_
 - **[LivaNova](https://www.livanova.com)** — Implantable VNS and DBS systems for
   neurological disorders · _London, UK_
-- **[Neuroelectrics](https://neuroelectrics.com)** — Transcranial electrical
-  stimulation (tES) devices for research and clinics · _Barcelona, Spain_
 - **[Neurolief](https://neurolief.com)** — Percutaneous electrical nerve field
   stimulation for migraine and fibromyalgia · _New York, USA_
 - **[Neuromod](https://neuromod.com/)** — Lenire bimodal neuromodulation device
@@ -920,12 +918,10 @@ search, filtering by type and country, and a page per resource.
 
 - **[Apollo Neuro](https://apolloneuro.com)** — Vibration wearable delivering
   touch therapy for stress and sleep · _Boston, USA_
-- **[Bitbrain](https://bitbrain.com)** — Wearable EEG devices and digital
-  biomarkers for mental health · _Zaragoza, Spain_
 - **[BrainCo](https://brainco.com)** — Non-invasive EEG headbands and
   brain-health wearables · _Boston, USA_
-- **[Emotiv](https://www.emotiv.com)** — EEG headsets and software for
-  brain-data research and neurofeedback · _San Francisco, USA_
+- **[EMOTIV](https://www.emotiv.com)** — EEG headset company for brain-computer
+  interfaces, research, neurofeedback and mental fitness · _San Francisco, USA_
 - **[Muse (InteraXon)](https://choosemuse.com)** — Consumer EEG headband for
   meditation, sleep and focus · _Toronto, Canada_
 - **[NAOX](https://www.naox.tech/en/)** — FDA-cleared in-ear EEG for clinical
@@ -933,14 +929,10 @@ search, filtering by type and country, and a page per resource.
 - **[Neurable](https://www.neurable.com/)** — Consumer neurotechnology — EEG
   headphones and apps for focus, calm and sleep · _Boston, USA_
 - **[Neuroelectrics](https://www.neuroelectrics.com/)** — Maker of Enobio
-  wearable EEG caps and Starstim non-invasive brain stimulation systems ·
+  wearable EEG caps and Starstim non-invasive brain stimulation (tES) systems ·
   _Barcelona, Spain_
-- **[Neurosity](https://neurosity.co)** — Open-source EEG hardware and software
-  for brain–computer interfacing · _San Diego, USA_
 - **[NeuroSky](https://neurosky.com)** — Consumer-grade EEG sensors and
   brainwave-sensing modules · _San Diego, USA_
-- **[OpenBCI](https://openbci.com)** — Open-source EEG and biosignal acquisition
-  hardware · _New York, USA_
 
 ## Open Science & Funding
 
@@ -1023,11 +1015,9 @@ search, filtering by type and country, and a page per resource.
 - **[Supernus Pharmaceuticals](https://www.supernus.com/)** — CNS-focused
   pharmaceutical company with CNS drug-delivery platform technologies ·
   _Skillman, USA_
-- **[UCB](https://www.ucb.com)** — Biopharmaceutical company focused on
-  immunology and neurology (epilepsy) · _Brussels, Belgium_
-- **[UCB](https://www.ucb.com/)** — Belgian biopharmaceutical company with a
-  major neuroscience franchise spanning neurology and immunology · _Brussels,
-  Belgium_
+- **[UCB](https://www.ucb.com)** — Belgian biopharmaceutical company with a
+  major neuroscience franchise spanning neurology and immunology (epilepsy) ·
+  _Brussels, Belgium_
 
 ## Research Institutes
 
@@ -1087,7 +1077,7 @@ search, filtering by type and country, and a page per resource.
   [GitHub](https://github.com/AdaptiveMotorControlLab/CEBRA)
 - **[LFADS](https://github.com/arsedler9/lfads-torch)** — Latent Factor Analysis
   via dynamical Systems — recurrent models of neural population dynamics ·
-  _Global, Worldwide_ · [GitHub](https://github.com/arsedler9/lfads-torch)
+  [GitHub](https://github.com/arsedler9/lfads-torch)
 - **[NDT3](https://github.com/zhd96/ndt3)** — Neural Data Transformer —
   foundation-model architecture for neural population forecasting · _Atlanta,
   USA_ · [GitHub](https://github.com/zhd96/ndt3)
@@ -1099,7 +1089,7 @@ search, filtering by type and country, and a page per resource.
   for training and evaluating neuroscience-inspired agents · _Paris, France_ ·
   [GitHub](https://github.com/neurogym/neurogym)
 - **[POYO](https://github.com/neuro-galaxy/POYO)** — Foundation model for neural
-  population activity across brain areas and species · _Global, Worldwide_ ·
+  population activity across brain areas and species ·
   [GitHub](https://github.com/neuro-galaxy/POYO)
 
 ### Behavior Tracking
@@ -1146,8 +1136,7 @@ search, filtering by type and country, and a page per resource.
   framework for reproducible neuroscience data pipelines and pipelines-as-code ·
   _Basel, Switzerland_ · [X](https://github.com/datajoint/datajoint-python)
 - **[heudiconv](https://github.com/nipy/heudiconv)** — DICOM to BIDS dataset
-  conversion tool · _Worldwide, Worldwide_ ·
-  [GitHub](https://github.com/nipy/heudiconv)
+  conversion tool · [GitHub](https://github.com/nipy/heudiconv)
 - **[Neurodata Without Borders](https://nwb.org)** — Open standard data format
   for cellular neurophysiology · _Berkeley, USA_ ·
   [GitHub](https://github.com/NeurodataWithoutBorders/nwb)
@@ -1217,10 +1206,10 @@ search, filtering by type and country, and a page per resource.
   electrophysiology data I/O · _London, UK_ ·
   [GitHub](https://github.com/NeuralEnsemble/python-neo)
 - **[Open Ephys](https://open-ephys.org/)** — Open-source plugin-based platform
-  for extracellular electrophysiology acquisition · _Worldwide, Worldwide_ ·
+  for extracellular electrophysiology acquisition ·
   [GitHub](https://github.com/open-ephys/plugin-GUI)
 - **[Phy](https://phy.cortexlab.net/)** — Interactive viewer and editor for
-  large-scale electrophysiology recordings · _Worldwide, Worldwide_ ·
+  large-scale electrophysiology recordings ·
   [GitHub](https://github.com/cortex-lab/phy)
 - **[PyNWB](https://pynwb.readthedocs.io)** — Python API for Neurodata Without
   Borders (NWB) neurophysiology files · _Berkeley, USA_ ·
@@ -1269,7 +1258,7 @@ search, filtering by type and country, and a page per resource.
   · _Philadelphia, USA_ · [GitHub](https://github.com/ANTsX/ANTsPy)
 - **[C-PAC](https://github.com/FCP-INDI/C-PAC)** — Configurable Pipeline for the
   Analysis of Connectomes, a containerized fMRI processing pipeline ·
-  _Worldwide, Worldwide_ · [GitHub](https://github.com/FCP-INDI/C-PAC)
+  [GitHub](https://github.com/FCP-INDI/C-PAC)
 - **[Clinica](https://github.com/aramis-lab/clinica)** — Python toolbox for
   clinical neuroimaging studies and biomarker research · _Paris, France_ ·
   [GitHub](https://github.com/aramis-lab/clinica)
@@ -1317,7 +1306,7 @@ search, filtering by type and country, and a page per resource.
 ### Neural Simulation
 
 - **[Arbor](https://arbor-sim.github.io)** — High-performance library for
-  simulation of structured neural circuits · _Global, Worldwide_ ·
+  simulation of structured neural circuits ·
   [GitHub](https://github.com/arbor-sim/arbor)
 - **[BindsNET](https://www.bindsnet.org)** — Package for simulating spiking
   neural networks with PyTorch · _Santa Cruz, USA_ ·

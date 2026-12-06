@@ -44,20 +44,23 @@ const collectionDefs = (
       slug: string;
       title: string;
       description: string;
-      resources: string[];
+      ids: string[];
     }[];
   }
 ).collections;
 
-/** Curated collections resolved against the catalogue by resource name. */
+const byId = new Map(resources.map((resource) => [resource.id, resource]));
+
+/** Curated collections resolved against the catalogue by stable resource id. */
 export const getCollections = (): Collection[] =>
   collectionDefs.map((def) => ({
     slug: def.slug,
     title: def.title,
     description: def.description,
-    resources: def.resources.flatMap((name) =>
-      resources.filter((resource) => resource.name === name)
-    ),
+    resources: def.ids.flatMap((id) => {
+      const resource = byId.get(id);
+      return resource ? [resource] : [];
+    }),
   }));
 
 export const getCollectionBySlug = (slug: string): Collection | undefined =>
