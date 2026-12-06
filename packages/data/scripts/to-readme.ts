@@ -92,18 +92,14 @@ const slugify = (text: string): string =>
 const countByCategory = (name: string): number =>
   items.filter((item) => item.category === name).length;
 
-// Two-column category navigation: rows of "**[Name](#anchor)** — N".
-const categoryRows: string[] = [];
-for (let i = 0; i < categories.length; i += 2) {
-  const cells = [i, i + 1]
-    .filter((j) => j < categories.length)
-    .map((j) => {
-      const cat = categories[j];
-      return `**[${cat}](#${slugify(cat)})** — ${countByCategory(cat)}`;
-    });
-  categoryRows.push(`<tr><td>${cells[0]}</td><td>${cells[1] ?? ''}</td></tr>`);
-}
-const categoryNav = `<table>\n${categoryRows.join('\n')}\n</table>`;
+// Category navigation table: name (anchor link) + resource count.
+const categoryNav = [
+  '| Category | Resources |',
+  '| -------- | --------: |',
+  ...categories.map(
+    (cat) => `| [${cat}](#${slugify(cat)}) | ${countByCategory(cat)} |`
+  ),
+].join('\n');
 
 // One entry per name; prefer the non-paper/software record when a name
 // appears both as a methods paper and as the tool itself.

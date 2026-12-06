@@ -19,7 +19,7 @@ const NotFound: FC = () => (
         The link may be outdated — head back to the directory.
       </p>
       <Link href="/" className="btn btn-primary mt-8">
-        Back to awesome-neuroscience
+        Back to Awesome Neuroscience
       </Link>
     </div>
   </main>

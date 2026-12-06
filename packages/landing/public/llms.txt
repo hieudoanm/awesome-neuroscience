@@ -1,0 +1,25 @@
+# Awesome Neuroscience
+
+> An open knowledge directory for neuroscience — a curated catalogue of tools, datasets, research, institutions and education across the brain-science ecosystem. 407 resources in 13 categories, maintained as open data.
+
+- Repository: https://github.com/hieudoanm/awesome-neuroscience
+- Site: https://hieudoanm.github.io/awesome-neuroscience/
+- Data (CSV): https://hieudoanm.github.io/awesome-neuroscience/data/resources.csv
+- Data (JSON collections): https://hieudoanm.github.io/awesome-neuroscience/data/collections.json
+- Contributing: https://github.com/hieudoanm/awesome-neuroscience/blob/master/CONTRIBUTING.md
+
+## Collections
+
+- [All collections](https://hieudoanm.github.io/awesome-neuroscience/collections)
+- [Computational Neuroscience](https://hieudoanm.github.io/awesome-neuroscience/collections/computational-neuroscience)
+- [Neuroimaging Toolkit](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroimaging-toolkit)
+- [Open Neuroscience Data](https://hieudoanm.github.io/awesome-neuroscience/collections/open-neuroscience-data)
+- [Brain–Computer Interfaces](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-computer-interfaces)
+- [Neuroscience with Python](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-with-python)
+- [Stroke & Recovery Research](https://hieudoanm.github.io/awesome-neuroscience/collections/stroke-and-recovery-research)
+- [Neural Recording](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-recording)
+
+## Directory
+
+- [Full directory with search and filters](https://hieudoanm.github.io/awesome-neuroscience/)
+- Per-resource pages live at `/resources/<slug>` (e.g. `/resources/mne-python`); the sitemap at `/sitemap.xml` lists all of them.

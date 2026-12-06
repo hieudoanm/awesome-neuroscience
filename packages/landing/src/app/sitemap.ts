@@ -7,7 +7,7 @@ const SITE_URL = 'https://hieudoanm.github.io/awesome-neuroscience/';
 
 const sitemap = (): MetadataRoute.Sitemap => [
   { url: `${SITE_URL}`, changeFrequency: 'weekly', priority: 1 },
-  { url: `${SITE_URL}series`, changeFrequency: 'monthly', priority: 0.8 },
+
   { url: `${SITE_URL}collections`, changeFrequency: 'monthly', priority: 0.7 },
   ...getCollections().map((collection) => ({
     url: `${SITE_URL}collections/${collection.slug}`,

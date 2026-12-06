@@ -33,21 +33,27 @@ website, so the README and site stay consistent.
 
 ## At a glance
 
-|                   |                   |              |                  |
+| Resources         | Categories        | Types        | Countries        |
 | ----------------- | ----------------- | ------------ | ---------------- |
 | **407** resources | **13** categories | **17** types | **22** countries |
 
 ## Explore categories
 
-<table>
-<tr><td>**[BCI](#bci)** — 16</td><td>**[Biotech](#biotech)** — 21</td></tr>
-<tr><td>**[Books & Papers](#books--papers)** — 70</td><td>**[Data & Repositories](#data--repositories)** — 21</td></tr>
-<tr><td>**[Education](#education)** — 87</td><td>**[Journals & Societies](#journals--societies)** — 27</td></tr>
-<tr><td>**[Neuroethics / Policy](#neuroethics--policy)** — 4</td><td>**[Neuroimaging](#neuroimaging)** — 12</td></tr>
-<tr><td>**[Neurotechnology](#neurotechnology)** — 22</td><td>**[Open Science & Funding](#open-science--funding)** — 11</td></tr>
-<tr><td>**[Pharma](#pharma)** — 18</td><td>**[Research Institutes](#research-institutes)** — 13</td></tr>
-<tr><td>**[Software](#software)** — 85</td><td></td></tr>
-</table>
+| Category                                         | Resources |
+| ------------------------------------------------ | --------: |
+| [BCI](#bci)                                      |        16 |
+| [Biotech](#biotech)                              |        21 |
+| [Books & Papers](#books--papers)                 |        70 |
+| [Data & Repositories](#data--repositories)       |        21 |
+| [Education](#education)                          |        87 |
+| [Journals & Societies](#journals--societies)     |        27 |
+| [Neuroethics / Policy](#neuroethics--policy)     |         4 |
+| [Neuroimaging](#neuroimaging)                    |        12 |
+| [Neurotechnology](#neurotechnology)              |        22 |
+| [Open Science & Funding](#open-science--funding) |        11 |
+| [Pharma](#pharma)                                |        18 |
+| [Research Institutes](#research-institutes)      |        13 |
+| [Software](#software)                            |        85 |
 
 ## Featured collections
 

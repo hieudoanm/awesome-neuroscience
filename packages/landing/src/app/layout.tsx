@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import type { FC, ReactNode } from 'react';
 import Footer from '@/components/molecules/Footer';
@@ -22,8 +22,8 @@ const SITE_URL = 'https://hieudoanm.github.io/awesome-neuroscience';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'awesome-neuroscience — curated neuroscience directory',
-    template: '%s — awesome-neuroscience',
+    default: 'Awesome Neuroscience — curated neuroscience directory',
+    template: '%s — Awesome Neuroscience',
   },
   description:
     'A curated directory of neuroscience resources — companies, research groups, tools, datasets, and communities — searchable by category.',
@@ -32,7 +32,9 @@ export const metadata: Metadata = {
       { url: `${BASE}/favicon.ico`, sizes: 'any' },
       { url: `${BASE}/favicon.svg`, type: 'image/svg+xml' },
     ],
+    apple: `${BASE}/apple-touch-icon.png`,
   },
+  manifest: `${BASE}/manifest.json`,
   keywords: [
     'neuroscience',
     'awesome list',
@@ -43,7 +45,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'hieudoan', url: GITHUB }],
   category: 'science',
   openGraph: {
-    title: 'awesome-neuroscience — curated neuroscience directory',
+    title: 'Awesome Neuroscience — curated neuroscience directory',
     description:
       'Companies, tools, datasets and communities across the neuroscience landscape — searchable and filterable.',
     images: ['/og.png'],
@@ -55,12 +57,16 @@ const JSON_LD = {
   '@graph': [
     {
       '@type': 'WebSite',
-      name: 'awesome-neuroscience',
+      name: 'Awesome Neuroscience',
       url: `${SITE_URL}/`,
       description:
         'A curated directory of neuroscience resources — companies, research groups, tools, datasets, and communities.',
     },
   ],
+};
+
+export const viewport: Viewport = {
+  themeColor: '#10182b',
 };
 
 const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
@@ -77,17 +83,14 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
         <Navbar
-          name="awesome-neuroscience"
+          name="Awesome Neuroscience"
           logoSrc={LOGO}
-          links={[
-            { label: 'Collections', href: '/collections' },
-            { label: 'Series', href: '/series' },
-          ]}
+          links={[{ label: 'Collections', href: '/collections' }]}
           githubUrl={GITHUB}
         />
         {children}
         <Footer
-          name="awesome-neuroscience"
+          name="Awesome Neuroscience"
           tagline="Curated neuroscience directory · MIT"
           githubUrl={GITHUB}
         />

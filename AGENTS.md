@@ -44,7 +44,7 @@ pnpm --filter @awesome-neuroscience/data validate   # CSV well-formedness
   (`packages/data/resources.ts`) — do not add CSV columns for them. Collections
   reference resources by exact `name`.
 - Routes: `/` (hero + directory), `/resources/[slug]` (407 SSG pages),
-  `/collections` + `/collections/[slug]`, `/series`.
+  `/collections` + `/collections/[slug]`.
 - `packages/landing` is a static export (`output: "export"`); no API routes, no
   server features. `basePath` is `/awesome-neuroscience` in production.
 - Landing `src/components/molecules/` files follow the shared cross-repo

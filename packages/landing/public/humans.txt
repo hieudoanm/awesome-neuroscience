@@ -1,0 +1,9 @@
+/* TEAM */
+Project: Awesome Neuroscience
+Site: https://hieudoanm.github.io/awesome-neuroscience/
+Source: https://github.com/hieudoanm/awesome-neuroscience
+
+/* SITE */
+Last update: 2026-12-06
+Language: English
+Doctype: HTML5

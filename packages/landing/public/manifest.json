@@ -1,0 +1,23 @@
+{
+  "name": "Awesome Neuroscience",
+  "short_name": "Neuroscience",
+  "description": "An open knowledge directory for neuroscience — tools, data, research, institutions and education.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10182b",
+  "theme_color": "#10182b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
