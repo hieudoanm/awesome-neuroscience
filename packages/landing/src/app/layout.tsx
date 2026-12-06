@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google';
 import type { FC, ReactNode } from 'react';
 import Footer from '@/components/molecules/Footer';
 import Navbar from '@/components/molecules/Navbar';
+import ServiceWorkerRegister from '@/components/ServiceWorkerRegister';
 import './globals.css';
 
 const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('awesome-neuroscience-theme');if(!t){t='awesome-neuroscience-dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
@@ -82,6 +83,7 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
+        <ServiceWorkerRegister />
         <Navbar
           name="Awesome Neuroscience"
           logoSrc={LOGO}
