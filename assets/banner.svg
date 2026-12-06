@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Awesome Neuroscience — an open knowledge directory for neuroscience">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="#10182b"/>
+  <g stroke="#e8e6e3" stroke-opacity="0.045">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200"/>
+    <path d="M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360M420 0V360M480 0V360M540 0V360M600 0V360M660 0V360M720 0V360M780 0V360M840 0V360M900 0V360M960 0V360M1020 0V360M1080 0V360M1140 0V360"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M620 90 C 700 60, 760 110, 830 80 S 950 60, 1010 95" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/>
+    <path d="M640 160 C 730 190, 800 140, 880 175 S 990 200, 1060 165" stroke="#a78bfa" stroke-width="1.5" opacity="0.5"/>
+    <path d="M600 240 C 690 270, 770 220, 850 255 S 960 285, 1040 250" stroke="#2dd4bf" stroke-width="1.5" opacity="0.4"/>
+    <path d="M660 120 C 720 150, 780 110, 840 140" stroke="#e8e6e3" stroke-width="1" opacity="0.25"/>
+    <path d="M700 210 C 760 240, 820 200, 880 230" stroke="#e8e6e3" stroke-width="1" opacity="0.2"/>
+  </g>
+  <g fill="#2dd4bf">
+    <circle cx="620" cy="90" r="4" opacity="0.8"/>
+    <circle cx="830" cy="80" r="4" opacity="0.8"/>
+    <circle cx="1010" cy="95" r="4" opacity="0.8"/>
+    <circle cx="600" cy="240" r="4" opacity="0.7"/>
+    <circle cx="850" cy="255" r="4" opacity="0.7"/>
+    <circle cx="1040" cy="250" r="4" opacity="0.7"/>
+  </g>
+  <g fill="#a78bfa">
+    <circle cx="640" cy="160" r="4" opacity="0.8"/>
+    <circle cx="880" cy="175" r="4" opacity="0.8"/>
+    <circle cx="1060" cy="165" r="4" opacity="0.8"/>
+  </g>
+  <g fill="#e8e6e3" opacity="0.35">
+    <circle cx="660" cy="120" r="2.5"/>
+    <circle cx="840" cy="140" r="2.5"/>
+    <circle cx="700" cy="210" r="2.5"/>
+    <circle cx="880" cy="230" r="2.5"/>
+  </g>
+  <text x="80" y="140" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f2f0ec" letter-spacing="-1">Awesome Neuroscience</text>
+  <text x="80" y="185" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#9aa3b5">An open knowledge directory for neuroscience.</text>
+  <text x="80" y="222" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#6b7488">Tools · Data · Research · Institutions · Education</text>
+  <rect x="80" y="252" width="120" height="3" fill="url(#fade)"/>
+</svg>

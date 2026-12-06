@@ -28,20 +28,30 @@ const items = parseResources(readFileSync(CSV_PATH, 'utf8'));
 const categories = listCategories(items);
 const countries = new Set(items.map((item) => item.country)).size;
 const types = [...new Set(items.map((item) => item.type))].sort();
+const subcategories = new Set(items.map((item) => item.subcategory)).size;
 
 const collections = (
   JSON.parse(readFileSync(COLLECTIONS_PATH, 'utf8')) as {
-    collections: { slug: string; title: string; resources: string[] }[];
+    collections: {
+      slug: string;
+      title: string;
+      description: string;
+      resources: string[];
+    }[];
   }
 ).collections;
 
-const entryLine = (item: (typeof items)[number], index: number): string => {
+const entryLine = (item: (typeof items)[number]): string => {
   const links = SOCIAL_LABELS.filter(([key]) => item[key] !== '')
     .map(([key, label]) => `[${label}](${item[key]})`)
     .join(' · ');
-  const suffix = links === '' ? '' : ` - ${links}`;
-  const location = [item.city, item.country].filter(Boolean).join(' · ');
-  return `${index + 1}. [${item.name}](${item.url}) · ${location} - ${item.description}${suffix}`;
+  const location = [item.city, item.country].filter(Boolean).join(', ');
+  const parts = [
+    `- **[${item.name}](${item.url})** — ${item.description}`,
+    location === '' ? '' : `_${location}_`,
+    links,
+  ].filter((part) => part !== '');
+  return parts.join(' · ');
 };
 
 const groupBySubcategory = (
@@ -70,29 +80,31 @@ const sections = categories
   })
   .join('\n');
 
+// GitHub heading anchors: lowercase, strip punctuation, each space → '-'
+// (no collapsing — "Books & Papers" anchors to #books--papers).
 const slugify = (text: string): string =>
   text
     .toLowerCase()
-    .replace(/&/g, ' and ')
-    .replace(/[^\w\s-]/g, '')
+    .replace(/[^\p{L}\p{N}\s-]/gu, '')
     .trim()
-    .replace(/[\s_]+/g, '-')
-    .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '');
+    .replace(/ /g, '-');
 
-const toc = categories.map((c) => `- [${c}](#${slugify(c)})`).join('\n');
+const countByCategory = (name: string): number =>
+  items.filter((item) => item.category === name).length;
 
-// Featured: first resource of each collection's headline pick, deduped.
-const FEATURED_NAMES = [
-  'MNE-Python',
-  'OpenNeuro',
-  'fMRIPrep',
-  'Brian2',
-  'CEBRA',
-  'Neuralink',
-  'Human Connectome Project',
-  'DeepLabCut',
-];
+// Two-column category navigation: rows of "**[Name](#anchor)** — N".
+const categoryRows: string[] = [];
+for (let i = 0; i < categories.length; i += 2) {
+  const cells = [i, i + 1]
+    .filter((j) => j < categories.length)
+    .map((j) => {
+      const cat = categories[j];
+      return `**[${cat}](#${slugify(cat)})** — ${countByCategory(cat)}`;
+    });
+  categoryRows.push(`<tr><td>${cells[0]}</td><td>${cells[1] ?? ''}</td></tr>`);
+}
+const categoryNav = `<table>\n${categoryRows.join('\n')}\n</table>`;
+
 // One entry per name; prefer the non-paper/software record when a name
 // appears both as a methods paper and as the tool itself.
 const byName = new Map<string, (typeof items)[number]>();
@@ -106,53 +118,71 @@ for (const item of items) {
     byName.set(item.name, item);
   }
 }
+const FEATURED_NAMES = [
+  'MNE-Python',
+  'OpenNeuro',
+  'fMRIPrep',
+  'Brian2',
+  'CEBRA',
+  'Neuralink',
+  'Human Connectome Project',
+  'DeepLabCut',
+];
 const featured = FEATURED_NAMES.flatMap((name) => {
   const item = byName.get(name);
   return item ? [item] : [];
 });
 
 const collectionLines = collections
-  .map((c) => `- [${c.title}](${SITE}/collections/${c.slug})`)
+  .map(
+    (c) =>
+      `- **[${c.title}](${SITE}/collections/${c.slug})** — ${c.description}`
+  )
   .join('\n');
 
 const featuredLines = featured
   .map(
     (item) =>
-      `- [${item.name}](${item.url}) — ${item.description} _(${item.category})_`
+      `- **[${item.name}](${item.url})** — ${item.description} _(${item.type})_`
   )
   .join('\n');
 
+const badge = (label: string, value: string, color: string): string =>
+  `![${label}](https://img.shields.io/badge/${label}-${value}-${color})`;
+
 const markdown = `# Awesome Neuroscience
 
-[![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', String(categories.length), '7c6cf0')} [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](${REPO}/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/${REPO.replace('https://github.com/', '')})](${REPO}/graphs/contributors) [![Stars](https://img.shields.io/github/stars/${REPO.replace('https://github.com/', '')}?style=flat)](${REPO}) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](${REPO}/actions/workflows/ci.yaml)
 
-> An open knowledge directory for neuroscience — discover the tools, data,
-> research, institutions and technologies shaping our understanding of the
-> brain. Searchable by category, type and location.
+![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
-🌐 **Browse the directory:** <https://hieudoanm.github.io/awesome-neuroscience>
+**An open knowledge directory for neuroscience.**
 
-![Awesome Neuroscience — searchable neuroscience directory](${SITE}/og.png)
+Discover the tools, data, research, institutions and technologies shaping our understanding of the brain.
+
+[Browse the directory](${SITE}) · [Contributing](CONTRIBUTING.md) · [GitHub repository](${REPO})
+
+## Overview
+
+Awesome Neuroscience is a curated, community-maintained directory of the neuroscience ecosystem: companies and startups, open-source software, datasets and repositories, education and degree programs, journals and societies, research institutes, funding bodies, neuroethics organisations, and landmark books and papers. It is built for students, researchers, developers, clinicians and anyone exploring how we study the brain.
+
+The catalogue is maintained as structured data — one row per resource in \`packages/data/resources.csv\` — and rendered both here and on the searchable website, so the README and site stay consistent.
 
 ## At a glance
 
-| | |
-|---|---|
-| Resources | ${items.length} |
-| Categories | ${categories.length} |
-| Resource types | ${types.length} |
-| Countries | ${countries} |
+|                 |              |                |                |
+| --------------- | ------------ | -------------- | -------------- |
+| **${items.length}** resources | **${categories.length}** categories | **${types.length}** types | **${countries}** countries |
 
 ## Explore categories
 
-${toc}
+${categoryNav}
 
 ## Featured collections
 
 ${collectionLines}
 
-_Browse all collections on the [website](${SITE}/collections) — they are maintained in \`packages/data/collections.json\`._
+_Browse all collections on the [website](${SITE}/collections) — maintained in \`packages/data/collections.json\`._
 
 ## Featured resources
 
@@ -160,30 +190,38 @@ ${featuredLines}
 
 ## Resource directory
 
-The full catalogue below is generated from \`packages/data/resources.csv\` — the single source of truth. The searchable website adds filtering by type, country and full-text search, plus per-resource pages.
+The full catalogue below is generated from \`packages/data/resources.csv\`. The [website](${SITE}) adds full-text search, filtering by type and country, and a page per resource.
 
 ${sections}
 ---
 
 ## Contributing
 
-This is an open-source awesome list — contributions are welcome.
+Help grow the neuroscience ecosystem directory. Contributions of useful software, datasets, research, educational materials and organisations are welcome — suggest a resource via an issue, or add it directly in a pull request.
 
-- **Suggest a resource:** open an issue or submit a pull request adding one row to \`packages/data/resources.csv\`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the column format and inclusion criteria.
-- **Curated collections** live in \`packages/data/collections.json\` — add a resource name to an existing collection or propose a new one.
-- Every entry needs a name, short description, location, category, subcategory and URL. Keep descriptions factual and concise.
+- Entries live in \`packages/data/resources.csv\` — one row per resource, see [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
+- Curated collections live in \`packages/data/collections.json\`.
+- The README is generated by \`packages/data/scripts/to-readme.ts\` — edit the data files, not this file.
 
-This README is generated by \`packages/data/scripts/to-readme.ts\` — edit the data files, not this file.
+## Inclusion criteria
+
+A resource belongs in the directory when it:
+
+- Is relevant to neuroscience or a closely related discipline.
+- Has a clear, publicly accessible primary source (website, repository, paper or DOI).
+- Is useful for research, education, development or clinical applications.
+- Has an accurate, concise description — no marketing copy.
+- Is not already listed (check the \`url\` column for duplicates).
 
 ## About
 
-Awesome Neuroscience is maintained as structured data (CSV) plus a static site, so the catalogue stays easy to audit, extend and reuse. The website and README are regenerated from the same source, keeping them consistent.
+Awesome Neuroscience exists to make the neuroscience landscape navigable: a single, structured, openly licensed map of the tools, data and people shaping brain research. The project is maintained by [@hieudoanm](https://github.com/hieudoanm) and the community; entries are added and reviewed through pull requests.
 
-Scope: companies, open-source software, datasets and repositories, education, journals and societies, research institutes, funding bodies, neuroethics organisations, and landmark books and papers.
+Data sources: \`packages/data/resources.csv\` (resources), \`packages/data/collections.json\` (collections). Exports are generated into the landing site, this README and \`resources.db\` — all reproducible via the scripts in \`packages/data/scripts/\`.
 
 ## License
 
-[MIT](LICENSE) © hieudoanm
+[MIT](LICENSE) © hieudoanm and contributors
 `;
 
 writeFileSync(README_PATH, markdown);

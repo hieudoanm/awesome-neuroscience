@@ -1776,6 +1776,22 @@
     "youtubeUrl": ""
   },
   {
+    "name": "DANDI Archive",
+    "description": "BRAIN Initiative archive for neurophysiology data (NWB standard)",
+    "city": "Cambridge",
+    "country": "USA",
+    "category": "Data & Repositories",
+    "subcategory": "Archives",
+    "type": "Dataset",
+    "slug": "dandi-archive",
+    "url": "https://dandiarchive.org",
+    "githubUrl": "https://github.com/dandi",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
     "name": "EBRAINS",
     "description": "European digital research infrastructure for neuroscience data, tools and computing",
     "city": "Geneva",
@@ -1840,6 +1856,22 @@
     "youtubeUrl": ""
   },
   {
+    "name": "NeuroVault",
+    "description": "Open repository of unthresholded statistical brain maps",
+    "city": "Hanover",
+    "country": "USA",
+    "category": "Data & Repositories",
+    "subcategory": "Archives",
+    "type": "Dataset",
+    "slug": "neurovault",
+    "url": "https://www.neurovault.org",
+    "githubUrl": "https://github.com/NeuroVault/NeuroVault",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
     "name": "NITRC",
     "description": "Neuroimaging Tools and Resources Collaboratory",
     "city": "Global",
@@ -1850,6 +1882,22 @@
     "slug": "nitrc",
     "url": "https://www.nitrc.org",
     "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
+    "name": "OpenNeuro",
+    "description": "Free repository for BIDS-compliant neuroimaging datasets",
+    "city": "Stanford",
+    "country": "USA",
+    "category": "Data & Repositories",
+    "subcategory": "Archives",
+    "type": "Dataset",
+    "slug": "openneuro-2",
+    "url": "https://openneuro.org",
+    "githubUrl": "https://github.com/OpenNeuroOrg",
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
@@ -5056,6 +5104,22 @@
     "youtubeUrl": ""
   },
   {
+    "name": "Human Connectome Project",
+    "description": "Flagship project mapping human brain connectivity and circuits",
+    "city": "Saint Louis",
+    "country": "USA",
+    "category": "Research Institutes",
+    "subcategory": "Projects & Collaborations",
+    "type": "Project",
+    "slug": "human-connectome-project-2",
+    "url": "https://www.humanconnectome.org",
+    "githubUrl": "https://github.com/Washington-University/Pipelines",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
     "name": "International Brain Laboratory",
     "description": "Global collaboration recording and sharing brain-wide neural activity in mice performing decision-making tasks",
     "city": "Worldwide",
@@ -5376,22 +5440,6 @@
     "youtubeUrl": ""
   },
   {
-    "name": "DANDI Archive",
-    "description": "BRAIN Initiative archive for neurophysiology data (NWB standard)",
-    "city": "Cambridge",
-    "country": "USA",
-    "category": "Software",
-    "subcategory": "Data Standards & Archives",
-    "type": "Software",
-    "slug": "dandi-archive",
-    "url": "https://dandiarchive.org",
-    "githubUrl": "https://github.com/dandi",
-    "linkedinUrl": "",
-    "instagramUrl": "",
-    "twitterUrl": "",
-    "youtubeUrl": ""
-  },
-  {
     "name": "DataJoint",
     "description": "Open-source framework for reproducible neuroscience data pipelines and pipelines-as-code",
     "city": "Basel",
@@ -5424,22 +5472,6 @@
     "youtubeUrl": ""
   },
   {
-    "name": "Human Connectome Project",
-    "description": "Flagship project mapping human brain connectivity and circuits",
-    "city": "Saint Louis",
-    "country": "USA",
-    "category": "Software",
-    "subcategory": "Data Standards & Archives",
-    "type": "Software",
-    "slug": "human-connectome-project-2",
-    "url": "https://www.humanconnectome.org",
-    "githubUrl": "https://github.com/Washington-University/Pipelines",
-    "linkedinUrl": "",
-    "instagramUrl": "",
-    "twitterUrl": "",
-    "youtubeUrl": ""
-  },
-  {
     "name": "Neurodata Without Borders",
     "description": "Open standard data format for cellular neurophysiology",
     "city": "Berkeley",
@@ -5456,22 +5488,6 @@
     "youtubeUrl": ""
   },
   {
-    "name": "NeuroVault",
-    "description": "Open repository of unthresholded statistical brain maps",
-    "city": "Hanover",
-    "country": "USA",
-    "category": "Software",
-    "subcategory": "Data Standards & Archives",
-    "type": "Software",
-    "slug": "neurovault",
-    "url": "https://www.neurovault.org",
-    "githubUrl": "https://github.com/NeuroVault/NeuroVault",
-    "linkedinUrl": "",
-    "instagramUrl": "",
-    "twitterUrl": "",
-    "youtubeUrl": ""
-  },
-  {
     "name": "NiBabel",
     "description": "Read/write access to common neuroimaging file formats (NIfTI, ANALYZE, GIFTI)",
     "city": "Cambridge",
@@ -5482,22 +5498,6 @@
     "slug": "nibabel",
     "url": "https://nipy.org/nibabel/",
     "githubUrl": "https://github.com/nipy/nibabel",
-    "linkedinUrl": "",
-    "instagramUrl": "",
-    "twitterUrl": "",
-    "youtubeUrl": ""
-  },
-  {
-    "name": "OpenNeuro",
-    "description": "Free repository for BIDS-compliant neuroimaging datasets",
-    "city": "Stanford",
-    "country": "USA",
-    "category": "Software",
-    "subcategory": "Data Standards & Archives",
-    "type": "Software",
-    "slug": "openneuro-2",
-    "url": "https://openneuro.org",
-    "githubUrl": "https://github.com/OpenNeuroOrg",
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
