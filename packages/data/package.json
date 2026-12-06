@@ -1,0 +1,32 @@
+{
+  "name": "@awesome-neuroscience/data",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Curated neuroscience directory dataset (resources.csv)",
+  "license": "MIT",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "validate": "node scripts/validate.ts",
+    "export:json": "node scripts/to-json.ts",
+    "export:sqlite": "node scripts/to-sqlite.ts",
+    "export:readme": "node scripts/to-readme.ts",
+    "build": "node scripts/to-json.ts && node scripts/to-sqlite.ts",
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    "./resources": "./resources.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3"
+  }
+}

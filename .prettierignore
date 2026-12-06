@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+pnpm-lock.yaml
+dist/
+coverage/
+.next/
+out/
+gen/
+test-results/
+*.tsbuildinfo
+.tracers/
