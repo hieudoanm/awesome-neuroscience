@@ -13,6 +13,8 @@ export default defineConfig([
     'build/**',
     'coverage/**',
     'test-results/**',
+    'playwright-report/**',
+    'videos/**',
     'next-env.d.ts',
   ]),
 ]);
