@@ -79,7 +79,10 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
         <Navbar
           name="awesome-neuroscience"
           logoSrc={LOGO}
-          links={[]}
+          links={[
+            { label: 'Collections', href: '/collections' },
+            { label: 'Series', href: '/series' },
+          ]}
           githubUrl={GITHUB}
         />
         {children}

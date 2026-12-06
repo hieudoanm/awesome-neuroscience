@@ -24,8 +24,13 @@ Rules:
   (`USA`, `UK`, `Netherlands`, …), no states or regions in `city`.
 - Quote fields containing commas: `"Name, Inc","Does things, well",…`
 - `category` is a free-form grouping label — reuse existing values where
-  possible so the filter chips stay tidy.
+  possible so the filter chips stay tidy. `type` (Software, Paper, Company, …)
+  is derived automatically from category/subcategory.
 - No duplicates: check `url` isn't already listed.
+
+Curated collections live in `packages/data/collections.json` — add the
+resource's exact `name` to an existing collection's `resources` array, or
+propose a new collection object (`slug`, `title`, `description`, `resources`).
 
 Validate before pushing:
 

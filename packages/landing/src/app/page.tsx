@@ -1,9 +1,32 @@
 import type { Metadata } from 'next';
 import type { FC } from 'react';
-import { PiGithubLogo } from 'react-icons/pi';
+import Link from 'next/link';
+import {
+  PiArrowRight,
+  PiBookOpen,
+  PiBrain,
+  PiBuildings,
+  PiChartBar,
+  PiDatabase,
+  PiFirstAid,
+  PiFlask,
+  PiGlobe,
+  PiGraduationCap,
+  PiNewspaper,
+  PiRocketLaunch,
+  PiStethoscope,
+} from 'react-icons/pi';
 
 import Directory from '@/components/Directory';
-import { getCategories, getResources } from '@/lib/resources';
+import HeroSearch from '@/components/HeroSearch';
+import ResourceCard from '@/components/ResourceCard';
+import {
+  collectionPath,
+  getCategories,
+  getCollections,
+  getResources,
+  getTypes,
+} from '@/lib/resources';
 import type { Resource } from '@awesome-neuroscience/data/resources';
 
 export const metadata: Metadata = {
@@ -11,74 +34,212 @@ export const metadata: Metadata = {
 };
 
 const GITHUB = 'https://github.com/hieudoanm/awesome-neuroscience';
+const SITE = 'https://hieudoanm.github.io/awesome-neuroscience';
 const BASE =
   process.env.NODE_ENV === 'production' ? '/awesome-neuroscience' : '';
 
-const slugify = (text: string): string =>
-  text
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, '')
-    .trim()
-    .replace(/ /g, '-');
+const CATEGORY_ICONS: Record<string, FC<{ className?: string }>> = {
+  BCI: PiBrain,
+  Biotech: PiFlask,
+  'Books & Papers': PiBookOpen,
+  'Data & Repositories': PiDatabase,
+  Education: PiGraduationCap,
+  'Journals & Societies': PiNewspaper,
+  'Neuroethics / Policy': PiFirstAid,
+  Neuroimaging: PiChartBar,
+  Neurotechnology: PiRocketLaunch,
+  'Open Science & Funding': PiGlobe,
+  Pharma: PiStethoscope,
+  'Research Institutes': PiBuildings,
+  Software: PiFlask,
+};
+
+const FEATURED_NAMES = [
+  'MNE-Python',
+  'OpenNeuro',
+  'fMRIPrep',
+  'Brian2',
+  'CEBRA',
+  'Neuralink',
+  'Human Connectome Project',
+  'DeepLabCut',
+];
 
 const Home: FC = () => {
   const items = getResources();
   const categories = getCategories();
+  const types = getTypes();
+  const collections = getCollections();
   const countries = new Set(items.map((item) => item.country)).size;
+  const subcategories = new Set(items.map((item) => item.subcategory)).size;
+
   const countByCategory = (name: string): number =>
     items.filter((item: Resource) => item.category === name).length;
 
+  // One card per name — prefer the tool/dataset record over its methods paper.
+  const byName = new Map<string, Resource>();
+  for (const item of items) {
+    const existing = byName.get(item.name);
+    if (
+      !existing ||
+      (existing.type === 'Paper' && item.type !== 'Paper') ||
+      (existing.type === 'Book' &&
+        item.type !== 'Book' &&
+        item.type !== 'Paper')
+    ) {
+      byName.set(item.name, item);
+    }
+  }
+  const featured = FEATURED_NAMES.flatMap((name) => {
+    const item = byName.get(name);
+    return item ? [item] : [];
+  });
+
   return (
-    <main id="top" className="mx-auto w-full max-w-3xl px-5 py-16">
-      <header className="mb-10 text-center">
+    <main id="top" className="mx-auto w-full max-w-6xl px-5">
+      {/* Hero */}
+      <section className="border-base-300 pt-16 pb-12 text-center sm:pt-24">
+        {/* eslint-disable-next-line @next/next/no-img-element -- static SVG logo */}
         <img
           src={`${BASE}/logo.svg`}
           alt=""
-          className="mx-auto mb-4 h-14 w-14"
-          width={56}
-          height={56}
+          className="mx-auto mb-6 h-16 w-16"
+          width={64}
+          height={64}
         />
-        <h1 className="text-base-content m-0 text-4xl font-bold tracking-tight">
-          Awesome Neuroscience
+        <h1 className="text-base-content text-4xl font-bold tracking-tight sm:text-5xl">
+          Explore the science of the brain.
         </h1>
-        <p className="text-base-content/60 mx-auto mt-4 max-w-xl text-lg">
-          A curated directory of neuroscience resources — companies, research
-          institutes, tools, datasets, journals and communities.
+        <p className="text-base-content/60 mx-auto mt-4 max-w-2xl text-lg">
+          An open knowledge directory for neuroscience — tools, data, research,
+          institutions and technologies shaping our understanding of the brain.
         </p>
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm">
-          <span className="text-base-content/50">
-            {items.length} entries · {categories.length} categories ·{' '}
-            {countries} countries
+        <div className="mt-8">
+          <HeroSearch />
+        </div>
+        <dl className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm">
+          {[
+            [`${items.length}`, 'resources'],
+            [`${categories.length}`, 'categories'],
+            [`${types.length}`, 'types'],
+            [`${subcategories}`, 'subcategories'],
+            [`${countries}`, 'countries'],
+          ].map(([value, label]) => (
+            <div key={label} className="flex items-baseline gap-1.5">
+              <dt className="text-base-content font-semibold">{value}</dt>
+              <dd className="text-base-content/50">{label}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      {/* Explore by category */}
+      <section aria-labelledby="categories-heading" className="py-10">
+        <div className="mb-6 flex items-end justify-between">
+          <h2
+            id="categories-heading"
+            className="text-base-content text-2xl font-bold">
+            Explore by category
+          </h2>
+          <span className="text-base-content/50 text-sm">
+            {categories.length} categories
           </span>
-          <a href={`${BASE}/series`} className="text-primary hover:underline">
-            Series →
-          </a>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {categories.map((cat) => {
+            const Icon = CATEGORY_ICONS[cat] ?? PiGlobe;
+            return (
+              <Link
+                key={cat}
+                href={`/?category=${encodeURIComponent(cat)}`}
+                className="card border-base-300 bg-base-100 hover:border-primary/40 group border transition-colors">
+                <div className="card-body gap-2 p-4">
+                  <div className="flex items-center justify-between">
+                    <Icon className="text-primary h-5 w-5" />
+                    <span className="text-base-content/40 text-xs font-medium">
+                      {countByCategory(cat)}
+                    </span>
+                  </div>
+                  <h3 className="group-hover:text-primary text-sm font-semibold transition-colors">
+                    {cat}
+                  </h3>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Featured collections */}
+      <section aria-labelledby="collections-heading" className="py-10">
+        <div className="mb-6 flex items-end justify-between">
+          <h2
+            id="collections-heading"
+            className="text-base-content text-2xl font-bold">
+            Featured collections
+          </h2>
+          <Link
+            href="/collections"
+            className="text-primary inline-flex items-center gap-1 text-sm font-medium hover:underline">
+            All collections <PiArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {collections.map((collection) => (
+            <Link
+              key={collection.slug}
+              href={collectionPath(collection)}
+              className="card border-base-300 bg-base-100 hover:border-secondary/50 group border transition-colors">
+              <div className="card-body gap-2 p-4">
+                <div className="flex items-center justify-between">
+                  <h3 className="group-hover:text-secondary text-sm font-semibold transition-colors">
+                    {collection.title}
+                  </h3>
+                  <span className="text-base-content/40 text-xs">
+                    {collection.resources.length}
+                  </span>
+                </div>
+                <p className="text-base-content/55 line-clamp-2 text-xs leading-relaxed">
+                  {collection.description}
+                </p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Featured resources */}
+      <section aria-labelledby="featured-heading" className="py-10">
+        <div className="mb-6 flex items-end justify-between">
+          <h2
+            id="featured-heading"
+            className="text-base-content text-2xl font-bold">
+            Featured resources
+          </h2>
           <a
             href={GITHUB}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-primary btn-sm gap-1.5">
-            <PiGithubLogo className="h-4 w-4" />
-            Contribute
+            className="text-primary inline-flex items-center gap-1 text-sm font-medium hover:underline">
+            Suggest one <PiArrowRight className="h-3.5 w-3.5" />
           </a>
         </div>
-        <nav
-          aria-label="Jump to category"
-          className="mt-6 flex flex-wrap justify-center gap-1.5">
-          {categories.map((cat) => (
-            <a
-              key={cat}
-              href={`#${slugify(cat)}`}
-              className="badge badge-ghost hover:badge-primary badge-sm transition-colors">
-              {cat} · {countByCategory(cat)}
-            </a>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {featured.map((resource) => (
+            <ResourceCard key={resource.slug} resource={resource} />
           ))}
-        </nav>
-      </header>
+        </div>
+      </section>
 
-      <Directory items={items} categories={categories} />
+      {/* Full directory */}
+      <section aria-labelledby="directory-heading" className="py-10">
+        <h2 id="directory-heading" className="sr-only">
+          Resource directory
+        </h2>
+        <Directory items={items} categories={categories} types={types} />
+      </section>
 
-      <footer className="text-base-content/50 border-base-300 mt-16 border-t pt-6 text-center text-sm">
+      <footer className="border-base-300 text-base-content/50 mt-8 border-t py-8 text-center text-sm">
         Entries live in{' '}
         <code className="bg-base-200 rounded px-1.5 py-0.5 text-xs">
           packages/data/resources.csv
@@ -91,7 +252,11 @@ const Home: FC = () => {
           className="text-primary hover:underline">
           CONTRIBUTING.md
         </a>{' '}
-        to add one.
+        to add one. Data also mirrored at{' '}
+        <a href={SITE} className="text-primary hover:underline">
+          {SITE.replace('https://', '')}
+        </a>
+        .
       </footer>
     </main>
   );

@@ -10,43 +10,43 @@
   default: false;
   prefersdark: false;
   color-scheme: 'light';
-  /* Base */
-  --color-base-100: oklch(97.3% 0.003 264.5);
-  --color-base-200: oklch(95.2% 0.006 264.5);
-  --color-base-300: oklch(92.7% 0.009 258.3);
-  --color-base-content: oklch(26% 0.016 264.2);
-  /* Primary - Blue */
-  --color-primary: oklch(51.7% 0.133 253.9);
-  --color-primary-content: oklch(100% 0 0);
-  /* Secondary - Purple */
-  --color-secondary: oklch(51.5% 0.154 295.1);
-  --color-secondary-content: oklch(100% 0 0);
-  /* Accent - Green */
-  --color-accent: oklch(51.9% 0.104 157.1);
-  --color-accent-content: oklch(100% 0 0);
-  /* Neutral */
-  --color-neutral: oklch(26% 0.016 264.2);
-  --color-neutral-content: oklch(97.3% 0.003 264.5);
+  /* Base — warm white surfaces, deep navy ink */
+  --color-base-100: oklch(98.4% 0.005 95);
+  --color-base-200: oklch(96.2% 0.008 95);
+  --color-base-300: oklch(92.8% 0.012 95);
+  --color-base-content: oklch(24% 0.045 265);
+  /* Primary — muted teal */
+  --color-primary: oklch(50% 0.095 205);
+  --color-primary-content: oklch(98.5% 0.01 200);
+  /* Secondary — violet */
+  --color-secondary: oklch(47% 0.14 305);
+  --color-secondary-content: oklch(98% 0.01 305);
+  /* Accent — teal */
+  --color-accent: oklch(55% 0.09 190);
+  --color-accent-content: oklch(98.5% 0.01 200);
+  /* Neutral — deep navy */
+  --color-neutral: oklch(28% 0.05 265);
+  --color-neutral-content: oklch(96% 0.008 95);
   /* Semantic */
-  --color-info: oklch(51.7% 0.133 253.9);
-  --color-info-content: oklch(100% 0 0);
-  --color-success: oklch(51.9% 0.104 157.1);
-  --color-success-content: oklch(100% 0 0);
-  --color-warning: oklch(54.2% 0.105 86.3);
-  --color-warning-content: oklch(100% 0 0);
-  --color-error: oklch(55.2% 0.17 18.9);
-  --color-error-content: oklch(100% 0 0);
+  --color-info: oklch(50% 0.095 205);
+  --color-info-content: oklch(98.5% 0.01 200);
+  --color-success: oklch(55% 0.09 160);
+  --color-success-content: oklch(98.5% 0.01 160);
+  --color-warning: oklch(60% 0.12 75);
+  --color-warning-content: oklch(28% 0.05 265);
+  --color-error: oklch(55% 0.17 25);
+  --color-error-content: oklch(98.5% 0.01 25);
   /* Extended Palette */
-  --color-red: oklch(55.2% 0.17 18.9);
-  --color-orange: oklch(53.9% 0.137 45);
-  --color-yellow: oklch(54.2% 0.105 86.3);
-  --color-green: oklch(51.9% 0.104 157.1);
-  --color-blue: oklch(51.7% 0.133 253.9);
-  --color-purple: oklch(51.5% 0.154 295.1);
+  --color-red: oklch(55% 0.17 25);
+  --color-orange: oklch(60% 0.13 55);
+  --color-yellow: oklch(60% 0.12 75);
+  --color-green: oklch(55% 0.09 160);
+  --color-blue: oklch(50% 0.095 205);
+  --color-purple: oklch(47% 0.14 305);
   /* Shape and Depth */
   --radius-selector: 0.5rem;
-  --radius-field: 0.25rem;
-  --radius-box: 0.5rem;
+  --radius-field: 0.375rem;
+  --radius-box: 0.625rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;
@@ -59,43 +59,43 @@
   default: true;
   prefersdark: true;
   color-scheme: 'dark';
-  /* Base */
-  --color-base-100: oklch(21.8% 0.012 270.8);
-  --color-base-200: oklch(25.7% 0.016 269.1);
-  --color-base-300: oklch(29.7% 0.019 268);
-  --color-base-content: oklch(93.1% 0.007 268.5);
-  /* Primary - Blue */
-  --color-primary: oklch(72.5% 0.128 256.3);
-  --color-primary-content: oklch(21.8% 0.012 270.8);
-  /* Secondary - Purple */
-  --color-secondary: oklch(72.1% 0.144 295);
-  --color-secondary-content: oklch(21.8% 0.012 270.8);
-  /* Accent - Green */
-  --color-accent: oklch(77% 0.107 158.1);
-  --color-accent-content: oklch(21.8% 0.012 270.8);
+  /* Base — deep navy surfaces, warm off-white ink */
+  --color-base-100: oklch(19% 0.028 265);
+  --color-base-200: oklch(23% 0.032 265);
+  --color-base-300: oklch(28% 0.036 265);
+  --color-base-content: oklch(93% 0.012 90);
+  /* Primary — muted teal */
+  --color-primary: oklch(74% 0.11 200);
+  --color-primary-content: oklch(19% 0.028 265);
+  /* Secondary — violet */
+  --color-secondary: oklch(70% 0.14 305);
+  --color-secondary-content: oklch(19% 0.028 265);
+  /* Accent — teal */
+  --color-accent: oklch(76% 0.09 185);
+  --color-accent-content: oklch(19% 0.028 265);
   /* Neutral */
-  --color-neutral: oklch(29.7% 0.019 268);
-  --color-neutral-content: oklch(93.1% 0.007 268.5);
+  --color-neutral: oklch(28% 0.036 265);
+  --color-neutral-content: oklch(93% 0.012 90);
   /* Semantic */
-  --color-info: oklch(72.5% 0.128 256.3);
-  --color-info-content: oklch(21.8% 0.012 270.8);
-  --color-success: oklch(77% 0.107 158.1);
-  --color-success-content: oklch(21.8% 0.012 270.8);
-  --color-warning: oklch(83.9% 0.118 88.2);
-  --color-warning-content: oklch(21.8% 0.012 270.8);
-  --color-error: oklch(69.2% 0.164 17.8);
-  --color-error-content: oklch(21.8% 0.012 270.8);
+  --color-info: oklch(74% 0.11 200);
+  --color-info-content: oklch(19% 0.028 265);
+  --color-success: oklch(76% 0.09 160);
+  --color-success-content: oklch(19% 0.028 265);
+  --color-warning: oklch(80% 0.11 80);
+  --color-warning-content: oklch(19% 0.028 265);
+  --color-error: oklch(68% 0.16 25);
+  --color-error-content: oklch(19% 0.028 265);
   /* Extended Palette */
-  --color-red: oklch(69.2% 0.164 17.8);
-  --color-orange: oklch(76.6% 0.129 51.9);
-  --color-yellow: oklch(83.9% 0.118 88.2);
-  --color-green: oklch(77% 0.107 158.1);
-  --color-blue: oklch(72.5% 0.128 256.3);
-  --color-purple: oklch(72.1% 0.144 295);
+  --color-red: oklch(68% 0.16 25);
+  --color-orange: oklch(75% 0.12 55);
+  --color-yellow: oklch(80% 0.11 80);
+  --color-green: oklch(76% 0.09 160);
+  --color-blue: oklch(74% 0.11 200);
+  --color-purple: oklch(70% 0.14 305);
   /* Shape and Depth */
   --radius-selector: 0.5rem;
-  --radius-field: 0.25rem;
-  --radius-box: 0.5rem;
+  --radius-field: 0.375rem;
+  --radius-box: 0.625rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;

@@ -8,6 +8,10 @@ export interface Resource {
   country: string;
   category: string;
   subcategory: string;
+  /** Derived resource kind (Software, Paper, Company, …) — see deriveType. */
+  type: string;
+  /** Stable URL slug, unique across the catalogue. */
+  slug: string;
   url: string;
   githubUrl: string;
   linkedinUrl: string;
@@ -71,6 +75,53 @@ export const parseCsv = (text: string): string[][] => {
   return rows;
 };
 
+/**
+ * Derive a coarse resource type from category/subcategory. This is a
+ * classification of what the entry *is*, not new metadata — it lets the site
+ * filter and badge resources without adding CSV columns.
+ */
+export const deriveType = (category: string, subcategory: string): string => {
+  switch (category) {
+    case 'Books & Papers':
+      return subcategory === 'Books' ? 'Book' : 'Paper';
+    case 'Software':
+      return 'Software';
+    case 'Data & Repositories':
+      return subcategory === 'Archives' ? 'Dataset' : 'Repository';
+    case 'Education':
+      if (subcategory === 'Community') return 'Community';
+      if (subcategory === 'Program Directories') return 'Directory';
+      if (subcategory.includes('Program')) return 'Program';
+      return 'Course';
+    case 'Journals & Societies':
+      return subcategory === 'Journals' ? 'Journal' : 'Society';
+    case 'Research Institutes':
+      return subcategory === 'Projects & Collaborations'
+        ? 'Project'
+        : 'Institute';
+    case 'Open Science & Funding':
+      if (subcategory === 'Foundations & Philanthropy') return 'Foundation';
+      if (subcategory === 'Government & EU Programs') return 'Program';
+      return 'Platform';
+    case 'Neuroethics / Policy':
+      return 'Organization';
+    default:
+      // BCI, Biotech, Neuroimaging, Neurotechnology, Pharma — all commercial.
+      return 'Company';
+  }
+};
+
+/** URL-safe slug for a resource name. */
+export const slugify = (text: string): string =>
+  text
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^\w\s-]/g, '')
+    .trim()
+    .replace(/[\s_]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+
 /** Parse resources.csv text into typed items. Throws on missing columns. */
 export const parseResources = (csvText: string): Resource[] => {
   const [header, ...records] = parseCsv(csvText);
@@ -87,24 +138,42 @@ export const parseResources = (csvText: string): Resource[] => {
     RESOURCES_CSV_COLUMNS.map((col) => [col, index(col)])
   ) as Record<(typeof RESOURCES_CSV_COLUMNS)[number], number>;
 
-  return records.map((record) => ({
-    name: record[idx.name]?.trim() ?? '',
-    description: record[idx.description]?.trim() ?? '',
-    city: record[idx.city]?.trim() ?? '',
-    country: record[idx.country]?.trim() ?? '',
-    category: record[idx.category]?.trim() ?? '',
-    subcategory: record[idx.subcategory]?.trim() ?? '',
-    url: record[idx.url]?.trim() ?? '',
-    githubUrl: record[idx.github_url]?.trim() ?? '',
-    linkedinUrl: record[idx.linkedin_url]?.trim() ?? '',
-    instagramUrl: record[idx.instagram_url]?.trim() ?? '',
-    twitterUrl: record[idx.twitter_url]?.trim() ?? '',
-    youtubeUrl: record[idx.youtube_url]?.trim() ?? '',
-  }));
+  const usedSlugs = new Map<string, number>();
+  return records.map((record) => {
+    const name = record[idx.name]?.trim() ?? '';
+    const category = record[idx.category]?.trim() ?? '';
+    const subcategory = record[idx.subcategory]?.trim() ?? '';
+    const base = slugify(name) || 'resource';
+    const seen = usedSlugs.get(base) ?? 0;
+    usedSlugs.set(base, seen + 1);
+    const slug = seen === 0 ? base : `${base}-${seen + 1}`;
+    return {
+      name,
+      description: record[idx.description]?.trim() ?? '',
+      city: record[idx.city]?.trim() ?? '',
+      country: record[idx.country]?.trim() ?? '',
+      category,
+      subcategory,
+      type: deriveType(category, subcategory),
+      slug,
+      url: record[idx.url]?.trim() ?? '',
+      githubUrl: record[idx.github_url]?.trim() ?? '',
+      linkedinUrl: record[idx.linkedin_url]?.trim() ?? '',
+      instagramUrl: record[idx.instagram_url]?.trim() ?? '',
+      twitterUrl: record[idx.twitter_url]?.trim() ?? '',
+      youtubeUrl: record[idx.youtube_url]?.trim() ?? '',
+    };
+  });
 };
 
 /** Distinct categories, sorted — drives the landing's filter chips. */
 export const listCategories = (items: Resource[]): string[] =>
   [...new Set(items.map((item) => item.category).filter(Boolean))].sort(
     (a, b) => a.localeCompare(b)
+  );
+
+/** Distinct derived resource types, sorted — drives the type filter. */
+export const listTypes = (items: Resource[]): string[] =>
+  [...new Set(items.map((item) => item.type).filter(Boolean))].sort((a, b) =>
+    a.localeCompare(b)
   );

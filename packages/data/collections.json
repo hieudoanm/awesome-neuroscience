@@ -1,0 +1,135 @@
+{
+  "collections": [
+    {
+      "slug": "computational-neuroscience",
+      "title": "Computational Neuroscience",
+      "description": "Simulation, dynamical-systems models and foundation models for understanding neural circuits and brain dynamics.",
+      "resources": [
+        "Brian2",
+        "CEBRA",
+        "LFADS",
+        "POYO",
+        "Neural Data Transformer 3",
+        "Theoretical Neuroscience",
+        "Neuronal Dynamics",
+        "Principles of Neural Science",
+        "Principles of Brain Dynamics",
+        "Spikes: Exploring the Neural Code"
+      ]
+    },
+    {
+      "slug": "neuroimaging-toolkit",
+      "title": "Neuroimaging Toolkit",
+      "description": "Open-source pipelines and standards for MRI, fMRI, EEG/MEG analysis and neuroimaging data management.",
+      "resources": [
+        "fMRIPrep",
+        "MRIQC",
+        "ANTsPy",
+        "dcm2niix",
+        "MRtrix3",
+        "FSL",
+        "FreeSurfer",
+        "SPM",
+        "Nilearn",
+        "Lead-DBS",
+        "The Brain Imaging Data Structure",
+        "NiBabel",
+        "Neurodata Without Borders"
+      ]
+    },
+    {
+      "slug": "open-neuroscience-data",
+      "title": "Open Neuroscience Data",
+      "description": "Public archives, repositories and consortium datasets spanning neuroimaging, electrophysiology and anatomy.",
+      "resources": [
+        "OpenNeuro",
+        "OpenNeuro Datasets",
+        "DANDI Archive",
+        "PhysioNet",
+        "CRCNS",
+        "EBRAINS",
+        "GIN",
+        "NDA",
+        "BossDB",
+        "iEEG.org",
+        "BrainMap",
+        "Allen Brain Atlas",
+        "Allen Cell Types",
+        "Human Connectome Project"
+      ]
+    },
+    {
+      "slug": "brain-computer-interfaces",
+      "title": "Brain–Computer Interfaces",
+      "description": "Companies building non-invasive and implantable BCI hardware, from research headsets to clinical neurotechnology.",
+      "resources": [
+        "OpenBCI",
+        "EMOTIV",
+        "Neurable",
+        "Neurosity",
+        "Bitbrain",
+        "Cognixion",
+        "Neurolutions",
+        "Synchron",
+        "Paradromics",
+        "Precision Neuroscience",
+        "Neuralink",
+        "Blackrock Neurotech",
+        "Openwater"
+      ]
+    },
+    {
+      "slug": "neuroscience-with-python",
+      "title": "Neuroscience with Python",
+      "description": "Python libraries for neural data analysis — from spike sorting and calcium imaging to connectomics and behaviour.",
+      "resources": [
+        "MNE-Python",
+        "Nilearn",
+        "NiBabel",
+        "SpikeInterface",
+        "Suite2p",
+        "Suite2p Pipeline",
+        "CaImAn",
+        "DeepLabCut",
+        "SLEAP",
+        "ezTrack",
+        "MiniAn",
+        "VAME",
+        "spyglass",
+        "DataJoint",
+        "Neural Data Science in Python"
+      ]
+    },
+    {
+      "slug": "stroke-and-recovery-research",
+      "title": "Stroke & Recovery Research",
+      "description": "Clinical and computational research on post-stroke language outcome prediction and recovery.",
+      "resources": [
+        "PLORAS",
+        "The PLORAS Database",
+        "Predicting Language Outcome and Recovery After Stroke",
+        "Predicting Language Outcome After Stroke Using Machine Learning",
+        "Predicting Recovery Following Stroke with Deep Learning",
+        "Testing the Disconnectome Symptom Discoverer Model"
+      ]
+    },
+    {
+      "slug": "neural-recording",
+      "title": "Neural Recording",
+      "description": "Hardware and software for extracellular electrophysiology — acquisition, preprocessing and spike sorting.",
+      "resources": [
+        "Neuropixels",
+        "Neuropixels 2.0",
+        "SpikeGLX",
+        "Open Ephys",
+        "Kilosort",
+        "Bombcell",
+        "Trodes",
+        "spyglass",
+        "SpikeInterface",
+        "Suite2p",
+        "CaImAn"
+      ]
+    }
+  ]
+}

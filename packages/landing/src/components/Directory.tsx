@@ -2,21 +2,14 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import type { FC } from 'react';
-import {
-  PiCheck,
-  PiGithubLogo,
-  PiInstagramLogo,
-  PiLinkSimple,
-  PiLinkedinLogo,
-  PiMagnifyingGlass,
-  PiXLogo,
-  PiYoutubeLogo,
-} from 'react-icons/pi';
+import { PiCheck, PiLinkSimple, PiMagnifyingGlass, PiX } from 'react-icons/pi';
 import type { Resource } from '@awesome-neuroscience/data/resources';
+import ResourceCard from '@/components/ResourceCard';
 
 interface DirectoryProps {
   items: Resource[];
   categories: string[];
+  types: string[];
 }
 
 const ALL = 'All';
@@ -24,9 +17,12 @@ const ALL = 'All';
 const slugify = (text: string): string =>
   text
     .toLowerCase()
+    .replace(/&/g, ' and ')
     .replace(/[^\w\s-]/g, '')
     .trim()
-    .replace(/ /g, '-');
+    .replace(/[\s_]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
 
 const groupBySubcategory = (
   items: Resource[]
@@ -53,11 +49,13 @@ const matches = (item: Resource, q: string): boolean =>
     item.country,
     item.category,
     item.subcategory,
+    item.type,
   ].some((field) => field.toLowerCase().includes(q));
 
-const Directory: FC<DirectoryProps> = ({ items, categories }) => {
+const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState(ALL);
+  const [type, setType] = useState(ALL);
   const [country, setCountry] = useState(ALL);
   const [copied, setCopied] = useState(false);
   const [hydrated, setHydrated] = useState(false);
@@ -68,6 +66,7 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
     const timer = setTimeout(() => {
       setQuery(params.get('q') ?? '');
       setCategory(params.get('category') ?? ALL);
+      setType(params.get('type') ?? ALL);
       setCountry(params.get('country') ?? ALL);
       setHydrated(true);
     }, 0);
@@ -80,6 +79,7 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
     const params = new URLSearchParams();
     if (query !== '') params.set('q', query);
     if (category !== ALL) params.set('category', category);
+    if (type !== ALL) params.set('type', type);
     if (country !== ALL) params.set('country', country);
     const qs = params.toString();
     window.history.replaceState(
@@ -87,22 +87,23 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
       '',
       qs === '' ? window.location.pathname : `?${qs}`
     );
-  }, [hydrated, query, category, country]);
+  }, [hydrated, query, category, type, country]);
 
   const countries = useMemo(
     () => [...new Set(items.map((item) => item.country))].sort(),
     [items]
   );
 
-  const visible = useMemo(() => {
+  const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return items.filter(
       (item) =>
         (category === ALL || item.category === category) &&
+        (type === ALL || item.type === type) &&
         (country === ALL || item.country === country) &&
         matches(item, q)
     );
-  }, [items, query, category, country]);
+  }, [items, query, category, type, country]);
 
   const sections = useMemo(
     () =>
@@ -110,56 +111,93 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
         .map((cat) => ({
           category: cat,
           groups: groupBySubcategory(
-            visible.filter((item) => item.category === cat)
+            filtered.filter((item) => item.category === cat)
           ),
         }))
         .filter((section) => section.groups.length > 0),
-    [categories, visible]
+    [categories, filtered]
   );
+
+  const hasFilters =
+    query !== '' || category !== ALL || type !== ALL || country !== ALL;
+
+  const clearFilters = () => {
+    setQuery('');
+    setCategory(ALL);
+    setType(ALL);
+    setCountry(ALL);
+  };
 
   return (
     <div>
-      <div className="mb-8 flex flex-col items-center gap-4">
-        <div className="flex w-full max-w-2xl flex-col gap-2 sm:flex-row">
+      <div className="mb-8 flex flex-col gap-3">
+        <div className="flex w-full flex-col gap-2 sm:flex-row">
           <label className="input border-base-300 bg-base-100 flex flex-1 items-center gap-2 border">
             <PiMagnifyingGlass className="text-base-content/40 h-4 w-4" />
             <input
               type="search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search name, description, city, country…"
+              placeholder="Search name, description, location…"
               aria-label="Search resources"
               className="grow"
             />
           </label>
-          <select
-            value={country}
-            onChange={(event) => setCountry(event.target.value)}
-            aria-label="Filter by country"
-            className="select border-base-300 bg-base-100 w-full sm:w-auto">
-            <option value={ALL}>All countries</option>
-            {countries.map((c) => (
-              <option key={c} value={c}>
-                {c}
-              </option>
-            ))}
-          </select>
+          <div className="flex gap-2">
+            <select
+              value={type}
+              onChange={(event) => setType(event.target.value)}
+              aria-label="Filter by resource type"
+              className="select border-base-300 bg-base-100 w-full sm:w-auto">
+              <option value={ALL}>All types</option>
+              {types.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+            <select
+              value={country}
+              onChange={(event) => setCountry(event.target.value)}
+              aria-label="Filter by country"
+              className="select border-base-300 bg-base-100 w-full sm:w-auto">
+              <option value={ALL}>All countries</option>
+              {countries.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
-        <div className="flex flex-wrap justify-center gap-2">
+        <div
+          className="flex flex-wrap gap-1.5"
+          role="group"
+          aria-label="Filter by category">
           {[ALL, ...categories].map((cat) => (
             <button
               key={cat}
               type="button"
               onClick={() => setCategory(cat)}
+              aria-pressed={category === cat}
               className={`btn btn-sm ${category === cat ? 'btn-primary' : 'btn-outline'}`}>
               {cat}
             </button>
           ))}
         </div>
         <div className="flex items-center gap-3">
-          <p className="text-base-content/50 text-sm">
-            {visible.length} of {items.length} resources
+          <p className="text-base-content/50 text-sm" aria-live="polite">
+            {filtered.length} of {items.length} resources
           </p>
+          {hasFilters && (
+            <button
+              type="button"
+              onClick={clearFilters}
+              className="btn btn-ghost btn-xs gap-1">
+              <PiX className="h-3.5 w-3.5" />
+              Clear filters
+            </button>
+          )}
           <button
             type="button"
             onClick={() => {
@@ -180,12 +218,23 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
       </div>
 
       {sections.length === 0 ? (
-        <p className="text-base-content/60 py-12 text-center">
-          No resources match — try a different search or category.
-        </p>
+        <div className="py-16 text-center">
+          <p className="text-base-content/70 text-lg font-medium">
+            No resources match
+          </p>
+          <p className="text-base-content/50 mt-1 text-sm">
+            Try a different search term or clear the filters.
+          </p>
+          <button
+            type="button"
+            onClick={clearFilters}
+            className="btn btn-outline btn-sm mt-4">
+            Clear all filters
+          </button>
+        </div>
       ) : (
         sections.map((section) => (
-          <section key={section.category} className="mb-10">
+          <section key={section.category} className="mb-12">
             <h2
               id={slugify(section.category)}
               className="border-base-300 text-base-content border-b pb-2 text-xl font-bold">
@@ -200,66 +249,21 @@ const Directory: FC<DirectoryProps> = ({ items, categories }) => {
               </span>
             </h2>
             {section.groups.map((group) => (
-              <div key={group.subcategory} className="mt-4">
+              <div key={group.subcategory} className="mt-5">
                 <h3 className="text-base-content/70 text-sm font-semibold">
                   {group.subcategory}
                 </h3>
-                <ul className="mt-2 space-y-4">
+                <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {group.items.map((item) => (
-                    <ItemRow key={item.url} item={item} />
+                    <ResourceCard key={item.slug} resource={item} />
                   ))}
-                </ul>
+                </div>
               </div>
             ))}
           </section>
         ))
       )}
     </div>
-  );
-};
-
-const SOCIAL_LABELS = [
-  ['githubUrl', 'GitHub', PiGithubLogo],
-  ['linkedinUrl', 'LinkedIn', PiLinkedinLogo],
-  ['instagramUrl', 'Instagram', PiInstagramLogo],
-  ['twitterUrl', 'X', PiXLogo],
-  ['youtubeUrl', 'YouTube', PiYoutubeLogo],
-] as const;
-
-const ItemRow: FC<{ item: Resource }> = ({ item }) => {
-  const socials = SOCIAL_LABELS.filter(([key]) => item[key] !== '');
-  const location = [item.city, item.country].filter(Boolean).join(', ');
-
-  return (
-    <li className="text-sm leading-relaxed">
-      <a
-        href={item.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-primary font-bold hover:underline">
-        {item.name}
-      </a>{' '}
-      <span className="text-base-content/40 text-xs">{item.subcategory}</span> —{' '}
-      {item.description}
-      {location !== '' && (
-        <span className="text-base-content/50"> · {location}</span>
-      )}
-      {socials.length > 0 && (
-        <span className="text-base-content/50 ml-1 inline-flex items-center gap-2">
-          {socials.map(([key, label, Icon]) => (
-            <a
-              key={label}
-              href={item[key]}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${item.name} on ${label}`}
-              className="hover:text-primary transition-colors">
-              <Icon className="h-4 w-4" />
-            </a>
-          ))}
-        </span>
-      )}
-    </li>
   );
 };
 

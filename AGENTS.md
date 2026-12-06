@@ -10,7 +10,7 @@ it.
 ```text
 awesome-neuroscience/
 ├── packages/
-│   ├── data/          # @awesome-neuroscience/data — resources.csv + validate script
+│   ├── data/          # @awesome-neuroscience/data — resources.csv, collections.json, scripts
 │   └── landing/       # @awesome-neuroscience/landing — Next.js 16 static export
 ├── assets/            # branding SVG sources + rasterise/sync scripts
 └── .github/workflows/ # CI
@@ -37,8 +37,14 @@ pnpm --filter @awesome-neuroscience/data validate   # CSV well-formedness
 
 - pnpm workspace + Turborepo; packages live in `packages/*` and are named
   `@awesome-neuroscience/*`.
-- **`resources.csv` is the only content source.** Never hardcode directory
-  entries in the landing — the site reads the CSV at build time.
+- **`resources.csv` is the only entry source; `collections.json` is the only
+  collection source.** Never hardcode directory entries in the landing — the
+  site reads the data at build time.
+- `type` and `slug` are _derived_ in `parseResources`
+  (`packages/data/resources.ts`) — do not add CSV columns for them. Collections
+  reference resources by exact `name`.
+- Routes: `/` (hero + directory), `/resources/[slug]` (407 SSG pages),
+  `/collections` + `/collections/[slug]`, `/series`.
 - `packages/landing` is a static export (`output: "export"`); no API routes, no
   server features. `basePath` is `/awesome-neuroscience` in production.
 - Landing `src/components/molecules/` files follow the shared cross-repo

@@ -25,6 +25,8 @@ db.exec(`
     country TEXT NOT NULL,
     category TEXT NOT NULL,
     subcategory TEXT NOT NULL DEFAULT '',
+    type TEXT NOT NULL DEFAULT '',
+    slug TEXT NOT NULL DEFAULT '',
     url TEXT NOT NULL UNIQUE,
     github_url TEXT NOT NULL DEFAULT '',
     linkedin_url TEXT NOT NULL DEFAULT '',
@@ -35,13 +37,15 @@ db.exec(`
   CREATE INDEX idx_items_category ON items(category);
   CREATE INDEX idx_items_subcategory ON items(subcategory);
   CREATE INDEX idx_items_country ON items(country);
+  CREATE INDEX idx_items_type ON items(type);
+  CREATE INDEX idx_items_slug ON items(slug);
 `);
 
 const insert = db.prepare(`
   INSERT INTO items
-    (name, description, city, country, category, subcategory, url,
+    (name, description, city, country, category, subcategory, type, slug, url,
      github_url, linkedin_url, instagram_url, twitter_url, youtube_url)
-  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 `);
 
 for (const item of items) {
@@ -52,6 +56,8 @@ for (const item of items) {
     item.country,
     item.category,
     item.subcategory,
+    item.type,
+    item.slug,
     item.url,
     item.githubUrl,
     item.linkedinUrl,
