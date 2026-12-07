@@ -49,6 +49,29 @@ The catalogue is maintained as structured data — one row per resource in `pack
 - **[Neuroscience with Python](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-with-python)** — Python libraries for neural data analysis — from spike sorting and calcium imaging to connectomics and behaviour.
 - **[Stroke & Recovery Research](https://hieudoanm.github.io/awesome-neuroscience/collections/stroke-and-recovery-research)** — Clinical and computational research on post-stroke language outcome prediction and recovery.
 - **[Neural Recording](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-recording)** — Hardware and software for extracellular electrophysiology — acquisition, preprocessing and spike sorting.
+- **[Neural Simulation & Modeling](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-simulation)** — Simulators for single neurons, circuits and large-scale networks — from NEURON and NEST to Python-native spiking frameworks.
+- **[Calcium Imaging & Behavior](https://hieudoanm.github.io/awesome-neuroscience/collections/calcium-imaging)** — Open-source pipelines for calcium imaging, pose estimation and behavioural analysis in freely moving animals.
+- **[Connectomics & Circuit Mapping](https://hieudoanm.github.io/awesome-neuroscience/collections/connectomics)** — Tools and landmark studies for mapping neural connectivity — from C. elegans wiring diagrams to whole-brain atlases.
+- **[EEG & MEG Analysis](https://hieudoanm.github.io/awesome-neuroscience/collections/eeg-meg-analysis)** — Toolboxes and standards for electroencephalography and magnetoencephalography — preprocessing, source imaging and real-time acquisition.
+- **[Neural Data Standards](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-data-standards)** — File formats and pipelines for sharing neural data — BIDS, NWB, NWB-adjacent tools and dataset management.
+- **[Neural Decoding & Encoding](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-decoding)** — Machine-learning models that decode brain activity or predict neural responses — foundation models, encoding models and benchmarks.
+- **[Open Science & Funding](https://hieudoanm.github.io/awesome-neuroscience/collections/open-science-funding)** — Foundations, government programmes and platforms funding and governing open neuroscience.
+- **[Neuroethics & Policy](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroethics-policy)** — Organisations and frameworks addressing the ethical, legal and societal implications of neurotechnology.
+- **[Landmark Papers](https://hieudoanm.github.io/awesome-neuroscience/collections/landmark-papers)** — Foundational studies that shaped modern neuroscience — from Hodgkin–Huxley to place cells, connectomics and predictive coding.
+- **[Neuroscience Journals](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-journals)** — Leading journals publishing neuroscience research across levels — from molecules to cognition.
+- **[Neuroscience Societies](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-societies)** — Professional societies and conferences connecting the global neuroscience community.
+- **[Neuroscience PhD Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-phd-programs)** — Doctoral and graduate programs training the next generation of neuroscience researchers.
+- **[Neuroscience Master's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-masters-programs)** — Taught and research master's programmes in neuroscience and cognitive science.
+- **[Neuroscience Bachelor's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-bachelors-programs)** — Undergraduate degrees and concentrations in neuroscience, neurobiology and neural computation.
+- **[Neuroscience Courses & Textbooks](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-courses)** — Online courses, lecture series and textbooks for learning neuroscience at every level.
+- **[Neuromodulation](https://hieudoanm.github.io/awesome-neuroscience/collections/neuromodulation)** — Companies developing implantable and non-invasive devices that stimulate or modulate neural activity.
+- **[Consumer EEG & Wearables](https://hieudoanm.github.io/awesome-neuroscience/collections/consumer-eeg-wearables)** — Headbands, earbuds and wearable devices that measure brain activity for consumers and prosumers.
+- **[Neuropharmaceuticals](https://hieudoanm.github.io/awesome-neuroscience/collections/neuropharmaceuticals)** — Companies developing drugs for neurological and psychiatric conditions.
+- **[Neurology Biotech](https://hieudoanm.github.io/awesome-neuroscience/collections/neurology-biotech)** — Biotech companies pursuing gene therapy, oligonucleotides and CNS therapeutics for brain disorders.
+- **[Brain Health Assessment](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-health-assessment)** — Digital cognitive tests, diagnostics and imaging services for assessing brain health.
+- **[Brain Research Institutes](https://hieudoanm.github.io/awesome-neuroscience/collections/research-institutes)** — Institutes, centres and large-scale collaborations dedicated to understanding the brain.
+- **[Psychology Experiment Software](https://hieudoanm.github.io/awesome-neuroscience/collections/experiment-software)** — Toolboxes for building behavioural experiments — stimulus presentation, response collection and online studies.
+- **[Neuroscience Books](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-books)** — Books covering neuroscience from molecular mechanisms to systems, cognition and computation.
 
 _Browse all collections on the [website](https://hieudoanm.github.io/awesome-neuroscience/collections) — maintained in `packages/data/collections.json`._
 

@@ -60,7 +60,7 @@
     },
     {
       "slug": "brain-computer-interfaces",
-      "title": "Brain–Computer Interfaces",
+      "title": "Brain\u2013Computer Interfaces",
       "description": "Companies building non-invasive and implantable BCI hardware, from research headsets to clinical neurotechnology.",
       "ids": [
         "openbci",
@@ -81,7 +81,7 @@
     {
       "slug": "neuroscience-with-python",
       "title": "Neuroscience with Python",
-      "description": "Python libraries for neural data analysis — from spike sorting and calcium imaging to connectomics and behaviour.",
+      "description": "Python libraries for neural data analysis \u2014 from spike sorting and calcium imaging to connectomics and behaviour.",
       "ids": [
         "mne-python-2",
         "nilearn-2",
@@ -116,7 +116,7 @@
     {
       "slug": "neural-recording",
       "title": "Neural Recording",
-      "description": "Hardware and software for extracellular electrophysiology — acquisition, preprocessing and spike sorting.",
+      "description": "Hardware and software for extracellular electrophysiology \u2014 acquisition, preprocessing and spike sorting.",
       "ids": [
         "neuropixels",
         "neuropixels-20",
@@ -129,6 +129,475 @@
         "spikeinterface-2",
         "suite2p",
         "caiman-2"
+      ]
+    },
+    {
+      "slug": "neural-simulation",
+      "title": "Neural Simulation & Modeling",
+      "description": "Simulators for single neurons, circuits and large-scale networks \u2014 from NEURON and NEST to Python-native spiking frameworks.",
+      "ids": [
+        "arbor",
+        "bindsnet",
+        "brian2-2",
+        "dynasim",
+        "hnn",
+        "jaxley",
+        "lfpy",
+        "moose",
+        "nengo",
+        "nest",
+        "neurolib",
+        "neuron-2",
+        "pynn",
+        "spynnaker"
+      ]
+    },
+    {
+      "slug": "calcium-imaging",
+      "title": "Calcium Imaging & Behavior",
+      "description": "Open-source pipelines for calcium imaging, pose estimation and behavioural analysis in freely moving animals.",
+      "ids": [
+        "caiman-2",
+        "deepinterpolation",
+        "deeplabcut-2",
+        "minian",
+        "sima",
+        "sleap-2",
+        "suite2p",
+        "vame",
+        "eztrack",
+        "anipose",
+        "b-soid",
+        "deeplabcut",
+        "moseq",
+        "sleap",
+        "suite2p-pipeline"
+      ]
+    },
+    {
+      "slug": "connectomics",
+      "title": "Connectomics & Circuit Mapping",
+      "description": "Tools and landmark studies for mapping neural connectivity \u2014 from C. elegans wiring diagrams to whole-brain atlases.",
+      "ids": [
+        "connectome-workbench",
+        "neuromorpho",
+        "openworm",
+        "whole-brain-catalog",
+        "modeldb",
+        "neuroelectro",
+        "brainmap",
+        "a-connectome-of-the-adult-drosophila-central-brain",
+        "neuronal-wiring-diagram-of-an-adult-brain",
+        "the-structure-of-the-nervous-system-of-caenorhabditis-elegans",
+        "the-adult-human-brain-atlas"
+      ]
+    },
+    {
+      "slug": "eeg-meg-analysis",
+      "title": "EEG & MEG Analysis",
+      "description": "Toolboxes and standards for electroencephalography and magnetoencephalography \u2014 preprocessing, source imaging and real-time acquisition.",
+      "ids": [
+        "autoreject",
+        "brainstorm",
+        "eeglab",
+        "erplab",
+        "fieldtrip",
+        "lsl",
+        "mne-python-2",
+        "openvibe",
+        "yasa"
+      ]
+    },
+    {
+      "slug": "neural-data-standards",
+      "title": "Neural Data Standards",
+      "description": "File formats and pipelines for sharing neural data \u2014 BIDS, NWB, NWB-adjacent tools and dataset management.",
+      "ids": [
+        "allensdk",
+        "bids",
+        "datajoint",
+        "heudiconv",
+        "neurodata-without-borders",
+        "nibabel",
+        "pybids",
+        "the-brain-imaging-data-structure",
+        "the-neurodata-without-borders-ecosystem"
+      ]
+    },
+    {
+      "slug": "neural-decoding",
+      "title": "Neural Decoding & Encoding",
+      "description": "Machine-learning models that decode brain activity or predict neural responses \u2014 foundation models, encoding models and benchmarks.",
+      "ids": [
+        "brain-score",
+        "cebra-2",
+        "lfads-2",
+        "ndt3",
+        "neuroai",
+        "neurogym",
+        "poyo",
+        "brainiak",
+        "neurosynth-2",
+        "pymvpa"
+      ]
+    },
+    {
+      "slug": "open-science-funding",
+      "title": "Open Science & Funding",
+      "description": "Foundations, government programmes and platforms funding and governing open neuroscience.",
+      "ids": [
+        "chan-zuckerberg-initiative",
+        "gatsby-charitable-foundation",
+        "kavli-foundation",
+        "simons-foundation",
+        "wellcome",
+        "human-brain-project",
+        "nih-brain-initiative",
+        "center-for-open-science",
+        "ieee-brain",
+        "international-brain-initiative",
+        "protocolsio"
+      ]
+    },
+    {
+      "slug": "neuroethics-policy",
+      "title": "Neuroethics & Policy",
+      "description": "Organisations and frameworks addressing the ethical, legal and societal implications of neurotechnology.",
+      "ids": [
+        "center-for-neuroscience-and-society",
+        "international-neuroethics-society",
+        "neurorights-foundation",
+        "stanford-center-for-biomedical-ethics",
+        "neuroethics",
+        "four-ethical-priorities-for-neurotechnologies-and-ai"
+      ]
+    },
+    {
+      "slug": "landmark-papers",
+      "title": "Landmark Papers",
+      "description": "Foundational studies that shaped modern neuroscience \u2014 from Hodgkin\u2013Huxley to place cells, connectomics and predictive coding.",
+      "ids": [
+        "hodgkin-huxley-1952",
+        "place-cells-in-the-hippocampus",
+        "receptive-fields-of-single-neurones-in-the-cats-striate-cortex",
+        "mirror-neurons-in-the-monkey-premotor-cortex",
+        "long-term-potentiation-in-the-hippocampus",
+        "microstructure-of-a-spatial-map",
+        "neuronal-correlates-of-a-perceptual-decision",
+        "population-coding-in-primate-motor-cortex",
+        "predictive-coding-in-the-visual-cortex",
+        "the-structure-of-the-nervous-system-of-caenorhabditis-elegans",
+        "a-connectome-of-the-adult-drosophila-central-brain",
+        "neuronal-wiring-diagram-of-an-adult-brain"
+      ]
+    },
+    {
+      "slug": "neuroscience-journals",
+      "title": "Neuroscience Journals",
+      "description": "Leading journals publishing neuroscience research across levels \u2014 from molecules to cognition.",
+      "ids": [
+        "brain",
+        "cerebral-cortex",
+        "elife",
+        "eneuro",
+        "frontiers-in-neuroscience",
+        "ieee-transactions-on-biomedical-engineering",
+        "journal-of-neural-engineering",
+        "journal-of-neurophysiology",
+        "journal-of-neuroscience",
+        "nature-neuroscience",
+        "nature-reviews-neuroscience",
+        "neuroethics",
+        "neuroimage",
+        "neuron",
+        "neuroscience-and-biobehavioral-reviews",
+        "plos-computational-biology",
+        "trends-in-cognitive-sciences"
+      ]
+    },
+    {
+      "slug": "neuroscience-societies",
+      "title": "Neuroscience Societies",
+      "description": "Professional societies and conferences connecting the global neuroscience community.",
+      "ids": [
+        "american-academy-of-neurology",
+        "cognitive-neuroscience-society",
+        "cosyne",
+        "european-academy-of-neurology",
+        "federation-of-european-neuroscience-societies",
+        "ieee-engineering-in-medicine-and-biology-society",
+        "international-brain-research-organization",
+        "organization-for-human-brain-mapping",
+        "society-for-neuroscience",
+        "world-federation-of-neurology"
+      ]
+    },
+    {
+      "slug": "neuroscience-phd-programs",
+      "title": "Neuroscience PhD Programs",
+      "description": "Doctoral and graduate programs training the next generation of neuroscience researchers.",
+      "ids": [
+        "doctoral-program-in-neuroscience-university-of-tubingen",
+        "doctoral-programme-in-neuroscience-karolinska-institutet",
+        "dphil-in-neuroscience-13-oxford",
+        "fudan-sans-neuroscience-center",
+        "imprs-for-brain-and-behavior",
+        "imprs-for-neural-circuits",
+        "imprs-on-cognitive-neuroimaging",
+        "neuroscience-graduate-program-mcgill-university",
+        "neuroscience-graduate-program-university-of-michigan",
+        "neuroscience-graduate-programme-university-of-tokyo",
+        "neuroscience-interdepartmental-program-ucla",
+        "neuroscience-mscphd-queens-university",
+        "neuroscience-phd-johns-hopkins",
+        "neuroscience-phd-uc-berkeley",
+        "neuroscience-phd-ucl",
+        "neuroscience-phd-university-of-pennsylvania",
+        "nips-sokendai-phd-courses",
+        "ntu-neuroscience-phd-programme",
+        "phd-in-brain-and-cognitive-sciences-mit",
+        "pin-phd-program-harvard-medical-school",
+        "riken-cbs-joint-graduate-school-program",
+        "stanford-neurosciences-idp"
+      ]
+    },
+    {
+      "slug": "neuroscience-masters-programs",
+      "title": "Neuroscience Master's Programs",
+      "description": "Taught and research master's programmes in neuroscience and cognitive science.",
+      "ids": [
+        "brain-and-cognitive-sciences-university-of-amsterdam",
+        "cognitive-and-clinical-neuroscience-msc",
+        "cognitive-neuroimaging-and-data-science-msc",
+        "cognitive-neuropsychology-vu-amsterdam",
+        "cognitive-neuroscience-and-clinical-neuropsychology-university-of-padua",
+        "cognitive-neuroscience-msc-university-of-nottingham",
+        "cognitive-neuroscience-msc-university-of-york",
+        "human-potential-and-performance-msc-nus",
+        "integrative-neuroscience-msc-university-of-glasgow",
+        "master-in-neuroscience-university-of-geneva",
+        "master-of-brain-and-mind-sciences-university-of-sydney",
+        "master-of-neuroscience-australian-national-university",
+        "masters-in-cognitive-science-university-of-trento",
+        "masters-programme-in-neuroscience-university-of-helsinki",
+        "msc-cognitive-neuroscience-university-of-east-anglia",
+        "msc-in-neuroscience-oxford",
+        "neuroscience-msc-cardiff-university",
+        "neuroscience-msc-imperial-college-london",
+        "neuroscience-msc-kings-college-london",
+        "neuroscience-msc-ucl",
+        "neuroscience-msc-university-of-manchester",
+        "research-master-cognitive-neuroscience-radboud-university"
+      ]
+    },
+    {
+      "slug": "neuroscience-bachelors-programs",
+      "title": "Neuroscience Bachelor's Programs",
+      "description": "Undergraduate degrees and concentrations in neuroscience, neurobiology and neural computation.",
+      "ids": [
+        "brain-and-cognitive-sciences-mit-course-9",
+        "bs-in-neuroscience-university-of-texas-at-austin",
+        "bs-neuroscience-ucla",
+        "bsc-neuroscience-western-university",
+        "major-in-neuroscience-mcgill-university",
+        "neural-computation-bs-carnegie-mellon-university",
+        "neurobiology-track-uc-berkeley-mcb",
+        "neuroscience-university-of-washington",
+        "neuroscience-vanderbilt-university",
+        "neuroscience-abbs-duke-university",
+        "neuroscience-bs-johns-hopkins",
+        "neuroscience-bs-university-of-pittsburgh",
+        "neuroscience-concentration-harvard",
+        "neuroscience-major-northwestern-university",
+        "neuroscience-major-uc-san-diego",
+        "neuroscience-major-university-of-melbourne",
+        "neuroscience-major-university-of-michigan",
+        "neuroscience-major-university-of-pennsylvania",
+        "neuroscience-major-yale",
+        "neuroscience-scb-brown-university"
+      ]
+    },
+    {
+      "slug": "neuroscience-courses",
+      "title": "Neuroscience Courses & Textbooks",
+      "description": "Online courses, lecture series and textbooks for learning neuroscience at every level.",
+      "ids": [
+        "andys-brain-book",
+        "computational-cognitive-neuroscience",
+        "computational-neuroscience",
+        "computational-neuroscience-neuronal-dynamics-of-cognition",
+        "computational-neuroscience-uw",
+        "fundamental-neuroscience-for-neuroimaging",
+        "human-neuroanatomy",
+        "mathematical-tools-for-neuroscience",
+        "medical-neuroscience",
+        "neural-data-science",
+        "neuromarketing",
+        "neuronal-dynamics-2",
+        "neuronal-dynamics-3",
+        "neuroscience-and-neuroimaging",
+        "neuroscience-online",
+        "neuroscience-tutorials",
+        "understanding-the-brain",
+        "neurohackademy",
+        "neuromatch-academy"
+      ]
+    },
+    {
+      "slug": "neuromodulation",
+      "title": "Neuromodulation",
+      "description": "Companies developing implantable and non-invasive devices that stimulate or modulate neural activity.",
+      "ids": [
+        "cognito-therapeutics",
+        "flow-neuroscience",
+        "galvani-bioelectronics",
+        "livanova",
+        "neurolief",
+        "neuromod",
+        "neuropace",
+        "neuvana",
+        "setpoint-medical",
+        "soterix-medical"
+      ]
+    },
+    {
+      "slug": "consumer-eeg-wearables",
+      "title": "Consumer EEG & Wearables",
+      "description": "Headbands, earbuds and wearable devices that measure brain activity for consumers and prosumers.",
+      "ids": [
+        "apollo-neuro",
+        "brainco",
+        "emotiv",
+        "muse-interaxon",
+        "naox",
+        "neurable",
+        "neuroelectrics",
+        "neurosky",
+        "bitbrain",
+        "cognixion",
+        "neurolutions",
+        "neurosity",
+        "openbci",
+        "openwater"
+      ]
+    },
+    {
+      "slug": "neuropharmaceuticals",
+      "title": "Neuropharmaceuticals",
+      "description": "Companies developing drugs for neurological and psychiatric conditions.",
+      "ids": [
+        "abbvie",
+        "acadia-pharmaceuticals",
+        "akili-interactive",
+        "alkermes",
+        "axsome-therapeutics",
+        "biogen",
+        "eisai",
+        "eli-lilly",
+        "genentech",
+        "lundbeck",
+        "novartis",
+        "ono-pharmaceutical",
+        "otsuka",
+        "roche",
+        "sage-therapeutics",
+        "supernus-pharmaceuticals",
+        "ucb"
+      ]
+    },
+    {
+      "slug": "neurology-biotech",
+      "title": "Neurology Biotech",
+      "description": "Biotech companies pursuing gene therapy, oligonucleotides and CNS therapeutics for brain disorders.",
+      "ids": [
+        "askbio",
+        "avrobio",
+        "capsida-biotherapeutics",
+        "denali-therapeutics",
+        "encoded-therapeutics",
+        "meiragtx",
+        "passage-bio",
+        "solid-biosciences",
+        "uniqure",
+        "voyager-therapeutics",
+        "atai-life-sciences",
+        "compass-pathways",
+        "cybin",
+        "gh-research",
+        "mindmed",
+        "seelos-therapeutics",
+        "dyne-therapeutics",
+        "stoke-therapeutics",
+        "wave-life-sciences",
+        "alector",
+        "prevail-therapeutics"
+      ]
+    },
+    {
+      "slug": "brain-health-assessment",
+      "title": "Brain Health Assessment",
+      "description": "Digital cognitive tests, diagnostics and imaging services for assessing brain health.",
+      "ids": [
+        "braincheck",
+        "cambridge-cognition",
+        "cognifit",
+        "cogstate",
+        "neurotrack",
+        "posit-science",
+        "qbtech",
+        "altoida",
+        "alzpath",
+        "c2n-diagnostics",
+        "prenuvo",
+        "quanterix"
+      ]
+    },
+    {
+      "slug": "research-institutes",
+      "title": "Brain Research Institutes",
+      "description": "Institutes, centres and large-scale collaborations dedicated to understanding the brain.",
+      "ids": [
+        "allen-institute",
+        "champalimaud-foundation",
+        "francis-crick-institute",
+        "gatsby-computational-neuroscience-unit",
+        "janelia-research-campus",
+        "max-planck-institute-for-human-cognitive-and-brain-sciences",
+        "mcgovern-institute",
+        "montreal-neurological-institute",
+        "riken-center-for-brain-science",
+        "sainsbury-wellcome-centre",
+        "human-connectome-project-2",
+        "international-brain-laboratory",
+        "ploras"
+      ]
+    },
+    {
+      "slug": "experiment-software",
+      "title": "Psychology Experiment Software",
+      "description": "Toolboxes for building behavioural experiments \u2014 stimulus presentation, response collection and online studies.",
+      "ids": [
+        "expyriment",
+        "jspsych",
+        "opensesame",
+        "psychopy",
+        "psychtoolbox-3"
+      ]
+    },
+    {
+      "slug": "neuroscience-books",
+      "title": "Neuroscience Books",
+      "description": "Books covering neuroscience from molecular mechanisms to systems, cognition and computation.",
+      "ids": [
+        "neural-data-science-in-python",
+        "neural-data-science-a-machine-learning-approach",
+        "neuronal-dynamics",
+        "neuroscience",
+        "principles-of-brain-dynamics",
+        "principles-of-neural-science",
+        "spikes-exploring-the-neural-code",
+        "the-tell-tale-brain",
+        "theoretical-neuroscience"
       ]
     }
   ]
