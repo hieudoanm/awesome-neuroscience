@@ -18,27 +18,27 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 ## At a glance
 
-|                   |                   |              |                  |
-| ----------------- | ----------------- | ------------ | ---------------- |
+|                 |              |                |                |
+| --------------- | ------------ | -------------- | -------------- |
 | **403** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
-| Category                                         | Resources |
-| ------------------------------------------------ | --------: |
-| [BCI](#bci)                                      |        15 |
-| [Biotech](#biotech)                              |        21 |
-| [Books & Papers](#books--papers)                 |        70 |
-| [Data & Repositories](#data--repositories)       |        21 |
-| [Education](#education)                          |        87 |
-| [Journals & Societies](#journals--societies)     |        27 |
-| [Neuroethics / Policy](#neuroethics--policy)     |         4 |
-| [Neuroimaging](#neuroimaging)                    |        12 |
-| [Neurotechnology](#neurotechnology)              |        18 |
-| [Open Science & Funding](#open-science--funding) |        11 |
-| [Pharma](#pharma)                                |        17 |
-| [Research Institutes](#research-institutes)      |        13 |
-| [Software](#software)                            |        87 |
+| Category | Resources |
+| -------- | --------: |
+| [BCI](#bci) | 15 |
+| [Biotech](#biotech) | 21 |
+| [Books & Papers](#books--papers) | 70 |
+| [Data & Repositories](#data--repositories) | 21 |
+| [Education](#education) | 87 |
+| [Journals & Societies](#journals--societies) | 27 |
+| [Neuroethics / Policy](#neuroethics--policy) | 4 |
+| [Neuroimaging](#neuroimaging) | 12 |
+| [Neurotechnology](#neurotechnology) | 18 |
+| [Open Science & Funding](#open-science--funding) | 11 |
+| [Pharma](#pharma) | 17 |
+| [Research Institutes](#research-institutes) | 13 |
+| [Software](#software) | 87 |
 
 ## Featured collections
 
