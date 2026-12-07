@@ -44,3 +44,6 @@ test-results
 # turbo
 .turbo/
 packages/data/resources.db
+
+# tracers
+.tracers/cache/
