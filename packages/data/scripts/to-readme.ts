@@ -156,7 +156,7 @@ ${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', Stri
 
 Discover the tools, data, research, institutions and technologies shaping our understanding of the brain.
 
-[Browse the directory](${SITE}) · [Contributing](CONTRIBUTING.md) · [GitHub repository](${REPO})
+[Browse the directory](${SITE}) · [News](${SITE}/news) · [Contributing](CONTRIBUTING.md) · [GitHub repository](${REPO})
 
 ## Overview
 
@@ -183,6 +183,10 @@ _Browse all collections on the [website](${SITE}/collections) — maintained in 
 ## Featured resources
 
 ${featuredLines}
+
+## News
+
+The [news feed](${SITE}/news) tracks announcements and press coverage from across the neuroscience industry — brain–computer interfaces, neurotechnology, neuropharma and neuroimaging — sourced from company newsrooms (Neuralink, Synchron, Motif Neurotech, Science Corporation, Cognixion, Neurosity) and major outlets. Items live in \`packages/landing/public/data/news.csv\`, sorted newest-first.
 
 ## Resource directory
 

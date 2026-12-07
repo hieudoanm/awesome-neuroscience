@@ -34,10 +34,10 @@ const CollectionsPage: FC = () => {
           <Link
             key={collection.slug}
             href={collectionPath(collection)}
-            className="card border-base-300 bg-base-100 hover:border-secondary/50 group border transition-colors">
+            className="card border-base-300 bg-base-100 hover:border-primary/50 group border transition-colors">
             <div className="card-body gap-2 p-5">
               <div className="flex items-center justify-between">
-                <h2 className="group-hover:text-secondary text-base font-semibold transition-colors">
+                <h2 className="group-hover:text-primary text-base font-semibold transition-colors">
                   {collection.title}
                 </h2>
                 <span className="text-base-content/40 text-xs">
@@ -61,7 +61,7 @@ const CollectionsPage: FC = () => {
                   </span>
                 )}
               </div>
-              <span className="text-secondary mt-1 inline-flex items-center gap-1 text-xs font-medium">
+              <span className="text-primary mt-1 inline-flex items-center gap-1 text-xs font-medium">
                 Browse collection <PiArrowRight className="h-3 w-3" />
               </span>
             </div>

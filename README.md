@@ -8,7 +8,7 @@
 
 Discover the tools, data, research, institutions and technologies shaping our understanding of the brain.
 
-[Browse the directory](https://hieudoanm.github.io/awesome-neuroscience) · [Contributing](CONTRIBUTING.md) · [GitHub repository](https://github.com/hieudoanm/awesome-neuroscience)
+[Browse the directory](https://hieudoanm.github.io/awesome-neuroscience) · [News](https://hieudoanm.github.io/awesome-neuroscience/news) · [Contributing](CONTRIBUTING.md) · [GitHub repository](https://github.com/hieudoanm/awesome-neuroscience)
 
 ## Overview
 
@@ -85,6 +85,10 @@ _Browse all collections on the [website](https://hieudoanm.github.io/awesome-neu
 - **[Neuralink](https://neuralink.com/)** — Implantable brain–computer interfaces connecting humans and AI _(Company)_
 - **[Human Connectome Project](https://www.humanconnectome.org)** — Flagship project mapping human brain connectivity and circuits _(Project)_
 - **[DeepLabCut](https://deeplabcut.github.io/DeepLabCut)** — Markerless pose estimation for animal behavior analysis _(Software)_
+
+## News
+
+The [news feed](https://hieudoanm.github.io/awesome-neuroscience/news) tracks announcements and press coverage from across the neuroscience industry — brain–computer interfaces, neurotechnology, neuropharma and neuroimaging — sourced from company newsrooms (Neuralink, Synchron, Motif Neurotech, Science Corporation, Cognixion, Neurosity) and major outlets. Items live in `packages/landing/public/data/news.csv`, sorted newest-first.
 
 ## Resource directory
 

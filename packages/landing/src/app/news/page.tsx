@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { FC } from 'react';
 import { PiNewspaper } from 'react-icons/pi';
+import NewsFeed from '@/components/NewsFeed';
 import { getNews } from '@/lib/news';
 
 export const metadata: Metadata = {
@@ -17,7 +18,7 @@ const NewsPage: FC = () => {
     <main className="mx-auto w-full max-w-3xl px-5 py-12">
       <header className="mb-8">
         <h1 className="text-base-content flex items-center gap-2 text-3xl font-bold tracking-tight">
-          <PiNewspaper className="text-secondary h-7 w-7" />
+          <PiNewspaper className="text-primary h-7 w-7" />
           Neuroscience News
         </h1>
         <p className="text-base-content/60 mt-3 text-lg">
@@ -38,28 +39,7 @@ const NewsPage: FC = () => {
           (title, url, source, published).
         </p>
       ) : (
-        <ol className="divide-base-300 divide-y">
-          {items.map((item, i) => (
-            <li key={item.url + i} className="flex gap-4 py-3">
-              <span className="text-base-content/35 w-6 shrink-0 pt-0.5 text-right text-sm tabular-nums">
-                {i + 1}
-              </span>
-              <div className="min-w-0 flex-1">
-                <a
-                  href={item.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-base-content hover:text-secondary font-medium">
-                  {item.title}
-                </a>
-                <p className="text-base-content/50 mt-0.5 text-xs">
-                  {item.source}
-                  {item.published && ` · ${item.published}`}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <NewsFeed items={items} />
       )}
     </main>
   );

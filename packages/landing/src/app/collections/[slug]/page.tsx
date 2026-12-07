@@ -82,7 +82,7 @@ const CollectionPage: FC<{ params: Promise<{ slug: string }> }> = async ({
               <Link
                 key={other.slug}
                 href={`/collections/${other.slug}`}
-                className="badge badge-outline hover:badge-secondary badge-lg transition-colors">
+                className="badge badge-outline hover:badge-primary badge-lg transition-colors">
                 {other.title} · {other.resources.length}
               </Link>
             ))}
