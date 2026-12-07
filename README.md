@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-402-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-403-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -18,27 +18,27 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 ## At a glance
 
-|                 |              |                |                |
-| --------------- | ------------ | -------------- | -------------- |
-| **402** resources | **13** categories | **17** types | **23** countries |
+|                   |                   |              |                  |
+| ----------------- | ----------------- | ------------ | ---------------- |
+| **403** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
-| Category | Resources |
-| -------- | --------: |
-| [BCI](#bci) | 15 |
-| [Biotech](#biotech) | 21 |
-| [Books & Papers](#books--papers) | 70 |
-| [Data & Repositories](#data--repositories) | 21 |
-| [Education](#education) | 87 |
-| [Journals & Societies](#journals--societies) | 27 |
-| [Neuroethics / Policy](#neuroethics--policy) | 4 |
-| [Neuroimaging](#neuroimaging) | 12 |
-| [Neurotechnology](#neurotechnology) | 18 |
-| [Open Science & Funding](#open-science--funding) | 11 |
-| [Pharma](#pharma) | 17 |
-| [Research Institutes](#research-institutes) | 13 |
-| [Software](#software) | 86 |
+| Category                                         | Resources |
+| ------------------------------------------------ | --------: |
+| [BCI](#bci)                                      |        15 |
+| [Biotech](#biotech)                              |        21 |
+| [Books & Papers](#books--papers)                 |        70 |
+| [Data & Repositories](#data--repositories)       |        21 |
+| [Education](#education)                          |        87 |
+| [Journals & Societies](#journals--societies)     |        27 |
+| [Neuroethics / Policy](#neuroethics--policy)     |         4 |
+| [Neuroimaging](#neuroimaging)                    |        12 |
+| [Neurotechnology](#neurotechnology)              |        18 |
+| [Open Science & Funding](#open-science--funding) |        11 |
+| [Pharma](#pharma)                                |        17 |
+| [Research Institutes](#research-institutes)      |        13 |
+| [Software](#software)                            |        87 |
 
 ## Featured collections
 
@@ -608,6 +608,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[AFNI](https://afni.nimh.nih.gov)** — NIH software suite for fMRI and neuroimaging analysis · _Bethesda, USA_ · [GitHub](https://github.com/afni/afni)
 - **[ANTS](https://stnava.github.io/ANTs)** — Advanced Normalization Tools — medical image registration and segmentation · _Philadelphia, USA_ · [GitHub](https://github.com/ANTsX/ANTs)
 - **[ANTsPy](https://github.com/ANTsX/ANTsPy)** — Python wrapper for the Advanced Normalization Tools neuroimaging registration and segmentation suite · _Philadelphia, USA_ · [GitHub](https://github.com/ANTsX/ANTsPy)
+- **[BrainChop](https://brainchop.org)** — In-browser 3D MRI brain segmentation and skull stripping that runs locally on-device · _Atlanta, USA_ · [GitHub](https://github.com/neuroneural/brainchop)
 - **[C-PAC](https://github.com/FCP-INDI/C-PAC)** — Configurable Pipeline for the Analysis of Connectomes, a containerized fMRI processing pipeline · [GitHub](https://github.com/FCP-INDI/C-PAC)
 - **[Clinica](https://github.com/aramis-lab/clinica)** — Python toolbox for clinical neuroimaging studies and biomarker research · _Paris, France_ · [GitHub](https://github.com/aramis-lab/clinica)
 - **[dcm2niix](https://github.com/rordenlab/dcm2niix)** — Command-line DICOM to NIfTI conversion tool for neuroimaging data · _Halifax, Canada_ · [GitHub](https://github.com/rordenlab/dcm2niix)

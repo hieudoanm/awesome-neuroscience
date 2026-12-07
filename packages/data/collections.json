@@ -25,6 +25,7 @@
         "fmriprep-2",
         "mriqc-2",
         "antspy",
+        "brainchop",
         "dcm2niix",
         "mrtrix3-2",
         "fsl-2",

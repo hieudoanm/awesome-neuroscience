@@ -370,6 +370,7 @@ Psychtoolbox-3,psychtoolbox-3,MATLAB/Octave functions for vision and neuroscienc
 AFNI,afni,NIH software suite for fMRI and neuroimaging analysis,Bethesda,USA,Software,MRI Analysis,unknown,,https://afni.nimh.nih.gov,https://github.com/afni/afni,,,,
 ANTS,ants,Advanced Normalization Tools — medical image registration and segmentation,Philadelphia,USA,Software,MRI Analysis,unknown,,https://stnava.github.io/ANTs,https://github.com/ANTsX/ANTs,,,,
 ANTsPy,antspy,Python wrapper for the Advanced Normalization Tools neuroimaging registration and segmentation suite,Philadelphia,USA,Software,MRI Analysis,unknown,,https://github.com/ANTsX/ANTsPy,https://github.com/ANTsX/ANTsPy,,,,
+BrainChop,brainchop,In-browser 3D MRI brain segmentation and skull stripping that runs locally on-device,Atlanta,USA,Software,MRI Analysis,unknown,,https://brainchop.org,https://github.com/neuroneural/brainchop,,,,
 C-PAC,c-pac,"Configurable Pipeline for the Analysis of Connectomes, a containerized fMRI processing pipeline",,,Software,MRI Analysis,unknown,,https://github.com/FCP-INDI/C-PAC,https://github.com/FCP-INDI/C-PAC,,,,
 Clinica,clinica,Python toolbox for clinical neuroimaging studies and biomarker research,Paris,France,Software,MRI Analysis,unknown,,https://github.com/aramis-lab/clinica,https://github.com/aramis-lab/clinica,,,,
 dcm2niix,dcm2niix,Command-line DICOM to NIfTI conversion tool for neuroimaging data,Halifax,Canada,Software,MRI Analysis,unknown,,https://github.com/rordenlab/dcm2niix,https://github.com/rordenlab/dcm2niix,,,,

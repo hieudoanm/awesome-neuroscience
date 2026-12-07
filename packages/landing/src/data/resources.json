@@ -7049,6 +7049,25 @@
     "youtubeUrl": ""
   },
   {
+    "name": "BrainChop",
+    "id": "brainchop",
+    "description": "In-browser 3D MRI brain segmentation and skull stripping that runs locally on-device",
+    "city": "Atlanta",
+    "country": "USA",
+    "category": "Software",
+    "subcategory": "MRI Analysis",
+    "status": "unknown",
+    "lastVerified": "",
+    "type": "Software",
+    "slug": "brainchop",
+    "url": "https://brainchop.org",
+    "githubUrl": "https://github.com/neuroneural/brainchop",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
     "name": "C-PAC",
     "id": "c-pac",
     "description": "Configurable Pipeline for the Analysis of Connectomes, a containerized fMRI processing pipeline",
