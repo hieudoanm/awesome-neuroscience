@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-401-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-402-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **401** resources | **13** categories | **17** types | **23** countries |
+| **402** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
@@ -38,7 +38,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Open Science & Funding](#open-science--funding) | 11 |
 | [Pharma](#pharma) | 17 |
 | [Research Institutes](#research-institutes) | 13 |
-| [Software](#software) | 85 |
+| [Software](#software) | 86 |
 
 ## Featured collections
 
@@ -531,6 +531,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[NeuroAI](https://github.com/facebookresearch/neuroai)** — Meta's open-source library of tools, datasets and benchmarks for systems neuroscience and AI · _Menlo Park, USA_ · [GitHub](https://github.com/facebookresearch/neuroai)
 - **[NeuroGym](https://neurogym.github.io)** — Task environments and datasets for training and evaluating neuroscience-inspired agents · _Paris, France_ · [GitHub](https://github.com/neurogym/neurogym)
 - **[POYO](https://github.com/neuro-galaxy/POYO)** — Foundation model for neural population activity across brain areas and species · [GitHub](https://github.com/neuro-galaxy/POYO)
+- **[Dcode.AI](https://dcode.ai)** — Large Brain Model — an EEG foundation model trained on 500k+ hours of brain activity, with on-device inference for neurotech applications · _San Francisco, USA_
 
 ### Behavior Tracking
 

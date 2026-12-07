@@ -7617,5 +7617,24 @@
     "instagramUrl": "",
     "twitterUrl": "",
     "youtubeUrl": ""
+  },
+  {
+    "name": "Dcode.AI",
+    "id": "dcode-ai",
+    "description": "Large Brain Model — an EEG foundation model trained on 500k+ hours of brain activity, with on-device inference for neurotech applications",
+    "city": "San Francisco",
+    "country": "USA",
+    "category": "Software",
+    "subcategory": "AI & Neural Data",
+    "status": "unknown",
+    "lastVerified": "",
+    "type": "Software",
+    "slug": "dcode-ai",
+    "url": "https://dcode.ai",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
   }
 ]

@@ -400,3 +400,4 @@ neurolib,neurolib,Python framework for whole-brain neural mass modeling,Berlin,G
 NEURON,neuron-2,Widely used simulator for biophysically detailed neuron and network models,New Haven,USA,Software,Neural Simulation,unknown,,https://neuron.yale.edu,https://github.com/neuronsimulator/neuron,,,,
 PyNN,pynn,Simulator-agnostic language for building neuronal network models,London,UK,Software,Neural Simulation,unknown,,https://pynn.readthedocs.io,https://github.com/PyNN/PyNN,,,,
 sPyNNaker,spynnaker,PyNN simulations on the SpiNNaker million-core neuromorphic platform,Manchester,UK,Software,Neural Simulation,unknown,,https://spynnaker.github.io,https://github.com/SpiNNakerManchester/sPyNNaker,,,,
+Dcode.AI,dcode-ai,"Large Brain Model — an EEG foundation model trained on 500k+ hours of brain activity, with on-device inference for neurotech applications",San Francisco,USA,Software,AI & Neural Data,unknown,,https://dcode.ai,,,,,
