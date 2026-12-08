@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-403-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-405-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **403** resources | **13** categories | **17** types | **23** countries |
+| **405** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
@@ -31,13 +31,13 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Books & Papers](#books--papers) | 70 |
 | [Data & Repositories](#data--repositories) | 21 |
 | [Education](#education) | 87 |
-| [Journals & Societies](#journals--societies) | 27 |
+| [Journals & Societies](#journals--societies) | 28 |
 | [Neuroethics / Policy](#neuroethics--policy) | 4 |
 | [Neuroimaging](#neuroimaging) | 12 |
 | [Neurotechnology](#neurotechnology) | 18 |
 | [Open Science & Funding](#open-science--funding) | 11 |
 | [Pharma](#pharma) | 17 |
-| [Research Institutes](#research-institutes) | 13 |
+| [Research Institutes](#research-institutes) | 14 |
 | [Software](#software) | 87 |
 
 ## Featured collections
@@ -403,6 +403,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Organization for Human Brain Mapping](https://www.ohbm.org/)** — International society promoting the study of brain structure and function through neuroimaging · _Worldwide, Worldwide_
 - **[Society for Neuroscience](https://www.sfn.org/)** — Largest global neuroscience organization, publisher of JNeurosci and organizer of the SfN annual meeting · _Washington, USA_
 - **[World Federation of Neurology](https://wfneurology.org/)** — Global federation of national neurology societies and organisations · _Worldwide, Worldwide_
+- **[NeurIPS](https://neurips.cc/)** — Flagship annual conference on neural information processing systems — where machine learning and computational neuroscience meet. · _Worldwide, Worldwide_
 
 ## Neuroethics / Policy
 
@@ -517,6 +518,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Montreal Neurological Institute](https://www.mcgill.ca/neuro/)** — McGill's historic neuroscience institute covering neurology, neurosurgery and brain research · _Montreal, Canada_
 - **[RIKEN Center for Brain Science](https://www.riken.jp/en/research/labs/cbs/)** — Japan's flagship brain research centre covering molecular to systems neuroscience · _Wako, Japan_
 - **[Sainsbury Wellcome Centre](https://www.swc.ucl.ac.uk/)** — UCL-based centre for computational neuroscience, neuroimaging and theoretical brain science · _London, UK_
+- **[Neuroeconomics Lab](https://www.neuroeconomicslab.org/)** — NYU Langone School of Medicine research lab developing interdisciplinary models of human choice across experimental economics, brain imaging and single-neuron studies. · _New York, USA_
 
 ### Projects & Collaborations
 
