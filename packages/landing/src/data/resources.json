@@ -5225,6 +5225,25 @@
     "youtubeUrl": ""
   },
   {
+    "name": "Setu Labs",
+    "id": "setu-labs",
+    "description": "Frontier research lab building non-invasive neural interfaces — EEG foundation models (SETU Neural EEG) and silent-speech wearables that turn intent into text",
+    "city": "San Francisco",
+    "country": "USA",
+    "category": "Neurotechnology",
+    "subcategory": "Wearables & EEG",
+    "status": "active",
+    "lastVerified": "2026-12-09",
+    "type": "Company",
+    "slug": "setu-labs",
+    "url": "https://setu-labs.co/home/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": ""
+  },
+  {
     "name": "Chan Zuckerberg Initiative",
     "id": "chan-zuckerberg-initiative",
     "description": "Philanthropy funding science, education and community; major neuroscience grant programmes",

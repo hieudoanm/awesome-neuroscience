@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-405-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-406-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **405** resources | **13** categories | **17** types | **23** countries |
+| **406** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
@@ -34,7 +34,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Journals & Societies](#journals--societies) | 28 |
 | [Neuroethics / Policy](#neuroethics--policy) | 4 |
 | [Neuroimaging](#neuroimaging) | 12 |
-| [Neurotechnology](#neurotechnology) | 18 |
+| [Neurotechnology](#neurotechnology) | 19 |
 | [Open Science & Funding](#open-science--funding) | 11 |
 | [Pharma](#pharma) | 17 |
 | [Research Institutes](#research-institutes) | 14 |
@@ -459,6 +459,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Neurable](https://www.neurable.com/)** — Consumer neurotechnology — EEG headphones and apps for focus, calm and sleep · _Boston, USA_
 - **[Neuroelectrics](https://www.neuroelectrics.com/)** — Maker of Enobio wearable EEG caps and Starstim non-invasive brain stimulation (tES) systems · _Barcelona, Spain_
 - **[NeuroSky](https://neurosky.com)** — Consumer-grade EEG sensors and brainwave-sensing modules · _San Diego, USA_
+- **[Setu Labs](https://setu-labs.co/home/)** — Frontier research lab building non-invasive neural interfaces — EEG foundation models (SETU Neural EEG) and silent-speech wearables that turn intent into text · _San Francisco, USA_
 
 ## Open Science & Funding
 
