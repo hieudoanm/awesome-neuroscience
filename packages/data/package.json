@@ -10,7 +10,7 @@
     "email": "hieu.doan.professional@gmail.com",
     "url": "https://hieudoanm.github.io"
   },
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "test": "node --test resources.test.ts",
     "validate": "node scripts/validate.ts",
