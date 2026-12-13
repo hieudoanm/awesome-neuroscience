@@ -6,7 +6,7 @@ import Navbar from '@/components/molecules/Navbar';
 import ServiceWorkerRegister from '@/components/ServiceWorkerRegister';
 import './globals.css';
 
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('awesome-neuroscience-theme');if(!t){t='awesome-neuroscience-dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('awesome-neuroscience-theme');if(!t){t='awesome-neuroscience-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -74,7 +74,7 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
   return (
     <html
       lang="en"
-      data-theme="awesome-neuroscience-dark"
+      data-theme="awesome-neuroscience-light"
       suppressHydrationWarning
       className={`h-full scroll-smooth antialiased motion-reduce:scroll-auto ${inter.className}`}>
       <body className="flex min-h-full flex-col" suppressHydrationWarning>
