@@ -180,7 +180,7 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
               type="button"
               onClick={() => setCategory(cat)}
               aria-pressed={category === cat}
-              className={`btn btn-sm ${category === cat ? 'btn-primary' : 'btn-outline'}`}>
+              className={`btn btn-sm ${category === cat ? 'btn-primary' : 'btn-ghost'}`}>
               {cat}
             </button>
           ))}
@@ -228,7 +228,7 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
           <button
             type="button"
             onClick={clearFilters}
-            className="btn btn-outline btn-sm mt-4">
+            className="btn btn-ghost btn-sm mt-4">
             Clear all filters
           </button>
         </div>

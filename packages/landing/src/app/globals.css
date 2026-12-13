@@ -1,13 +1,13 @@
 @import 'tailwindcss';
 @plugin 'daisyui' {
   themes:
-    awesome-neuroscience-dark --default,
-    awesome-neuroscience-light;
+    neuroscience-light --default,
+    neuroscience-dark;
 }
 
 @plugin 'daisyui/theme' {
   name: 'awesome-neuroscience-light';
-  default: false;
+  default: true;
   prefersdark: false;
   color-scheme: 'light';
   /* Base — warm white surfaces, deep navy ink */
@@ -49,7 +49,7 @@
 
 @plugin 'daisyui/theme' {
   name: 'awesome-neuroscience-dark';
-  default: true;
+  default: false;
   prefersdark: true;
   color-scheme: 'dark';
   /* Base — deep navy surfaces, warm off-white ink */
