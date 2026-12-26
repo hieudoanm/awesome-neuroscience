@@ -61,8 +61,8 @@ jobs:
         run: pnpm typecheck
       - name: Lint
         run: pnpm lint
-      - name: Test
-        run: pnpm test
+      - name: Test landing with coverage
+        run: pnpm --filter @awesome-neuroscience/landing test:coverage
       - name: Build
         run: pnpm build
       - name: Upload Pages artifact
