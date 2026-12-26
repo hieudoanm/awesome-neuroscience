@@ -28,6 +28,7 @@ import {
   getTypes,
 } from '@/lib/resources';
 import type { Resource } from '@awesome-neuroscience/data/resources';
+import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -115,7 +116,9 @@ const Home: FC = () => {
           institutions and technologies shaping our understanding of the brain.
         </p>
         <div className="mt-8">
-          <HeroSearch />
+          <Reveal mode="animate" duration={0.55} y={24}>
+            <HeroSearch />
+          </Reveal>
         </div>
         <dl className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm">
           {[

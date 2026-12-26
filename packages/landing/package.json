@@ -2,7 +2,7 @@
   "name": "@awesome-neuroscience/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "awesome-neuroscience — curated neuroscience directory (Next.js static export)",
+  "description": "awesome-neuroscience \u2014 curated neuroscience directory (Next.js static export)",
   "license": "MIT",
   "author": {
     "name": "hieudoanm",
@@ -28,6 +28,7 @@
   "dependencies": {
     "@awesome-neuroscience/data": "workspace:*",
     "daisyui": "5.8.3",
+    "motion": "15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
