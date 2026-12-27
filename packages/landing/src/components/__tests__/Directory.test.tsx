@@ -61,7 +61,7 @@ describe('Directory', () => {
       screen.getAllByRole('searchbox')[0] ?? screen.getByRole('textbox');
     fireEvent.change(input, { target: { value: 'zzz-no-match' } });
     await waitFor(() => expect(screen.queryByText('Alpha Tool')).toBeNull());
-    const clear = screen.queryByRole('button', { name: /clear|reset/i });
+    const clear = screen.queryAllByRole('button', { name: /clear|reset/i })[0];
     if (clear) {
       fireEvent.click(clear);
       await waitFor(() =>
