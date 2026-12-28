@@ -9,7 +9,7 @@
     "directory",
     "resources"
   ],
-  "license": "MIT",
+  "license": "CC0-1.0",
   "author": {
     "name": "hieudoanm",
     "email": "hieu.doan.professional@gmail.com",
@@ -23,6 +23,7 @@
     "dev": "turbo run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
+    "lint:awesome": "awesome-lint README.md",
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
     "format": "turbo run format",
@@ -31,6 +32,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
+    "awesome-lint": "2.3.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",

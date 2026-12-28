@@ -1,8 +1,8 @@
 # AGENTS.md — packages/data
 
-Canonical dataset for awesome-neuroscience: `resources.csv` plus a validator.
-The landing reads the CSV directly at build time — there is no build step and no
-generated artifact.
+Canonical dataset for awesome-neuroscience: `resources.csv` plus a validator,
+versioned schema and export scripts. The landing consumes generated JSON at
+build time; generated artifacts must be refreshed with the export scripts.
 
 ## Commands
 
@@ -11,6 +11,8 @@ pnpm validate        # schema/URL/duplicate checks (node scripts/validate.ts)
 pnpm export:json     # resources.csv → resources.json + public mirrors/llms.txt
 pnpm export:sqlite   # resources.csv → resources.db (SQLite, node:sqlite)
 pnpm export:readme   # resources.csv → root README.md (awesome-list, GENERATED)
+pnpm enrich:github   # dry-run GitHub license/platform enrichment report
+pnpm check:health    # primary URL reachability report (writes ignored JSON)
 pnpm build           # export:json + export:sqlite (turbo ordering for landing)
 pnpm typecheck       # tsc --noEmit
 pnpm lint            # prettier --check
@@ -22,6 +24,9 @@ pnpm format          # prettier --write
 - `resources.csv` is the **only** content source — edit rows here, never copy
   entries into the landing or hand-edit the generated `README.md`,
   `resources.json` or `resources.db`.
+- `schema.json` is the versioned machine-readable data contract. Its CSV column
+  list and controlled vocabularies must stay in sync with `resources.ts`; the
+  validator checks that synchronisation.
 - Required columns: `name`, `description`, `city`, `country`, `category`,
   `subcategory`, `url`. URL columns (`github_url`, `linkedin_url`,
   `instagram_url`, `twitter_url`, `youtube_url`) and decision-metadata columns

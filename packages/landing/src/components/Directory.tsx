@@ -40,6 +40,51 @@ const groupBySubcategory = (
   }));
 };
 
+interface FilterSelectProps {
+  label: string;
+  allLabel: string;
+  value: string;
+  options: string[];
+  onChange: (value: string) => void;
+}
+
+const FilterSelect: FC<FilterSelectProps> = ({
+  label,
+  allLabel,
+  value,
+  options,
+  onChange,
+}) => (
+  <select
+    value={value}
+    onChange={(event) => onChange(event.target.value)}
+    aria-label={label}
+    className="select border-base-300 bg-base-100 w-full sm:w-auto">
+    <option value={ALL}>{allLabel}</option>
+    {options.map((option) => (
+      <option key={option} value={option}>
+        {option}
+      </option>
+    ))}
+  </select>
+);
+
+const tagValues = (items: Resource[], field: 'modality' | 'platform') =>
+  [
+    ...new Set(
+      items.flatMap((item) => (item[field] ?? '').split(';')).filter(Boolean)
+    ),
+  ].sort();
+
+const exactValues = (
+  items: Resource[],
+  field: 'access' | 'license'
+): string[] =>
+  [...new Set(items.map((item) => item[field] ?? '').filter(Boolean))].sort();
+
+const hasTag = (value: string, tag: string): boolean =>
+  value.split(';').includes(tag);
+
 const matches = (item: Resource, q: string): boolean =>
   q === '' ||
   [
@@ -61,6 +106,10 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
   const [category, setCategory] = useState(ALL);
   const [type, setType] = useState(ALL);
   const [country, setCountry] = useState(ALL);
+  const [access, setAccess] = useState(ALL);
+  const [license, setLicense] = useState(ALL);
+  const [modality, setModality] = useState(ALL);
+  const [platform, setPlatform] = useState(ALL);
   const [copied, setCopied] = useState(false);
   const [hydrated, setHydrated] = useState(false);
 
@@ -72,6 +121,10 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
       setCategory(params.get('category') ?? ALL);
       setType(params.get('type') ?? ALL);
       setCountry(params.get('country') ?? ALL);
+      setAccess(params.get('access') ?? ALL);
+      setLicense(params.get('license') ?? ALL);
+      setModality(params.get('modality') ?? ALL);
+      setPlatform(params.get('platform') ?? ALL);
       setHydrated(true);
     }, 0);
     return () => clearTimeout(timer);
@@ -85,18 +138,36 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
     if (category !== ALL) params.set('category', category);
     if (type !== ALL) params.set('type', type);
     if (country !== ALL) params.set('country', country);
+    if (access !== ALL) params.set('access', access);
+    if (license !== ALL) params.set('license', license);
+    if (modality !== ALL) params.set('modality', modality);
+    if (platform !== ALL) params.set('platform', platform);
     const qs = params.toString();
     window.history.replaceState(
       null,
       '',
       qs === '' ? window.location.pathname : `?${qs}`
     );
-  }, [hydrated, query, category, type, country]);
+  }, [
+    hydrated,
+    query,
+    category,
+    type,
+    country,
+    access,
+    license,
+    modality,
+    platform,
+  ]);
 
   const countries = useMemo(
     () => [...new Set(items.map((item) => item.country))].sort(),
     [items]
   );
+  const accessValues = useMemo(() => exactValues(items, 'access'), [items]);
+  const licenseValues = useMemo(() => exactValues(items, 'license'), [items]);
+  const modalityValues = useMemo(() => tagValues(items, 'modality'), [items]);
+  const platformValues = useMemo(() => tagValues(items, 'platform'), [items]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -105,9 +176,23 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
         (category === ALL || item.category === category) &&
         (type === ALL || item.type === type) &&
         (country === ALL || item.country === country) &&
+        (access === ALL || item.access === access) &&
+        (license === ALL || item.license === license) &&
+        (modality === ALL || hasTag(item.modality ?? '', modality)) &&
+        (platform === ALL || hasTag(item.platform ?? '', platform)) &&
         matches(item, q)
     );
-  }, [items, query, category, type, country]);
+  }, [
+    items,
+    query,
+    category,
+    type,
+    country,
+    access,
+    license,
+    modality,
+    platform,
+  ]);
 
   const sections = useMemo(
     () =>
@@ -123,13 +208,24 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
   );
 
   const hasFilters =
-    query !== '' || category !== ALL || type !== ALL || country !== ALL;
+    query !== '' ||
+    category !== ALL ||
+    type !== ALL ||
+    country !== ALL ||
+    access !== ALL ||
+    license !== ALL ||
+    modality !== ALL ||
+    platform !== ALL;
 
   const clearFilters = () => {
     setQuery('');
     setCategory(ALL);
     setType(ALL);
     setCountry(ALL);
+    setAccess(ALL);
+    setLicense(ALL);
+    setModality(ALL);
+    setPlatform(ALL);
   };
 
   return (
@@ -147,31 +243,49 @@ const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
               className="grow"
             />
           </label>
-          <div className="flex gap-2">
-            <select
+          <div className="flex flex-wrap gap-2">
+            <FilterSelect
+              label="Filter by resource type"
+              allLabel="All types"
               value={type}
-              onChange={(event) => setType(event.target.value)}
-              aria-label="Filter by resource type"
-              className="select border-base-300 bg-base-100 w-full sm:w-auto">
-              <option value={ALL}>All types</option>
-              {types.map((t) => (
-                <option key={t} value={t}>
-                  {t}
-                </option>
-              ))}
-            </select>
-            <select
+              options={types}
+              onChange={setType}
+            />
+            <FilterSelect
+              label="Filter by country"
+              allLabel="All countries"
               value={country}
-              onChange={(event) => setCountry(event.target.value)}
-              aria-label="Filter by country"
-              className="select border-base-300 bg-base-100 w-full sm:w-auto">
-              <option value={ALL}>All countries</option>
-              {countries.map((c) => (
-                <option key={c} value={c}>
-                  {c}
-                </option>
-              ))}
-            </select>
+              options={countries}
+              onChange={setCountry}
+            />
+            <FilterSelect
+              label="Filter by access"
+              allLabel="All access"
+              value={access}
+              options={accessValues}
+              onChange={setAccess}
+            />
+            <FilterSelect
+              label="Filter by license"
+              allLabel="All licenses"
+              value={license}
+              options={licenseValues}
+              onChange={setLicense}
+            />
+            <FilterSelect
+              label="Filter by modality"
+              allLabel="All modalities"
+              value={modality}
+              options={modalityValues}
+              onChange={setModality}
+            />
+            <FilterSelect
+              label="Filter by platform"
+              allLabel="All platforms"
+              value={platform}
+              options={platformValues}
+              onChange={setPlatform}
+            />
           </div>
         </div>
         <div

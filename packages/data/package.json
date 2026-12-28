@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Curated neuroscience directory dataset (resources.csv)",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "author": {
     "name": "hieudoanm",
     "email": "hieu.doan.professional@gmail.com",
@@ -20,7 +20,10 @@
     "build": "node scripts/to-json.ts && node scripts/to-sqlite.ts",
     "lint": "prettier --check .",
     "format": "prettier --write .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "enrich:github": "node scripts/enrich-github.ts",
+    "enrich:github:write": "node scripts/enrich-github.ts --write",
+    "check:health": "node scripts/check-health.ts --output resource-health-report.json"
   },
   "exports": {
     "./resources": "./resources.ts",

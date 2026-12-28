@@ -43,6 +43,9 @@ const collections = (
 
 const tagText = (value: string): string => value.split(';').join('/');
 
+const sentence = (text: string): string =>
+  /[.!?]$/.test(text) ? text : `${text}.`;
+
 const entryLine = (item: (typeof items)[number]): string => {
   const links = SOCIAL_LABELS.filter(([key]) => item[key] !== '')
     .map(([key, label]) => `[${label}](${item[key]})`)
@@ -57,12 +60,12 @@ const entryLine = (item: (typeof items)[number]): string => {
     .filter(Boolean)
     .join(' · ');
   const parts = [
-    `- **[${item.name}](${item.url})** — ${item.description}`,
+    `- [${item.name}](${item.url}) - ${sentence(item.description)}`,
     location === '' ? '' : `_${location}_`,
-    metadata === '' ? '' : `[${metadata}]`,
+    metadata === '' ? '' : `(${metadata})`,
     links,
   ].filter((part) => part !== '');
-  return parts.join(' · ');
+  return sentence(parts.join(' · '));
 };
 
 const groupBySubcategory = (
@@ -103,14 +106,67 @@ const slugify = (text: string): string =>
 const countByCategory = (name: string): number =>
   items.filter((item) => item.category === name).length;
 
+const markdownTable = (
+  headers: string[],
+  rows: string[][],
+  rightAlignedColumns: number[] = []
+): string => {
+  const widths = headers.map((header, index) =>
+    Math.max(header.length, 3, ...rows.map((row) => row[index].length))
+  );
+  const renderRow = (row: string[]): string =>
+    `| ${row
+      .map((cell, index) =>
+        rightAlignedColumns.includes(index)
+          ? cell.padStart(widths[index])
+          : cell.padEnd(widths[index])
+      )
+      .join(' | ')} |`;
+  const separator = widths.map((width, index) =>
+    rightAlignedColumns.includes(index)
+      ? `${'-'.repeat(width - 1)}:`
+      : '-'.repeat(width)
+  );
+  return [
+    renderRow(headers),
+    `| ${separator.join(' | ')} |`,
+    ...rows.map(renderRow),
+  ].join('\n');
+};
+
 // Category navigation table: name (anchor link) + resource count.
-const categoryNav = [
-  '| Category | Resources |',
-  '| -------- | --------: |',
-  ...categories.map(
-    (cat) => `| [${cat}](#${slugify(cat)}) | ${countByCategory(cat)} |`
-  ),
-].join('\n');
+const categoryNav = markdownTable(
+  ['Category', 'Resources'],
+  categories.map((cat) => [cat, String(countByCategory(cat))]),
+  [1]
+);
+
+const contents = [
+  'Overview',
+  'At a glance',
+  'Explore categories',
+  'Featured collections',
+  'Featured resources',
+  'News',
+  'Resource directory',
+  ...categories,
+  'Inclusion criteria',
+  'About',
+]
+  .map((heading) => `- [${heading}](#${slugify(heading)})`)
+  .join('\n');
+
+const atAGlance = markdownTable(
+  ['', '', '', ''],
+  [
+    [
+      `**${items.length}** resources`,
+      `**${categories.length}** categories`,
+      `**${types.length}** types`,
+      `**${countries}** countries`,
+    ],
+  ]
+);
 
 // One entry per name; prefer the non-paper/software record when a name
 // appears both as a methods paper and as the tool itself.
@@ -143,31 +199,34 @@ const featured = FEATURED_NAMES.flatMap((name) => {
 const collectionLines = collections
   .map(
     (c) =>
-      `- **[${c.title}](${SITE}/collections/${c.slug})** — ${c.description}`
+      `- [${c.title}](${SITE}/collections/${c.slug}) - ${sentence(c.description)}`
   )
   .join('\n');
 
 const featuredLines = featured
   .map(
     (item) =>
-      `- **[${item.name}](${item.url})** — ${item.description} _(${item.type})_`
+      `- [${item.name}](${SITE}/resources/${item.slug}) - ${sentence(`${item.description} (${item.type})`)}`
   )
   .join('\n');
 
 const badge = (label: string, value: string, color: string): string =>
   `![${label}](https://img.shields.io/badge/${label}-${value}-${color})`;
 
-const markdown = `# Awesome Neuroscience
+const markdown = `# Awesome Neuroscience [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', String(categories.length), '7c6cf0')} [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](${REPO}/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/${REPO.replace('https://github.com/', '')})](${REPO}/graphs/contributors) [![Stars](https://img.shields.io/github/stars/${REPO.replace('https://github.com/', '')}?style=flat)](${REPO}) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](${REPO}/actions/workflows/ci.yaml)
+${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', String(categories.length), '7c6cf0')} [![Contributors](https://img.shields.io/github/contributors/${REPO.replace('https://github.com/', '')})](${REPO}/graphs/contributors) [![Stars](https://img.shields.io/github/stars/${REPO.replace('https://github.com/', '')}?style=flat)](${REPO})
 
 ![Awesome Neuroscience — a structured neuroscience database](assets/banner.svg)
 
-**A structured, machine-readable database of the neuroscience ecosystem.**
+A structured, machine-readable database of the neuroscience ecosystem.
 
 Discover the tools, data, research, institutions and technologies shaping our understanding of the brain — with stable identifiers, taxonomy, verification metadata and reusable open-data exports.
 
-[Browse the directory](${SITE}) · [News](${SITE}/news) · [Contributing](CONTRIBUTING.md) · [GitHub repository](${REPO})
+
+## Contents
+
+${contents}
 
 ## Overview
 
@@ -177,9 +236,7 @@ The catalogue is maintained as structured data — one row per resource in \`pac
 
 ## At a glance
 
-|                 |              |                |                |
-| --------------- | ------------ | -------------- | -------------- |
-| **${items.length}** resources | **${categories.length}** categories | **${types.length}** types | **${countries}** countries |
+${atAGlance}
 
 ## Explore categories
 
@@ -201,7 +258,7 @@ The [news feed](${SITE}/news) tracks announcements and press coverage from acros
 
 ## Resource directory
 
-The full catalogue below is generated from \`packages/data/resources.csv\`. Bracketed values are labelled decision metadata for access cost, license, implementation platform and neuroscience modality when available. The [website](${SITE}) adds full-text search across those fields, filtering by type and country, structured detail pages, and machine-readable CSV/JSON downloads.
+The full catalogue below is generated from \`packages/data/resources.csv\`. Parenthesised values are labelled decision metadata for access cost, license, implementation platform and neuroscience modality when available. The [website](${SITE}) adds full-text search across those fields, filtering by type and country, structured detail pages, and machine-readable CSV/JSON downloads.
 
 ${sections}
 ---
@@ -229,10 +286,6 @@ A resource belongs in the directory when it:
 Awesome Neuroscience exists to make the neuroscience landscape navigable and computable: a single, structured, openly licensed map of the tools, data and people shaping brain research. The project is maintained by [@hieudoanm](https://github.com/hieudoanm) and the community; entries are added and reviewed through resource-specific issue intake and pull requests.
 
 Data sources: \`packages/data/resources.csv\` (resources), \`packages/data/collections.json\` (collections). Exports are generated into the landing site, this README and \`resources.db\` — all reproducible via the scripts in \`packages/data/scripts/\`.
-
-## License
-
-[MIT](LICENSE) © hieudoanm and contributors
 `;
 
 writeFileSync(README_PATH, markdown);

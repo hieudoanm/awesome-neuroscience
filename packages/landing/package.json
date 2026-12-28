@@ -2,8 +2,8 @@
   "name": "@awesome-neuroscience/landing",
   "version": "0.0.1",
   "private": true,
-  "description": "awesome-neuroscience \u2014 curated neuroscience directory (Next.js static export)",
-  "license": "MIT",
+  "description": "awesome-neuroscience — curated neuroscience directory (Next.js static export)",
+  "license": "CC0-1.0",
   "author": {
     "name": "hieudoanm",
     "email": "hieu.doan.professional@gmail.com",

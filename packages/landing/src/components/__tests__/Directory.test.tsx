@@ -5,6 +5,7 @@ import Directory from '../Directory';
 const ITEMS = [
   {
     id: 'a',
+    slug: 'a',
     name: 'Alpha Tool',
     description: 'alpha desc',
     city: 'London',
@@ -14,9 +15,14 @@ const ITEMS = [
     type: 'tool',
     status: 'active',
     url: 'https://a.test',
+    access: 'free',
+    license: 'MIT',
+    modality: 'eeg;meg',
+    platform: 'python',
   },
   {
     id: 'b',
+    slug: 'b',
     name: 'Beta Dataset',
     description: 'beta desc',
     city: 'Paris',
@@ -26,6 +32,10 @@ const ITEMS = [
     type: 'dataset',
     status: 'active',
     url: 'https://b.test',
+    access: 'paid',
+    license: 'Apache-2.0',
+    modality: 'fmri',
+    platform: 'matlab',
   },
 ] as never[];
 
@@ -53,6 +63,51 @@ describe('Directory', () => {
       expect(screen.queryByText('Beta Dataset')).toBeTruthy();
       expect(screen.queryByText('Alpha Tool')).toBeNull();
     });
+  });
+
+  it('filters by decision metadata', async () => {
+    render(<Directory items={ITEMS} categories={CATS} types={TYPES} />);
+    fireEvent.change(screen.getByLabelText('Filter by access'), {
+      target: { value: 'free' },
+    });
+    fireEvent.change(screen.getByLabelText('Filter by license'), {
+      target: { value: 'MIT' },
+    });
+    fireEvent.change(screen.getByLabelText('Filter by modality'), {
+      target: { value: 'eeg' },
+    });
+    fireEvent.change(screen.getByLabelText('Filter by platform'), {
+      target: { value: 'python' },
+    });
+    await waitFor(() => {
+      expect(screen.queryByText('Alpha Tool')).toBeTruthy();
+      expect(screen.queryByText('Beta Dataset')).toBeNull();
+    });
+  });
+
+  it('filters by category chip', async () => {
+    render(<Directory items={ITEMS} categories={CATS} types={TYPES} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Tools' }));
+    await waitFor(() => {
+      expect(screen.queryByText('Alpha Tool')).toBeTruthy();
+      expect(screen.queryByText('Beta Dataset')).toBeNull();
+    });
+  });
+
+  it('clears metadata filters explicitly', async () => {
+    window.history.replaceState(null, '', '/?access=free');
+    render(<Directory items={ITEMS} categories={CATS} types={TYPES} />);
+    await waitFor(() => expect(screen.queryByText('Beta Dataset')).toBeNull());
+    const clear = screen
+      .getAllByRole('button')
+      .find((button) => button.textContent?.includes('Clear filters'));
+    expect(clear).toBeTruthy();
+    fireEvent.click(clear as HTMLElement);
+    await waitFor(() => {
+      expect(screen.queryByText('Alpha Tool')).toBeTruthy();
+      expect(screen.queryByText('Beta Dataset')).toBeTruthy();
+    });
+    window.history.replaceState(null, '', '/');
   });
 
   it('clears filters', async () => {

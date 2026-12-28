@@ -7,6 +7,8 @@
 - Data (CSV): https://hieudoanm.github.io/awesome-neuroscience/data/resources.csv
 - Data (JSON): https://hieudoanm.github.io/awesome-neuroscience/data/resources.json
 - Data (collections): https://hieudoanm.github.io/awesome-neuroscience/data/collections.json
+- Data schema: https://hieudoanm.github.io/awesome-neuroscience/data/schema.json
+- Dataset license: CC0-1.0
 - Contributing: https://github.com/hieudoanm/awesome-neuroscience/blob/master/CONTRIBUTING.md
 
 ## Dataset fields

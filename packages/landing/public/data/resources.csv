@@ -111,7 +111,7 @@ BossDB,bossdb,Cloud archive hosting hundreds of terabytes of microscopy data,Bal
 CRCNS,crcns,Collaborative Research in Computational Neuroscience data sharing community,La Jolla,USA,Data & Repositories,Archives,unknown,,https://crcns.org,,,,,,free,,,
 DANDI Archive,dandi-archive,BRAIN Initiative archive for neurophysiology data (NWB standard),Cambridge,USA,Data & Repositories,Archives,unknown,,https://dandiarchive.org,https://github.com/dandi,,,,,free,,,
 EBRAINS,ebrains,"European digital research infrastructure for neuroscience data, tools and computing",Geneva,Switzerland,Data & Repositories,Archives,unknown,,https://ebrains.eu/,,,,,,free,,,
-GIN,gin,GIN Server — modern research data management for neuroscience,Berlin,Germany,Data & Repositories,Archives,unknown,,https://gin.g-node.org,https://github.com/G-Node/GIN,,,,,free,,,
+GIN,gin,Modern research data management server for neuroscience,Berlin,Germany,Data & Repositories,Archives,unknown,,https://gin.g-node.org,https://github.com/G-Node/GIN,,,,,free,,,
 iEEG.org,ieegorg,NINDS repository of human intracranial EEG data,Philadelphia,USA,Data & Repositories,Archives,unknown,,https://www.ieeg.org,,,,,,free,,ieeg;eeg,
 NDA,nda,"NIMH Data Archive for sharing human neuroimaging, genomic and behavioral data",Bethesda,USA,Data & Repositories,Archives,unknown,,https://nda.nih.gov,,,,,,free,,mri;behavior;genomics,
 NeuroVault,neurovault,Open repository of unthresholded statistical brain maps,Hanover,USA,Data & Repositories,Archives,unknown,,https://www.neurovault.org,https://github.com/NeuroVault/NeuroVault,,,,,free,MIT,,python
@@ -346,7 +346,7 @@ PyMVPA,pymvpa,Python toolbox for multivariate pattern analysis of brain data,Han
 autoreject,autoreject,Automated EEG artifact detection and rejection for MNE-Python,Amsterdam,Netherlands,Software,EEG & MEG,unknown,,https://github.com/jstout211/autoreject,https://github.com/jstout211/autoreject,,,,,free,,eeg;meg,
 Brainstorm,brainstorm,Integrated MEG/EEG/fNIRS analysis suite,Los Angeles,USA,Software,EEG & MEG,unknown,,https://neuroimage.usc.edu/brainstorm,https://github.com/brainstorm-tools/brainstorm3,,,,,free,GPL-3.0,eeg;meg;fnirs,matlab
 EEGLAB,eeglab,MATLAB toolbox for EEG/MEG analysis and source localization,San Diego,USA,Software,EEG & MEG,unknown,,https://sccn.ucsd.edu/eeglab.html,https://github.com/sccn/eeglab,,,,,free,other,eeg;meg,matlab
-ERPLAB,erplab,ERPLAB toolbox for event-related potential analysis in MATLAB,Davis,USA,Software,EEG & MEG,unknown,,https://erplab.io,https://github.com/ucdavis/erplab,,,,,free,GPL-3.0,eeg;meg,matlab
+ERPLAB,erplab,Toolbox for event-related potential analysis in MATLAB,Davis,USA,Software,EEG & MEG,unknown,,https://erplab.io,https://github.com/ucdavis/erplab,,,,,free,GPL-3.0,eeg;meg,matlab
 FieldTrip,fieldtrip,"MATLAB toolbox for MEG, EEG and iEEG analysis",Nijmegen,Netherlands,Software,EEG & MEG,unknown,,https://www.fieldtriptoolbox.org,https://github.com/fieldtrip/fieldtrip,,,,,free,GPL-3.0,ieeg;eeg;meg,matlab
 LSL,lsl,Lab Streaming Layer — unified protocol for multimodal neuroscience data,Berlin,Germany,Software,EEG & MEG,unknown,,https://labstreaminglayer.org,https://github.com/sccn/labstreaminglayer,,,,,free,other,eeg;meg,
 MNE-Python,mne-python-2,Python toolbox for MEG/EEG analysis and visualization,Paris,France,Software,EEG & MEG,unknown,,https://mne.tools,https://github.com/mne-tools/mne-python,,,,,free,BSD-3-Clause,eeg;meg,python

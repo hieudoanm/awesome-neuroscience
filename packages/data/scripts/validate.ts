@@ -8,29 +8,27 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { parseResources } from '../resources.ts';
+import { parseResources, RESOURCES_CSV_COLUMNS } from '../resources.ts';
+
+interface DatasetSchema {
+  'x-version': string;
+  'x-csv': { columns: string[] };
+  'x-controlled-vocabularies': {
+    status: string[];
+    access: string[];
+    modality: string[];
+  };
+}
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CSV_PATH = join(HERE, '..', 'resources.csv');
 const COLLECTIONS_PATH = join(HERE, '..', 'collections.json');
+const SCHEMA_PATH = join(HERE, '..', 'schema.json');
+const schema = JSON.parse(readFileSync(SCHEMA_PATH, 'utf8')) as DatasetSchema;
 
-const STATUSES = ['active', 'archived', 'discontinued', 'unknown'];
-const ACCESS_VALUES = ['free', 'freemium', 'paid', 'mixed'];
-const MODALITY_VALUES = [
-  'behavior',
-  'calcium-imaging',
-  'connectomics',
-  'diffusion-mri',
-  'eeg',
-  'electrophysiology',
-  'fmri',
-  'fnirs',
-  'genomics',
-  'ieeg',
-  'meg',
-  'mri',
-  'neuromodulation',
-];
+const STATUSES = schema['x-controlled-vocabularies'].status;
+const ACCESS_VALUES = schema['x-controlled-vocabularies'].access;
+const MODALITY_VALUES = schema['x-controlled-vocabularies'].modality;
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const LICENSE_PATTERN = /^[A-Za-z0-9][A-Za-z0-9.+-]*$/;
@@ -38,6 +36,14 @@ const TAG_LIST_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*(;[a-z0-9]+(-[a-z0-9]+)*)*$/;
 
 const errors: string[] = [];
 const warnings: string[] = [];
+
+const schemaColumns = schema['x-csv'].columns.join(',');
+const parserColumns = RESOURCES_CSV_COLUMNS.join(',');
+if (schemaColumns !== parserColumns) {
+  errors.push(
+    `schema x-csv.columns does not match RESOURCES_CSV_COLUMNS in resources.ts`
+  );
+}
 
 const items = parseResources(readFileSync(CSV_PATH, 'utf8'));
 
@@ -188,5 +194,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `OK — ${items.length} resources, ${collections.length} collections, ${warnings.length} warning(s)`
+  `OK — ${items.length} resources, ${collections.length} collections, schema v${schema['x-version']}, ${warnings.length} warning(s)`
 );

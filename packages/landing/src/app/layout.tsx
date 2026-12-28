@@ -69,7 +69,7 @@ const JSON_LD = {
       url: `${SITE_URL}/data/resources.json`,
       description:
         'Structured neuroscience resource records with stable identifiers, taxonomy, verification metadata and decision metadata.',
-      license: 'https://opensource.org/license/mit',
+      license: 'https://creativecommons.org/publicdomain/zero/1.0/',
       distribution: [
         {
           '@type': 'DataDownload',
@@ -116,7 +116,7 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
         {children}
         <Footer
           name="Awesome Neuroscience"
-          tagline="Structured neuroscience database · MIT"
+          tagline="Structured neuroscience database · CC0"
           githubUrl={GITHUB}
         />
       </body>

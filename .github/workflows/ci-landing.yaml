@@ -54,6 +54,9 @@ jobs:
           pnpm --filter @awesome-neuroscience/data export:sqlite
           pnpm --filter @awesome-neuroscience/data export:readme
           git diff --exit-code -- README.md packages/landing/src/data/resources.json packages/landing/public/data packages/landing/public/llms.txt
+      - name: Lint Awesome README
+        run: pnpm lint:awesome
+
       - name: Typecheck
         run: pnpm typecheck
       - name: Lint

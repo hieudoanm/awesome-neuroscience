@@ -11,6 +11,12 @@ pnpm install
 pnpm dev          # landing dev server on http://localhost:3000
 ```
 
+## Project license
+
+The dataset, documentation and generated exports are dedicated to the public
+domain under [CC0 1.0](LICENSE). By contributing, you agree that your
+contribution is provided under the same terms.
+
 ## Adding a directory entry
 
 The dataset is `packages/data/resources.csv` — append one row per resource:
@@ -50,6 +56,15 @@ Example Org,example-org,"A one-line description",Boston,USA,Neurotechnology,Wear
   `modality` and `platform` only when supported by the primary source, official
   documentation or the linked authoritative repository; otherwise leave the cell
   empty. Empty means unknown/not applicable — it is better than guessing.
+
+### Data contract
+
+`packages/data/schema.json` is the versioned machine-readable contract for the
+CSV and JSON exports. Resource `id` values are permanent identifiers: never
+rename an existing id or reuse it for a different resource. Adding optional
+metadata or vocabulary values is a minor schema change; renaming/removing fields
+or changing their meaning is a major schema change. Empty metadata means
+unknown/unverified/not applicable, so downstream consumers must not infer it.
 
 ### Inclusion criteria
 

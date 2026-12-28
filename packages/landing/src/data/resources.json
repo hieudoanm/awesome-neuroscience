@@ -2578,7 +2578,7 @@
   {
     "name": "GIN",
     "id": "gin",
-    "description": "GIN Server — modern research data management for neuroscience",
+    "description": "Modern research data management server for neuroscience",
     "city": "Berlin",
     "country": "Germany",
     "category": "Data & Repositories",
@@ -7983,7 +7983,7 @@
   {
     "name": "ERPLAB",
     "id": "erplab",
-    "description": "ERPLAB toolbox for event-related potential analysis in MATLAB",
+    "description": "Toolbox for event-related potential analysis in MATLAB",
     "city": "Davis",
     "country": "USA",
     "category": "Software",
