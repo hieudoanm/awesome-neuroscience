@@ -18,6 +18,73 @@
       ]
     },
     {
+      "slug": "brain-foundation-models",
+      "title": "Brain Foundation Models",
+      "description": "Pretrained foundation models, tokenizers, libraries and runtimes for EEG, MEG, iEEG, fMRI and fNIRS representation learning.",
+      "ids": [
+        "obrian",
+        "braindecode",
+        "universal-brain",
+        "brain-of",
+        "brainomni",
+        "brainlm",
+        "brain-jepa",
+        "cortexmae",
+        "neurostorm",
+        "omni-fmri",
+        "swift",
+        "neuromamba",
+        "braingfm",
+        "fmri-lm",
+        "brain-semantoks",
+        "brain-dit",
+        "brainmass",
+        "brainsymphony",
+        "brain-harmony",
+        "mnemodyn",
+        "tablet",
+        "bendr",
+        "biot",
+        "labram",
+        "labram-at-scale",
+        "neurolm",
+        "eegpt",
+        "cbramod",
+        "eegmamba",
+        "neuro-gpt",
+        "codebrain",
+        "brainpro",
+        "braincodes",
+        "reve",
+        "luna",
+        "legend",
+        "spotr",
+        "leaf-eeg",
+        "neurorvq",
+        "mendr",
+        "hear",
+        "mind-eeg",
+        "eeg-x",
+        "lead-eeg",
+        "omni-eeg",
+        "singlem",
+        "denolem",
+        "spera-eeg",
+        "eegdm",
+        "lingsante-pulse",
+        "eeg-vjepa",
+        "eeg-fm-masking",
+        "mantis",
+        "brainbert",
+        "brant",
+        "popt",
+        "barista",
+        "meg-gpt",
+        "neuralace",
+        "fbert"
+      ]
+    },
+    {
       "slug": "neuroimaging-toolkit",
       "title": "Neuroimaging Toolkit",
       "description": "Open-source pipelines and standards for MRI, fMRI, EEG/MEG analysis and neuroimaging data management.",
@@ -80,7 +147,7 @@
     },
     {
       "slug": "brain-computer-interfaces",
-      "title": "Brain\u2013Computer Interfaces",
+      "title": "Brain–Computer Interfaces",
       "description": "Companies building non-invasive and implantable BCI hardware, from research headsets to clinical neurotechnology.",
       "ids": [
         "openbci",
@@ -101,7 +168,7 @@
     {
       "slug": "neuroscience-with-python",
       "title": "Neuroscience with Python",
-      "description": "Python libraries for neural data analysis \u2014 from spike sorting and calcium imaging to connectomics and behaviour.",
+      "description": "Python libraries for neural data analysis — from spike sorting and calcium imaging to connectomics and behaviour.",
       "ids": [
         "mne-python-2",
         "nilearn-2",
@@ -136,7 +203,7 @@
     {
       "slug": "neural-recording",
       "title": "Neural Recording",
-      "description": "Hardware and software for extracellular electrophysiology \u2014 acquisition, preprocessing and spike sorting.",
+      "description": "Hardware and software for extracellular electrophysiology — acquisition, preprocessing and spike sorting.",
       "ids": [
         "neuropixels",
         "neuropixels-20",
@@ -154,7 +221,7 @@
     {
       "slug": "neural-simulation",
       "title": "Neural Simulation & Modeling",
-      "description": "Simulators for single neurons, circuits and large-scale networks \u2014 from NEURON and NEST to Python-native spiking frameworks.",
+      "description": "Simulators for single neurons, circuits and large-scale networks — from NEURON and NEST to Python-native spiking frameworks.",
       "ids": [
         "arbor",
         "bindsnet",
@@ -197,7 +264,7 @@
     {
       "slug": "connectomics",
       "title": "Connectomics & Circuit Mapping",
-      "description": "Tools and landmark studies for mapping neural connectivity \u2014 from C. elegans wiring diagrams to whole-brain atlases.",
+      "description": "Tools and landmark studies for mapping neural connectivity — from C. elegans wiring diagrams to whole-brain atlases.",
       "ids": [
         "connectome-workbench",
         "neuromorpho",
@@ -215,7 +282,7 @@
     {
       "slug": "eeg-meg-analysis",
       "title": "EEG & MEG Analysis",
-      "description": "Toolboxes and standards for electroencephalography and magnetoencephalography \u2014 preprocessing, source imaging and real-time acquisition.",
+      "description": "Toolboxes and standards for electroencephalography and magnetoencephalography — preprocessing, source imaging and real-time acquisition.",
       "ids": [
         "autoreject",
         "brainstorm",
@@ -231,7 +298,7 @@
     {
       "slug": "neural-data-standards",
       "title": "Neural Data Standards",
-      "description": "File formats and pipelines for sharing neural data \u2014 BIDS, NWB, NWB-adjacent tools and dataset management.",
+      "description": "File formats and pipelines for sharing neural data — BIDS, NWB, NWB-adjacent tools and dataset management.",
       "ids": [
         "allensdk",
         "bids",
@@ -247,7 +314,7 @@
     {
       "slug": "neural-decoding",
       "title": "Neural Decoding & Encoding",
-      "description": "Machine-learning models that decode brain activity or predict neural responses \u2014 foundation models, encoding models and benchmarks.",
+      "description": "Machine-learning models that decode brain activity or predict neural responses — foundation models, encoding models and benchmarks.",
       "ids": [
         "brain-score",
         "cebra-2",
@@ -295,7 +362,7 @@
     {
       "slug": "landmark-papers",
       "title": "Landmark Papers",
-      "description": "Foundational studies that shaped modern neuroscience \u2014 from Hodgkin\u2013Huxley to place cells, connectomics and predictive coding.",
+      "description": "Foundational studies that shaped modern neuroscience — from Hodgkin–Huxley to place cells, connectomics and predictive coding.",
       "ids": [
         "hodgkin-huxley-1952",
         "place-cells-in-the-hippocampus",
@@ -314,7 +381,7 @@
     {
       "slug": "neuroscience-journals",
       "title": "Neuroscience Journals",
-      "description": "Leading journals publishing neuroscience research across levels \u2014 from molecules to cognition.",
+      "description": "Leading journals publishing neuroscience research across levels — from molecules to cognition.",
       "ids": [
         "brain",
         "cerebral-cortex",
@@ -595,7 +662,7 @@
     {
       "slug": "experiment-software",
       "title": "Psychology Experiment Software",
-      "description": "Toolboxes for building behavioural experiments \u2014 stimulus presentation, response collection and online studies.",
+      "description": "Toolboxes for building behavioural experiments — stimulus presentation, response collection and online studies.",
       "ids": [
         "expyriment",
         "jspsych",

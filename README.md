@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-450-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-510-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **450** resources | **13** categories | **17** types | **23** countries |
+| **510** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
@@ -38,11 +38,12 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Open Science & Funding](#open-science--funding) | 12 |
 | [Pharma](#pharma) | 17 |
 | [Research Institutes](#research-institutes) | 14 |
-| [Software](#software) | 121 |
+| [Software](#software) | 181 |
 
 ## Featured collections
 
 - **[Computational Neuroscience](https://hieudoanm.github.io/awesome-neuroscience/collections/computational-neuroscience)** — Simulation, dynamical-systems models and foundation models for understanding neural circuits and brain dynamics.
+- **[Brain Foundation Models](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-foundation-models)** — Pretrained foundation models, tokenizers, libraries and runtimes for EEG, MEG, iEEG, fMRI and fNIRS representation learning.
 - **[Neuroimaging Toolkit](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroimaging-toolkit)** — Open-source pipelines and standards for MRI, fMRI, EEG/MEG analysis and neuroimaging data management.
 - **[Open Neuroscience Data](https://hieudoanm.github.io/awesome-neuroscience/collections/open-neuroscience-data)** — Public archives, repositories and consortium datasets spanning neuroimaging, electrophysiology and anatomy.
 - **[Brain–Computer Interfaces](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-computer-interfaces)** — Companies building non-invasive and implantable BCI hardware, from research headsets to clinical neurotechnology.
@@ -552,6 +553,66 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[NeuroGym](https://neurogym.github.io)** — Task environments and datasets for training and evaluating neuroscience-inspired agents · _Paris, France_ · [GitHub](https://github.com/neurogym/neurogym)
 - **[POYO](https://github.com/neuro-galaxy/POYO)** — Foundation model for neural population activity across brain areas and species · [GitHub](https://github.com/neuro-galaxy/POYO)
 - **[Dcode.AI](https://dcode.ai)** — Large Brain Model — an EEG foundation model trained on 500k+ hours of brain activity, with on-device inference for neurotech applications · _San Francisco, USA_
+- **[OBrian](https://github.com/hieudoanm/obrian)** — Local-first runtime, CLI, Python SDK and REST API for running open brain foundation models across EEG, MEG, iEEG, fMRI and fNIRS · [GitHub](https://github.com/hieudoanm/obrian)
+- **[Braindecode](https://braindecode.org/)** — Open-source PyTorch library for deep learning on EEG, MEG and other biosignals · [GitHub](https://github.com/braindecode/braindecode)
+- **[Universal Brain](https://github.com/facebookresearch/universal-brain)** — Meta foundation model pretrained jointly across EEG, MEG, iEEG, fMRI and fNIRS · [GitHub](https://github.com/facebookresearch/universal-brain)
+- **[Brain-OF](https://github.com/HanningGuo/BrainOF)** — Omnifunctional foundation model for representation learning across fMRI, EEG and MEG · [GitHub](https://github.com/HanningGuo/BrainOF)
+- **[BrainOmni](https://github.com/OpenTSLab/BrainOmni)** — Brain foundation model for unified EEG and MEG representation learning · [GitHub](https://github.com/OpenTSLab/BrainOmni)
+- **[BrainLM](https://github.com/vandijklab/BrainLM)** — Vision-transformer foundation model pretrained on large-scale parcellated fMRI time series · [GitHub](https://github.com/vandijklab/BrainLM)
+- **[Brain-JEPA](https://github.com/Eric-LRL/Brain-JEPA)** — Brain-dynamics foundation model using joint-embedding predictive learning on parcellated fMRI · [GitHub](https://github.com/Eric-LRL/Brain-JEPA)
+- **[CortexMAE](https://github.com/MedARC-AI/CortexMAE)** — Masked-autoencoder foundation model for parcellated fMRI time series · [GitHub](https://github.com/MedARC-AI/CortexMAE)
+- **[NeuroSTORM](https://github.com/CUHK-AIM-Group/NeuroSTORM)** — Swin-Mamba masked-autoencoder foundation model for task fMRI volumes · [GitHub](https://github.com/CUHK-AIM-Group/NeuroSTORM)
+- **[Omni-fMRI](https://github.com/OneMore1/Omni-fMRI)** — Atlas-free masked-autoencoder foundation model for voxelwise fMRI volumes · [GitHub](https://github.com/OneMore1/Omni-fMRI)
+- **[SwiFT](https://github.com/Transconnectome/SwiFT)** — Swin transformer architecture for learning spatiotemporal representations from 4D fMRI · [GitHub](https://github.com/Transconnectome/SwiFT)
+- **[NeuroMamba](https://github.com/Transconnectome/NeuroMamba)** — State-space foundation model for functional MRI time series · [GitHub](https://github.com/Transconnectome/NeuroMamba)
+- **[BrainGFM](https://github.com/weixinxu666/BrainGFM)** — Graph foundation model pretrained across brain atlases and fMRI datasets · [GitHub](https://github.com/weixinxu666/BrainGFM)
+- **[fMRI-LM](https://github.com/yuxiangwei0808/fMRI-LM)** — Language-aligned foundation model for fMRI understanding · [GitHub](https://github.com/yuxiangwei0808/fMRI-LM)
+- **[Brain-Semantoks](https://github.com/SamGijsen/Brain-Semantoks)** — Self-supervised fMRI foundation model using tokenized network-grouped ROI time series · [GitHub](https://github.com/SamGijsen/Brain-Semantoks)
+- **[Brain-DiT](https://github.com/REDMAO4869/Brain-DiT)** — Metadata-conditioned diffusion transformer foundation model for parcellated fMRI · [GitHub](https://github.com/REDMAO4869/Brain-DiT)
+- **[BrainMass](https://github.com/podismine/BrainMass)** — Brain-network transformer pretrained with masked self-supervision on resting-state connectomes · [GitHub](https://github.com/podismine/BrainMass)
+- **[BrainSymphony](https://github.com/Moein-Khajehnejad/BrainSymphony)** — Transformer model fusing fMRI time series with structural connectome information · [GitHub](https://github.com/Moein-Khajehnejad/BrainSymphony)
+- **[Brain Harmony](https://github.com/hzlab/Brain-Harmony)** — Multimodal brain foundation model unifying morphological and functional brain representations · [GitHub](https://github.com/hzlab/Brain-Harmony)
+- **[MnemoDyn](https://github.com/vsingh-group/mnemodyn)** — Foundation model for learning resting-state fMRI dynamics across large cohorts · [GitHub](https://github.com/vsingh-group/mnemodyn)
+- **[TABLeT](https://github.com/beotborry/TABLeT)** — Voxel-level fMRI foundation model combining image tokenization with masked transformer pretraining · [GitHub](https://github.com/beotborry/TABLeT)
+- **[BENDR](https://github.com/SPOClab-ca/BENDR)** — BERT-like self-supervised transformer for learning reusable EEG representations · [GitHub](https://github.com/SPOClab-ca/BENDR)
+- **[BIOT](https://github.com/ycq091044/BIOT)** — Framework for pretraining biosignal transformers on large-scale EEG data · [GitHub](https://github.com/ycq091044/BIOT)
+- **[LaBraM](https://github.com/935963004/LaBraM)** — Large brain model for learning generic EEG representations · [GitHub](https://github.com/935963004/LaBraM)
+- **[LaBraM at Scale](https://github.com/AlbertMentat/LaBraM-at-Scale)** — Scaled family of LaBraM EEG encoders trained across broad multi-dataset corpora · [GitHub](https://github.com/AlbertMentat/LaBraM-at-Scale)
+- **[NeuroLM](https://github.com/935963004/NeuroLM)** — Universal multitask foundation model connecting EEG representations with language · [GitHub](https://github.com/935963004/NeuroLM)
+- **[EEGPT](https://github.com/BINE022/EEGPT)** — Pretrained transformer for universal and reliable EEG representations · [GitHub](https://github.com/BINE022/EEGPT)
+- **[CBraMod](https://github.com/wjq-learning/CBraMod)** — Criss-cross brain foundation model for EEG decoding · [GitHub](https://github.com/wjq-learning/CBraMod)
+- **[EEGMamba](https://github.com/wjq-learning/EEGMamba)** — EEG foundation model based on Mamba state-space sequence modeling · [GitHub](https://github.com/wjq-learning/EEGMamba)
+- **[NeuroGPT](https://github.com/wenhui0206/NeuroGPT)** — Transformer foundation model pretrained for EEG decoding · [GitHub](https://github.com/wenhui0206/NeuroGPT)
+- **[CodeBrain](https://github.com/jingyingma01/CodeBrain)** — EEG foundation model bridging decoupled tokenization and multiscale architecture · [GitHub](https://github.com/jingyingma01/CodeBrain)
+- **[BrainPro](https://github.com/yi-ding-cs/BrainPro)** — Process-conditioned EEG foundation model with topographic spatial filtering · [GitHub](https://github.com/yi-ding-cs/BrainPro)
+- **[BrainCodes](https://github.com/microsoft/BrainCodes)** — Montage-agnostic EEG foundation model using codec tokens and rotary channel positional encoding · [GitHub](https://github.com/microsoft/BrainCodes)
+- **[REVE](https://brain.bzh/reve/)** — EEG transformer pretrained on tens of thousands of hours across diverse montages and datasets
+- **[LUNA](https://github.com/pulp-bio/biofoundation)** — Topology-agnostic latent-query EEG foundation model in the BioFoundation family · [GitHub](https://github.com/pulp-bio/biofoundation)
+- **[LEGEND](https://github.com/5GYYYYY/LEGEND)** — Language-aligned EEG foundation model with flow-matching latent denoising · [GitHub](https://github.com/5GYYYYY/LEGEND)
+- **[SPOTR](https://github.com/5GYYYYY/SPOTR)** — Self-supervised spatiotemporal foundation model for physiological signals including EEG and iEEG · [GitHub](https://github.com/5GYYYYY/SPOTR)
+- **[LEAF](https://github.com/Jiang-Muyun/LEAF)** — Language-aligned EEG foundation model for brain-computer interfaces · [GitHub](https://github.com/Jiang-Muyun/LEAF)
+- **[NeuroRVQ](https://github.com/KonstantinosBarmpas/NeuroRVQ)** — Multiscale biosignal tokenizer for generative EEG foundation modeling · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ)
+- **[MENDR](https://github.com/MatthewChen37/MENDR-Manifold-Embedded-Neural-Data-Representations)** — Channel-agnostic manifold-embedded neural data representation model for EEG and iEEG · [GitHub](https://github.com/MatthewChen37/MENDR-Manifold-Embedded-Neural-Data-Representations)
+- **[HEAR](https://github.com/OrangeP0P/HEAR)** — Heterogeneous electrode adaptive representation model for montage-agnostic EEG · [GitHub](https://github.com/OrangeP0P/HEAR)
+- **[MIND-EEG](https://github.com/OrangeP0P/mind-eeg)** — Montage-agnostic masked-modeling EEG foundation model with integrated decomposition · [GitHub](https://github.com/OrangeP0P/mind-eeg)
+- **[EEG-X](https://github.com/Emotiv/EEG-X)** — Device-agnostic noise-robust EEG foundation model from Emotiv · [GitHub](https://github.com/Emotiv/EEG-X)
+- **[LEAD](https://github.com/DL4mHealth/LEAD)** — EEG foundation model for Alzheimer's disease detection · [GitHub](https://github.com/DL4mHealth/LEAD)
+- **[OmniEEG](https://github.com/Omni-Intel/OmniEEG-0.1)** — Scalp EEG foundation model using shared source-space encoding · [GitHub](https://github.com/Omni-Intel/OmniEEG-0.1)
+- **[SingLEM](https://github.com/ttlabtuat/SingLEM)** — Single-channel EEG foundation model pretrained across public datasets · [GitHub](https://github.com/ttlabtuat/SingLEM)
+- **[DenoLEM](https://github.com/savorcode/DenoLEM)** — Denoising large EEG model for heterogeneous montages · [GitHub](https://github.com/savorcode/DenoLEM)
+- **[SPERA](https://github.com/sees4321/SPERA_EEG)** — Spherical-prior EEG foundation model using geometry and frequency information · [GitHub](https://github.com/sees4321/SPERA_EEG)
+- **[EEGDM](https://github.com/jhpuah/EEGDM)** — Channel-conditional diffusion foundation model for single-channel EEG · [GitHub](https://github.com/jhpuah/EEGDM)
+- **[LingSante-Pulse](https://github.com/inclusionAI/LingSante-Pulse)** — Channel-conditioned physiological waveform foundation model pretrained on polysomnography and clinical signals · [GitHub](https://github.com/inclusionAI/LingSante-Pulse)
+- **[EEG-VJEPA](https://github.com/amir-hojjati/eeg-vjepa)** — Self-supervised EEG representation learning model adapted from the V-JEPA architecture · [GitHub](https://github.com/amir-hojjati/eeg-vjepa)
+- **[EEG-FM Masking](https://github.com/PierreGtch/eeg-fm-masking)** — Open codebase and checkpoints comparing mask geometries for MAE and JEPA EEG foundation models · [GitHub](https://github.com/PierreGtch/eeg-fm-masking)
+- **[Mantis](https://github.com/vfeofanov/mantis)** — Lightweight time-series foundation model applied to EEG classification and decoding · [GitHub](https://github.com/vfeofanov/mantis)
+- **[BrainBERT](https://github.com/czlwang/BrainBERT)** — Self-supervised transformer for representation learning from intracranial recordings · [GitHub](https://github.com/czlwang/BrainBERT)
+- **[Brant](https://github.com/yzz673/Brant)** — Pretrained transformer foundation model for intracranial brain signals · [GitHub](https://github.com/yzz673/Brant)
+- **[PopT](https://github.com/czlwang/PopulationTransformer)** — Self-supervised transformer for aggregating population-level representations across intracranial electrodes · [GitHub](https://github.com/czlwang/PopulationTransformer)
+- **[BaRISTA](https://github.com/ShanechiLab/BaRISTA)** — Brain-scale-informed spatiotemporal representation model for human intracranial neural activity · [GitHub](https://github.com/ShanechiLab/BaRISTA)
+- **[MEG-GPT](https://github.com/OHBA-analysis/MEG-GPT)** — Transformer-based foundation model for MEG data · [GitHub](https://github.com/OHBA-analysis/MEG-GPT)
+- **[Neuralace](https://huggingface.co/Neuralace-AI/eeg-encoder-41ch-120hz)** — HuBERT-style EEG foundation model and neural codec for scalp recordings
+- **[F-BERT](https://huggingface.co/Marraffini-Giovanni/fbert-8m)** — Compact transformer encoder for parcellated fMRI time series trained by connectome alignment
 
 ### Behavior Tracking
 
