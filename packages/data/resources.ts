@@ -24,6 +24,14 @@ export interface Resource {
   instagramUrl: string;
   twitterUrl: string;
   youtubeUrl: string;
+  /** Cost/access tier: free | freemium | paid | mixed, or empty when unknown. */
+  access: string;
+  /** SPDX/CC licence identifier or short licence label, or empty when unknown. */
+  license: string;
+  /** Semicolon-separated lowercase-hyphen neuroscience modality tags. */
+  modality: string;
+  /** Semicolon-separated lowercase-hyphen platform/language tags. */
+  platform: string;
 }
 
 export const RESOURCES_CSV_COLUMNS = [
@@ -42,6 +50,10 @@ export const RESOURCES_CSV_COLUMNS = [
   'instagram_url',
   'twitter_url',
   'youtube_url',
+  'access',
+  'license',
+  'modality',
+  'platform',
 ] as const;
 
 /** Minimal RFC-4180 parser: handles quoted fields, escaped quotes, CRLF. */
@@ -171,6 +183,10 @@ export const parseResources = (csvText: string): Resource[] => {
       instagramUrl: record[idx.instagram_url]?.trim() ?? '',
       twitterUrl: record[idx.twitter_url]?.trim() ?? '',
       youtubeUrl: record[idx.youtube_url]?.trim() ?? '',
+      access: record[idx.access]?.trim() ?? '',
+      license: record[idx.license]?.trim() ?? '',
+      modality: record[idx.modality]?.trim() ?? '',
+      platform: record[idx.platform]?.trim() ?? '',
     };
   });
 };

@@ -24,7 +24,7 @@ const HeroSearch: FC = () => {
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Search tools, datasets, papers, institutions…"
-          aria-label="Search the neuroscience directory"
+          aria-label="Search the neuroscience database"
           className="grow text-base"
         />
         <kbd className="kbd kbd-sm hidden sm:inline-flex">↵</kbd>

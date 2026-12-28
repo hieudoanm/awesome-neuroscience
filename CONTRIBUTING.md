@@ -1,7 +1,8 @@
 # Contributing to Awesome Neuroscience
 
-Awesome Neuroscience is an open knowledge directory for neuroscience. The
-dataset is the product — entries are added and reviewed through pull requests.
+Awesome Neuroscience is a structured, machine-readable database of the
+neuroscience ecosystem. The dataset is the product — entries are submitted
+through resource-specific issue forms and reviewed through pull requests.
 
 ## Setup
 
@@ -15,8 +16,8 @@ pnpm dev          # landing dev server on http://localhost:3000
 The dataset is `packages/data/resources.csv` — append one row per resource:
 
 ```csv
-name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url
-Example Org,example-org,"A one-line description",Boston,USA,Neurotechnology,Wearables & EEG,unknown,,https://example.com,,,,,,
+name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url,access,license,modality,platform
+Example Org,example-org,"A one-line description",Boston,USA,Neurotechnology,Wearables & EEG,unknown,,https://example.com,,,,,,free,,eeg,
 ```
 
 ### Columns
@@ -33,6 +34,10 @@ Example Org,example-org,"A one-line description",Boston,USA,Neurotechnology,Wear
 | `last_verified`                                                             | optional | `YYYY-MM-DD` of the date you checked the primary source. Only set it when you actually verified the entry.                                                                                                                                                                              |
 | `url`                                                                       | yes      | The authoritative primary source — official site, repository, paper or DOI.                                                                                                                                                                                                             |
 | `github_url`, `linkedin_url`, `instagram_url`, `twitter_url`, `youtube_url` | optional | Leave empty when not applicable.                                                                                                                                                                                                                                                        |
+| `access`                                                                    | optional | Cost of access: `free`, `freemium`, `paid` or `mixed`. Use authoritative pricing/access documentation; leave empty when unknown or not applicable.                                                                                                                                      |
+| `license`                                                                   | optional | SPDX-style licence identifier for the primary artifact or linked source repository (for example `MIT`, `Apache-2.0`, `GPL-3.0`). Use `other` when a licence exists but is non-standard or not recognised. Leave empty when unknown or not applicable.                                   |
+| `modality`                                                                  | optional | Semicolon-separated lowercase-hyphen neuroscience modality/method tags. Current controlled values: `behavior`, `calcium-imaging`, `connectomics`, `diffusion-mri`, `eeg`, `electrophysiology`, `fmri`, `fnirs`, `genomics`, `ieeg`, `meg`, `mri`, `neuromodulation`.                    |
+| `platform`                                                                  | optional | Semicolon-separated lowercase-hyphen implementation language or platform tags (for example `python`, `matlab`, `jupyter`). Use the repository's primary language only when it is meaningful to users.                                                                                   |
 
 - Quote fields containing commas: `"Name, Inc","Does things, well",…`
 - `type` (Software, Paper, Dataset, Company, …) is **derived** from
@@ -41,6 +46,10 @@ Example Org,example-org,"A one-line description",Boston,USA,Neurotechnology,Wear
   categories); give them distinct ids (e.g. `mne-python` vs `mne-python-2` is
   fine — ids only need to be stable, not pretty).
 - No duplicates: check `url` and `id` aren't already listed.
+- Decision metadata must be evidence-based. Populate `access`, `license`,
+  `modality` and `platform` only when supported by the primary source, official
+  documentation or the linked authoritative repository; otherwise leave the cell
+  empty. Empty means unknown/not applicable — it is better than guessing.
 
 ### Inclusion criteria
 

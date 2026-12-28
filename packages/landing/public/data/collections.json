@@ -547,7 +547,17 @@
         "principles-of-fmri-1",
         "principles-of-fmri-2",
         "introduction-to-neurohacking-r",
-        "eeg-meg-analysis-mne"
+        "eeg-meg-analysis-mne",
+        "spm-course-mri",
+        "fsl-course",
+        "afni-training-bootcamp",
+        "conn-workshop",
+        "teach-yourself-freesurfer",
+        "hcp-course-exploring-human-connectome",
+        "foundations-of-neuroimaging",
+        "neuroimaging-analysis-r",
+        "abcd-repronim-course",
+        "dipy-workshop"
       ]
     },
     {

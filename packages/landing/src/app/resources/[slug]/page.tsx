@@ -49,6 +49,8 @@ const SOCIAL_LABELS = [
   ['youtubeUrl', 'YouTube', PiYoutubeLogo],
 ] as const;
 
+const tagText = (value: string): string => value.split(';').join(' / ');
+
 const DetailRow: FC<{ label: string; children: React.ReactNode }> = ({
   label,
   children,
@@ -127,6 +129,22 @@ const ResourcePage: FC<{ params: Promise<{ slug: string }> }> = async ({
           {resource.subcategory !== '' && ` — ${resource.subcategory}`}
         </DetailRow>
         {location !== '' && <DetailRow label="Location">{location}</DetailRow>}
+        {resource.access !== '' && (
+          <DetailRow label="Access">
+            <span className="capitalize">{resource.access}</span>
+          </DetailRow>
+        )}
+        {resource.license !== '' && (
+          <DetailRow label="License">{resource.license}</DetailRow>
+        )}
+        {resource.modality !== '' && (
+          <DetailRow label="Modality">{tagText(resource.modality)}</DetailRow>
+        )}
+        {resource.platform !== '' && (
+          <DetailRow label="Language / platform">
+            {tagText(resource.platform)}
+          </DetailRow>
+        )}
         {resource.githubUrl !== '' && (
           <DetailRow label="Source code">
             <a

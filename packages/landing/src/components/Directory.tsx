@@ -50,7 +50,11 @@ const matches = (item: Resource, q: string): boolean =>
     item.category,
     item.subcategory,
     item.type,
-  ].some((field) => field.toLowerCase().includes(q));
+    item.access,
+    item.license,
+    item.modality,
+    item.platform,
+  ].some((field) => (field ?? '').toLowerCase().includes(q));
 
 const Directory: FC<DirectoryProps> = ({ items, categories, types }) => {
   const [query, setQuery] = useState('');

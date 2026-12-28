@@ -8,7 +8,7 @@ generated artifact.
 
 ```bash
 pnpm validate        # schema/URL/duplicate checks (node scripts/validate.ts)
-pnpm export:json     # resources.csv → ../landing/src/data/resources.json
+pnpm export:json     # resources.csv → resources.json + public mirrors/llms.txt
 pnpm export:sqlite   # resources.csv → resources.db (SQLite, node:sqlite)
 pnpm export:readme   # resources.csv → root README.md (awesome-list, GENERATED)
 pnpm build           # export:json + export:sqlite (turbo ordering for landing)
@@ -24,8 +24,13 @@ pnpm format          # prettier --write
   `resources.json` or `resources.db`.
 - Required columns: `name`, `description`, `city`, `country`, `category`,
   `subcategory`, `url`. URL columns (`github_url`, `linkedin_url`,
-  `instagram_url`, `twitter_url`, `youtube_url`) are optional; leave cells
-  empty, never write `-` or `N/A`.
+  `instagram_url`, `twitter_url`, `youtube_url`) and decision-metadata columns
+  (`access`, `license`, `modality`, `platform`) are optional; leave cells empty,
+  never write `-`, `N/A` or unsupported guesses. `access` is one of
+  `free|freemium|paid|mixed`; `license` is SPDX-style or `other`; `modality`
+  uses the validator's controlled tags; `platform` is lowercase-hyphen
+  language/platform tags. Multiple modality/platform values are
+  semicolon-separated.
 - `city`/`country` hold the headquarters location — city name without
   state/region, country as a plain English name (e.g. `USA`, `UK`,
   `Netherlands`).

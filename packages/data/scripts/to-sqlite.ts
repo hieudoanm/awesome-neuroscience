@@ -35,7 +35,11 @@ db.exec(`
     linkedin_url TEXT NOT NULL DEFAULT '',
     instagram_url TEXT NOT NULL DEFAULT '',
     twitter_url TEXT NOT NULL DEFAULT '',
-    youtube_url TEXT NOT NULL DEFAULT ''
+    youtube_url TEXT NOT NULL DEFAULT '',
+    access TEXT NOT NULL DEFAULT '',
+    license TEXT NOT NULL DEFAULT '',
+    modality TEXT NOT NULL DEFAULT '',
+    platform TEXT NOT NULL DEFAULT ''
   );
   CREATE INDEX idx_items_category ON items(category);
   CREATE INDEX idx_items_subcategory ON items(subcategory);
@@ -43,14 +47,18 @@ db.exec(`
   CREATE INDEX idx_items_type ON items(type);
   CREATE INDEX idx_items_slug ON items(slug);
   CREATE INDEX idx_items_status ON items(status);
+  CREATE INDEX idx_items_access ON items(access);
+  CREATE INDEX idx_items_modality ON items(modality);
+  CREATE INDEX idx_items_platform ON items(platform);
 `);
 
 const insert = db.prepare(`
   INSERT INTO items
     (name, resource_id, description, city, country, category, subcategory, status,
      last_verified, type, slug, url,
-     github_url, linkedin_url, instagram_url, twitter_url, youtube_url)
-  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+     github_url, linkedin_url, instagram_url, twitter_url, youtube_url,
+     access, license, modality, platform)
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 `);
 
 for (const item of items) {
@@ -71,7 +79,11 @@ for (const item of items) {
     item.linkedinUrl,
     item.instagramUrl,
     item.twitterUrl,
-    item.youtubeUrl
+    item.youtubeUrl,
+    item.access,
+    item.license,
+    item.modality,
+    item.platform
   );
 }
 

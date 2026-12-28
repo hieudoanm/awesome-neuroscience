@@ -15,8 +15,26 @@ const CSV_PATH = join(HERE, '..', 'resources.csv');
 const COLLECTIONS_PATH = join(HERE, '..', 'collections.json');
 
 const STATUSES = ['active', 'archived', 'discontinued', 'unknown'];
+const ACCESS_VALUES = ['free', 'freemium', 'paid', 'mixed'];
+const MODALITY_VALUES = [
+  'behavior',
+  'calcium-imaging',
+  'connectomics',
+  'diffusion-mri',
+  'eeg',
+  'electrophysiology',
+  'fmri',
+  'fnirs',
+  'genomics',
+  'ieeg',
+  'meg',
+  'mri',
+  'neuromodulation',
+];
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+const LICENSE_PATTERN = /^[A-Za-z0-9][A-Za-z0-9.+-]*$/;
+const TAG_LIST_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*(;[a-z0-9]+(-[a-z0-9]+)*)*$/;
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -75,6 +93,34 @@ for (const item of items) {
       Number.isNaN(Date.parse(item.lastVerified)))
   ) {
     errors.push(`${label}: invalid last_verified "${item.lastVerified}"`);
+  }
+  if (item.access !== '' && !ACCESS_VALUES.includes(item.access)) {
+    errors.push(
+      `${label}: invalid access "${item.access}" (expected ${ACCESS_VALUES.join('|')})`
+    );
+  }
+  if (item.license !== '' && !LICENSE_PATTERN.test(item.license)) {
+    errors.push(`${label}: invalid license "${item.license}"`);
+  }
+  for (const field of ['modality', 'platform'] as const) {
+    if (item[field] === '') continue;
+    if (!TAG_LIST_PATTERN.test(item[field])) {
+      errors.push(
+        `${label}: invalid ${field} "${item[field]}" (expected semicolon-separated lowercase-hyphen tags)`
+      );
+      continue;
+    }
+    const values = item[field].split(';');
+    if (new Set(values).size !== values.length) {
+      errors.push(`${label}: duplicate ${field} tag in "${item[field]}"`);
+    }
+    if (field === 'modality') {
+      for (const value of values) {
+        if (!MODALITY_VALUES.includes(value)) {
+          errors.push(`${label}: unknown modality tag "${value}"`);
+        }
+      }
+    }
   }
 
   const normName = item.name.toLowerCase().replace(/[^a-z0-9]/g, '');

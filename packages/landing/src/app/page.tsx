@@ -109,11 +109,12 @@ const Home: FC = () => {
           height={64}
         />
         <h1 className="text-base-content text-4xl font-bold tracking-tight sm:text-5xl">
-          Explore the science of the brain.
+          The neuroscience ecosystem, structured.
         </h1>
         <p className="text-base-content/60 mx-auto mt-4 max-w-2xl text-lg">
-          An open knowledge directory for neuroscience — tools, data, research,
-          institutions and technologies shaping our understanding of the brain.
+          A machine-readable database of neuroscience tools, data, research,
+          institutions and technologies — searchable, filterable and reusable as
+          open data.
         </p>
         <div className="mt-8">
           <Reveal mode="animate" duration={0.55} y={24}>
@@ -255,7 +256,7 @@ const Home: FC = () => {
           className="text-primary hover:underline">
           CONTRIBUTING.md
         </a>{' '}
-        to add one. Data also mirrored at{' '}
+        to add one. Machine-readable CSV and JSON exports are mirrored at{' '}
         <a href={SITE} className="text-primary hover:underline">
           {SITE.replace('https://', '')}
         </a>

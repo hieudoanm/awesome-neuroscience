@@ -23,11 +23,11 @@ const SITE_URL = 'https://hieudoanm.github.io/awesome-neuroscience';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Awesome Neuroscience — curated neuroscience directory',
+    default: 'Awesome Neuroscience — structured neuroscience database',
     template: '%s — Awesome Neuroscience',
   },
   description:
-    'A curated directory of neuroscience resources — companies, research groups, tools, datasets, and communities — searchable by category.',
+    'A structured, machine-readable database of neuroscience resources — companies, research groups, tools, datasets, courses and communities — searchable by category and metadata.',
   icons: {
     icon: [
       { url: `${BASE}/favicon.ico`, sizes: 'any' },
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   authors: [{ name: 'hieudoan', url: GITHUB }],
   category: 'science',
   openGraph: {
-    title: 'Awesome Neuroscience — curated neuroscience directory',
+    title: 'Awesome Neuroscience — structured neuroscience database',
     description:
-      'Companies, tools, datasets and communities across the neuroscience landscape — searchable and filterable.',
+      'Companies, tools, datasets, courses and communities across the neuroscience landscape — structured, searchable and machine-readable.',
     images: ['/og.png'],
   },
 };
@@ -61,7 +61,27 @@ const JSON_LD = {
       name: 'Awesome Neuroscience',
       url: `${SITE_URL}/`,
       description:
-        'A curated directory of neuroscience resources — companies, research groups, tools, datasets, and communities.',
+        'A structured, machine-readable database of neuroscience resources — companies, research groups, tools, datasets, courses and communities.',
+    },
+    {
+      '@type': 'Dataset',
+      name: 'Awesome Neuroscience Resource Database',
+      url: `${SITE_URL}/data/resources.json`,
+      description:
+        'Structured neuroscience resource records with stable identifiers, taxonomy, verification metadata and decision metadata.',
+      license: 'https://opensource.org/license/mit',
+      distribution: [
+        {
+          '@type': 'DataDownload',
+          encodingFormat: 'text/csv',
+          contentUrl: `${SITE_URL}/data/resources.csv`,
+        },
+        {
+          '@type': 'DataDownload',
+          encodingFormat: 'application/json',
+          contentUrl: `${SITE_URL}/data/resources.json`,
+        },
+      ],
     },
   ],
 };
@@ -96,7 +116,7 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
         {children}
         <Footer
           name="Awesome Neuroscience"
-          tagline="Curated neuroscience directory · MIT"
+          tagline="Structured neuroscience database · MIT"
           githubUrl={GITHUB}
         />
       </body>

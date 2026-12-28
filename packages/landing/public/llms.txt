@@ -1,25 +1,55 @@
 # Awesome Neuroscience
 
-> An open knowledge directory for neuroscience — a curated catalogue of tools, datasets, research, institutions and education across the brain-science ecosystem. 407 resources in 13 categories, maintained as open data.
+> A structured, machine-readable database of the neuroscience ecosystem — tools, datasets, research, institutions and education with stable identifiers, taxonomy and evidence-based decision metadata. 560 resources in 13 categories, maintained as open data.
 
 - Repository: https://github.com/hieudoanm/awesome-neuroscience
 - Site: https://hieudoanm.github.io/awesome-neuroscience/
 - Data (CSV): https://hieudoanm.github.io/awesome-neuroscience/data/resources.csv
-- Data (JSON collections): https://hieudoanm.github.io/awesome-neuroscience/data/collections.json
+- Data (JSON): https://hieudoanm.github.io/awesome-neuroscience/data/resources.json
+- Data (collections): https://hieudoanm.github.io/awesome-neuroscience/data/collections.json
 - Contributing: https://github.com/hieudoanm/awesome-neuroscience/blob/master/CONTRIBUTING.md
+
+## Dataset fields
+
+Resources include stable IDs, category/subcategory taxonomy, status and verification dates, authoritative URLs, social links, and decision metadata where evidenced: access cost, license, modality and platform. Empty metadata fields mean unknown or not applicable; do not infer missing values.
 
 ## Collections
 
 - [All collections](https://hieudoanm.github.io/awesome-neuroscience/collections)
 - [Computational Neuroscience](https://hieudoanm.github.io/awesome-neuroscience/collections/computational-neuroscience)
+- [Brain Foundation Models](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-foundation-models)
 - [Neuroimaging Toolkit](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroimaging-toolkit)
 - [Open Neuroscience Data](https://hieudoanm.github.io/awesome-neuroscience/collections/open-neuroscience-data)
 - [Brain–Computer Interfaces](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-computer-interfaces)
 - [Neuroscience with Python](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-with-python)
 - [Stroke & Recovery Research](https://hieudoanm.github.io/awesome-neuroscience/collections/stroke-and-recovery-research)
 - [Neural Recording](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-recording)
+- [Neural Simulation & Modeling](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-simulation)
+- [Calcium Imaging & Behavior](https://hieudoanm.github.io/awesome-neuroscience/collections/calcium-imaging)
+- [Connectomics & Circuit Mapping](https://hieudoanm.github.io/awesome-neuroscience/collections/connectomics)
+- [EEG & MEG Analysis](https://hieudoanm.github.io/awesome-neuroscience/collections/eeg-meg-analysis)
+- [Neural Data Standards](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-data-standards)
+- [Neural Decoding & Encoding](https://hieudoanm.github.io/awesome-neuroscience/collections/neural-decoding)
+- [Open Science & Funding](https://hieudoanm.github.io/awesome-neuroscience/collections/open-science-funding)
+- [Neuroethics & Policy](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroethics-policy)
+- [Landmark Papers](https://hieudoanm.github.io/awesome-neuroscience/collections/landmark-papers)
+- [Neuroscience Journals](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-journals)
+- [Neuroscience Societies](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-societies)
+- [Neuroscience PhD Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-phd-programs)
+- [Neuroscience Master's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-masters-programs)
+- [Neuroscience Bachelor's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-bachelors-programs)
+- [Neuroscience Courses & Textbooks](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-courses)
+- [Neuroscience Video Channels](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-video-channels)
+- [Neuromodulation](https://hieudoanm.github.io/awesome-neuroscience/collections/neuromodulation)
+- [Consumer EEG & Wearables](https://hieudoanm.github.io/awesome-neuroscience/collections/consumer-eeg-wearables)
+- [Neuropharmaceuticals](https://hieudoanm.github.io/awesome-neuroscience/collections/neuropharmaceuticals)
+- [Neurology Biotech](https://hieudoanm.github.io/awesome-neuroscience/collections/neurology-biotech)
+- [Brain Health Assessment](https://hieudoanm.github.io/awesome-neuroscience/collections/brain-health-assessment)
+- [Brain Research Institutes](https://hieudoanm.github.io/awesome-neuroscience/collections/research-institutes)
+- [Psychology Experiment Software](https://hieudoanm.github.io/awesome-neuroscience/collections/experiment-software)
+- [Neuroscience Books](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-books)
 
 ## Directory
 
 - [Full directory with search and filters](https://hieudoanm.github.io/awesome-neuroscience/)
-- Per-resource pages live at `/resources/<slug>` (e.g. `/resources/mne-python`); the sitemap at `/sitemap.xml` lists all of them.
+- Per-resource pages live at /resources/<slug> (for example /resources/mne-python); the sitemap at /sitemap.xml lists all of them.

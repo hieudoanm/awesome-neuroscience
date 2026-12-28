@@ -41,14 +41,25 @@ const collections = (
   }
 ).collections;
 
+const tagText = (value: string): string => value.split(';').join('/');
+
 const entryLine = (item: (typeof items)[number]): string => {
   const links = SOCIAL_LABELS.filter(([key]) => item[key] !== '')
     .map(([key, label]) => `[${label}](${item[key]})`)
     .join(' · ');
   const location = [item.city, item.country].filter(Boolean).join(', ');
+  const metadata = [
+    item.access === '' ? '' : `access:${item.access}`,
+    item.license === '' ? '' : `license:${item.license}`,
+    item.platform === '' ? '' : `platform:${tagText(item.platform)}`,
+    item.modality === '' ? '' : `modality:${tagText(item.modality)}`,
+  ]
+    .filter(Boolean)
+    .join(' · ');
   const parts = [
     `- **[${item.name}](${item.url})** — ${item.description}`,
     location === '' ? '' : `_${location}_`,
+    metadata === '' ? '' : `[${metadata}]`,
     links,
   ].filter((part) => part !== '');
   return parts.join(' · ');
@@ -150,19 +161,19 @@ const markdown = `# Awesome Neuroscience
 
 ${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', String(categories.length), '7c6cf0')} [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](${REPO}/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/${REPO.replace('https://github.com/', '')})](${REPO}/graphs/contributors) [![Stars](https://img.shields.io/github/stars/${REPO.replace('https://github.com/', '')}?style=flat)](${REPO}) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](${REPO}/actions/workflows/ci.yaml)
 
-![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
+![Awesome Neuroscience — a structured neuroscience database](assets/banner.svg)
 
-**An open knowledge directory for neuroscience.**
+**A structured, machine-readable database of the neuroscience ecosystem.**
 
-Discover the tools, data, research, institutions and technologies shaping our understanding of the brain.
+Discover the tools, data, research, institutions and technologies shaping our understanding of the brain — with stable identifiers, taxonomy, verification metadata and reusable open-data exports.
 
 [Browse the directory](${SITE}) · [News](${SITE}/news) · [Contributing](CONTRIBUTING.md) · [GitHub repository](${REPO})
 
 ## Overview
 
-Awesome Neuroscience is a curated, community-maintained directory of the neuroscience ecosystem: companies and startups, open-source software, datasets and repositories, education and degree programs, journals and societies, research institutes, funding bodies, neuroethics organisations, and landmark books and papers. It is built for students, researchers, developers, clinicians and anyone exploring how we study the brain.
+Awesome Neuroscience is a curated, community-maintained database of the neuroscience ecosystem: companies and startups, open-source software, datasets and repositories, education and degree programs, journals and societies, research institutes, funding bodies, neuroethics organisations, and landmark books and papers. It is built for students, researchers, developers, clinicians and anyone exploring how we study the brain.
 
-The catalogue is maintained as structured data — one row per resource in \`packages/data/resources.csv\` — and rendered both here and on the searchable website, so the README and site stay consistent.
+The catalogue is maintained as structured data — one row per resource in \`packages/data/resources.csv\` — and rendered both here and on the searchable website. Beyond names, descriptions and links, entries can carry decision metadata such as access cost, license, neuroscience modality and implementation platform when those facts are supported by authoritative sources. The same canonical data powers CSV, JSON and SQLite exports, making the project reusable as a dataset rather than only readable as a list.
 
 ## At a glance
 
@@ -190,14 +201,14 @@ The [news feed](${SITE}/news) tracks announcements and press coverage from acros
 
 ## Resource directory
 
-The full catalogue below is generated from \`packages/data/resources.csv\`. The [website](${SITE}) adds full-text search, filtering by type and country, and a page per resource.
+The full catalogue below is generated from \`packages/data/resources.csv\`. Bracketed values are labelled decision metadata for access cost, license, implementation platform and neuroscience modality when available. The [website](${SITE}) adds full-text search across those fields, filtering by type and country, structured detail pages, and machine-readable CSV/JSON downloads.
 
 ${sections}
 ---
 
 ## Contributing
 
-Help grow the neuroscience ecosystem directory. Contributions of useful software, datasets, research, educational materials and organisations are welcome — suggest a resource via an issue, or add it directly in a pull request.
+Help grow the neuroscience ecosystem database. Contributions of useful software, datasets, research, educational materials and organisations are welcome — use the resource-specific issue forms to submit a resource, correct metadata or report a stale entry, or add it directly in a pull request.
 
 - Entries live in \`packages/data/resources.csv\` — one row per resource, see [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
 - Curated collections live in \`packages/data/collections.json\`.
@@ -215,7 +226,7 @@ A resource belongs in the directory when it:
 
 ## About
 
-Awesome Neuroscience exists to make the neuroscience landscape navigable: a single, structured, openly licensed map of the tools, data and people shaping brain research. The project is maintained by [@hieudoanm](https://github.com/hieudoanm) and the community; entries are added and reviewed through pull requests.
+Awesome Neuroscience exists to make the neuroscience landscape navigable and computable: a single, structured, openly licensed map of the tools, data and people shaping brain research. The project is maintained by [@hieudoanm](https://github.com/hieudoanm) and the community; entries are added and reviewed through resource-specific issue intake and pull requests.
 
 Data sources: \`packages/data/resources.csv\` (resources), \`packages/data/collections.json\` (collections). Exports are generated into the landing site, this README and \`resources.db\` — all reproducible via the scripts in \`packages/data/scripts/\`.
 

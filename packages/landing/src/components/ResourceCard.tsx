@@ -43,9 +43,18 @@ interface ResourceCardProps {
   resource: Resource;
 }
 
+const tagText = (value: string | undefined): string =>
+  (value ?? '').split(';').filter(Boolean).join(' / ');
+
 const ResourceCard: FC<ResourceCardProps> = ({ resource }) => {
   const socials = SOCIAL_ICONS.filter(([key]) => resource[key] !== '');
   const location = [resource.city, resource.country].filter(Boolean).join(', ');
+  const metadata = [
+    resource.access ? `access:${resource.access}` : '',
+    resource.license ? `license:${resource.license}` : '',
+    resource.platform ? `platform:${tagText(resource.platform)}` : '',
+    resource.modality ? `modality:${tagText(resource.modality)}` : '',
+  ].filter(Boolean);
 
   return (
     <article className="card border-base-300 bg-base-100 flex h-full flex-col border transition-shadow hover:shadow-md">
@@ -66,6 +75,11 @@ const ResourceCard: FC<ResourceCardProps> = ({ resource }) => {
         <p className="text-base-content/60 line-clamp-3 text-sm leading-relaxed">
           {resource.description}
         </p>
+        {metadata.length > 0 && (
+          <p className="text-base-content/55 line-clamp-1 text-xs font-medium">
+            {metadata.join(' · ')}
+          </p>
+        )}
         <p className="text-base-content/45 text-xs">
           {resource.category}
           {resource.subcategory !== '' && ` · ${resource.subcategory}`}

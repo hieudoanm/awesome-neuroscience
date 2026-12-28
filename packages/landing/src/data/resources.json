@@ -16,7 +16,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Candoo Tech",
@@ -35,7 +39,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Motif Neurotech",
@@ -54,7 +62,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuralink",
@@ -73,7 +85,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Nia Therapeutics",
@@ -92,7 +108,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Paradromics",
@@ -111,7 +131,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Precision Neuroscience",
@@ -130,7 +154,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "Science Corp",
@@ -149,7 +177,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Synchron",
@@ -168,7 +200,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Bitbrain",
@@ -187,7 +223,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Cognixion",
@@ -206,7 +246,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neurolutions",
@@ -225,7 +269,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neurosity",
@@ -244,7 +292,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "OpenBCI",
@@ -263,7 +315,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Openwater",
@@ -282,7 +338,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Atai Life Sciences",
@@ -301,7 +361,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "COMPASS Pathways",
@@ -320,7 +384,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cybin",
@@ -339,7 +407,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "GH Research",
@@ -358,7 +430,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "MindMed",
@@ -377,7 +453,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Seelos Therapeutics",
@@ -396,7 +476,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "AskBio",
@@ -415,7 +499,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Avrobio",
@@ -434,7 +522,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Capsida Biotherapeutics",
@@ -453,7 +545,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Denali Therapeutics",
@@ -472,7 +568,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Encoded Therapeutics",
@@ -491,7 +591,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "MeiraGTx",
@@ -510,7 +614,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Passage Bio",
@@ -529,7 +637,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Solid Biosciences",
@@ -548,7 +660,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "uniQure",
@@ -567,7 +683,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Voyager Therapeutics",
@@ -586,7 +706,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Alector",
@@ -605,7 +729,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Prevail Therapeutics",
@@ -624,7 +752,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Dyne Therapeutics",
@@ -643,7 +775,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Stoke Therapeutics",
@@ -662,7 +798,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "Wave Life Sciences",
@@ -681,7 +821,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neural Data Science in Python",
@@ -700,7 +844,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neural Data Science: A Machine Learning Approach",
@@ -719,7 +867,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuronal Dynamics",
@@ -738,7 +890,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience",
@@ -757,7 +913,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Principles of Brain Dynamics",
@@ -776,7 +936,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Principles of Neural Science",
@@ -795,7 +959,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Spikes: Exploring the Neural Code",
@@ -814,7 +982,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "The Tell-Tale Brain",
@@ -833,7 +1005,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Theoretical Neuroscience",
@@ -852,7 +1028,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "A Connectome of the Adult Drosophila Central Brain",
@@ -871,7 +1051,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "Anipose",
@@ -890,7 +1074,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "B-SOiD",
@@ -909,7 +1097,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "BigBrain",
@@ -928,7 +1120,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brian2",
@@ -947,7 +1143,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "CaImAn",
@@ -966,7 +1166,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "calcium-imaging",
+    "platform": ""
   },
   {
     "name": "CEBRA",
@@ -985,7 +1189,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Cerebral Organoids Model Human Brain Development",
@@ -1004,7 +1212,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Clues to the Symptoms of Alzheimer's Disease",
@@ -1023,7 +1235,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Columnar Organization of Somatosensory Cortex",
@@ -1042,7 +1258,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Deep Learning",
@@ -1061,7 +1281,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "DeepLabCut",
@@ -1080,7 +1304,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Diffusion Tensor Imaging",
@@ -1099,7 +1327,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "diffusion-mri",
+    "platform": ""
   },
   {
     "name": "fMRIPrep",
@@ -1118,7 +1350,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri",
+    "platform": ""
   },
   {
     "name": "Four Ethical Priorities for Neurotechnologies and AI",
@@ -1137,7 +1373,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "FreeSurfer",
@@ -1156,7 +1396,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "FSL",
@@ -1175,7 +1419,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "Hodgkin-Huxley 1952",
@@ -1194,7 +1442,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Human Connectome Project",
@@ -1213,7 +1465,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "LFADS",
@@ -1232,7 +1488,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Long-Term Potentiation in the Hippocampus",
@@ -1251,7 +1511,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Microstructure of a Spatial Map",
@@ -1270,7 +1534,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Millisecond-Timescale, Genetically Targeted Optical Control of Neural Activity",
@@ -1289,7 +1557,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "Mirror Neurons in the Monkey Premotor Cortex",
@@ -1308,7 +1580,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "MNE-Python",
@@ -1327,7 +1603,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;meg",
+    "platform": ""
   },
   {
     "name": "Molecular Cartography of the Brain by Multiplexed, Epitope-Registered Fluorescence in Situ Hybridization",
@@ -1346,7 +1626,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "MoSeq",
@@ -1365,7 +1649,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "MRIQC",
@@ -1384,7 +1672,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "MRtrix3",
@@ -1403,7 +1695,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": ""
   },
   {
     "name": "Neural Data Transformer 3",
@@ -1422,7 +1718,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuronal Correlates of a Perceptual Decision",
@@ -1441,7 +1741,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuronal Wiring Diagram of an Adult Brain",
@@ -1460,7 +1764,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "Neuropixels",
@@ -1479,7 +1787,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "Neuropixels 2.0",
@@ -1498,7 +1810,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "Neurosynth",
@@ -1517,7 +1833,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Nilearn",
@@ -1536,7 +1856,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri",
+    "platform": ""
   },
   {
     "name": "Nipype",
@@ -1555,7 +1879,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "OpenNeuro",
@@ -1574,7 +1902,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Oxygenation-Sensitive Contrast for Functional Blood Oxygenation Level-Dependent Magnetic Resonance Imaging",
@@ -1593,7 +1925,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "Place Cells in the Hippocampus",
@@ -1612,7 +1948,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Population Coding in Primate Motor Cortex",
@@ -1631,7 +1971,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Predicting Language Outcome After Stroke Using Machine Learning",
@@ -1650,7 +1994,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Predicting Language Outcome and Recovery After Stroke",
@@ -1669,7 +2017,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Predicting Recovery Following Stroke with Deep Learning",
@@ -1688,7 +2040,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Predictive Coding in the Visual Cortex",
@@ -1707,7 +2063,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Receptive Fields of Single Neurones in the Cat's Striate Cortex",
@@ -1726,7 +2086,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Single-Cell Transcriptomic Characterization of Human Cerebral Cortex Development",
@@ -1745,7 +2109,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "SLEAP",
@@ -1764,7 +2132,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "SpikeInterface",
@@ -1783,7 +2155,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "SPM",
@@ -1802,7 +2178,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Structural and Molecular Analysis of Intact Biological Systems",
@@ -1821,7 +2201,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Suite2p Pipeline",
@@ -1840,7 +2224,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "calcium-imaging",
+    "platform": ""
   },
   {
     "name": "Synthetic Epochal Analysis of Neural Data",
@@ -1859,7 +2247,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Talking Off the Top of Your Head",
@@ -1878,7 +2270,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Testing the Disconnectome Symptom Discoverer Model",
@@ -1897,7 +2293,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "The Adult Human Brain Atlas",
@@ -1916,7 +2316,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "The Brain Imaging Data Structure",
@@ -1935,7 +2339,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "The Neurodata Without Borders Ecosystem",
@@ -1954,7 +2362,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "The PLORAS Database",
@@ -1973,7 +2385,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "The Structure of the Nervous System of Caenorhabditis elegans",
@@ -1992,7 +2408,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "TractSeg",
@@ -2011,7 +2431,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Allen Brain Atlas",
@@ -2030,7 +2454,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Allen Cell Types",
@@ -2049,7 +2477,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BossDB",
@@ -2068,7 +2500,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "CRCNS",
@@ -2087,7 +2523,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "DANDI Archive",
@@ -2106,7 +2546,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "EBRAINS",
@@ -2125,7 +2569,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "GIN",
@@ -2144,7 +2592,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "iEEG.org",
@@ -2163,7 +2615,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "ieeg;eeg",
+    "platform": ""
   },
   {
     "name": "NDA",
@@ -2182,7 +2638,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri;behavior;genomics",
+    "platform": ""
   },
   {
     "name": "NeuroVault",
@@ -2201,7 +2661,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "NITRC",
@@ -2220,7 +2684,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "OpenNeuro",
@@ -2239,7 +2707,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "OpenNeuro Datasets",
@@ -2258,7 +2730,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "PhysioNet",
@@ -2277,7 +2753,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BrainMap",
@@ -2296,7 +2776,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Lead-DBS",
@@ -2315,7 +2799,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "connectomics;neuromodulation",
+    "platform": ""
   },
   {
     "name": "ModelDB",
@@ -2334,7 +2822,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroElectro",
@@ -2353,7 +2845,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "NeuroMorpho",
@@ -2372,7 +2868,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "OpenWorm",
@@ -2391,7 +2891,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Whole Brain Catalog",
@@ -2410,7 +2914,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brain and Cognitive Sciences (MIT Course 9)",
@@ -2429,7 +2937,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BS in Neuroscience (University of Texas at Austin)",
@@ -2448,7 +2960,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BS Neuroscience (UCLA)",
@@ -2467,7 +2983,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BSc Neuroscience (Western University)",
@@ -2486,7 +3006,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Major in Neuroscience (McGill University)",
@@ -2505,7 +3029,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neural Computation BS (Carnegie Mellon University)",
@@ -2524,7 +3052,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neurobiology Track (UC Berkeley MCB)",
@@ -2543,7 +3075,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience (University of Washington)",
@@ -2562,7 +3098,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience (Vanderbilt University)",
@@ -2581,7 +3121,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Neuroscience AB/BS (Duke University)",
@@ -2600,7 +3144,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience BS (Johns Hopkins)",
@@ -2619,7 +3167,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience BS (University of Pittsburgh)",
@@ -2638,7 +3190,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Concentration (Harvard)",
@@ -2657,7 +3213,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (Northwestern University)",
@@ -2676,7 +3236,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (UC San Diego)",
@@ -2695,7 +3259,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (University of Melbourne)",
@@ -2714,7 +3282,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (University of Michigan)",
@@ -2733,7 +3305,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (University of Pennsylvania)",
@@ -2752,7 +3328,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Major (Yale)",
@@ -2771,7 +3351,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience ScB (Brown University)",
@@ -2790,7 +3374,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brainhack",
@@ -2809,7 +3397,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neurostars",
@@ -2828,7 +3420,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroHackademy",
@@ -2847,7 +3443,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Neuromatch Academy",
@@ -2866,7 +3466,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@neuromatchacademy"
+    "youtubeUrl": "https://www.youtube.com/@neuromatchacademy",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brain and Cognitive Sciences (University of Amsterdam)",
@@ -2885,7 +3489,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cognitive and Clinical Neuroscience MSc",
@@ -2904,7 +3512,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;fmri",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroimaging and Data Science MSc",
@@ -2923,7 +3535,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuropsychology (VU Amsterdam)",
@@ -2942,7 +3558,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroscience and Clinical Neuropsychology (University of Padua)",
@@ -2961,7 +3581,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri;electrophysiology;neuromodulation",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroscience MSc (University of Nottingham)",
@@ -2980,7 +3604,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;meg;fmri;mri;neuromodulation",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroscience MSc (University of York)",
@@ -2999,7 +3627,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;meg;fmri;mri;behavior;neuromodulation",
+    "platform": ""
   },
   {
     "name": "Human Potential and Performance MSc (NUS)",
@@ -3018,7 +3650,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Integrative Neuroscience MSc (University of Glasgow)",
@@ -3037,7 +3673,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Master in Neuroscience (University of Geneva)",
@@ -3056,7 +3696,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Master of Brain and Mind Sciences (University of Sydney)",
@@ -3075,7 +3719,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Master of Neuroscience (Australian National University)",
@@ -3094,7 +3742,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "electrophysiology;genomics",
+    "platform": ""
   },
   {
     "name": "Master's in Cognitive Science (University of Trento)",
@@ -3113,7 +3765,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Master's Programme in Neuroscience (University of Helsinki)",
@@ -3132,7 +3788,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "MSc Cognitive Neuroscience (University of East Anglia)",
@@ -3151,7 +3811,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;fmri;mri;neuromodulation",
+    "platform": ""
   },
   {
     "name": "MSc in Neuroscience (Oxford)",
@@ -3170,7 +3834,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc (Cardiff University)",
@@ -3189,7 +3857,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri;genomics",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc (Imperial College London)",
@@ -3208,7 +3880,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc (King's College London)",
@@ -3227,7 +3903,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc (UCL)",
@@ -3246,7 +3926,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc (University of Manchester)",
@@ -3265,7 +3949,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Research Master Cognitive Neuroscience (Radboud University)",
@@ -3284,7 +3972,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Doctoral Program in Neuroscience (University of Tübingen)",
@@ -3303,7 +3995,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Doctoral Programme in Neuroscience (Karolinska Institutet)",
@@ -3322,7 +4018,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "DPhil in Neuroscience 1+3 (Oxford)",
@@ -3341,7 +4041,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Fudan SANS Neuroscience Center",
@@ -3360,7 +4064,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "IMPRS for Brain & Behavior",
@@ -3379,7 +4087,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "IMPRS for Neural Circuits",
@@ -3398,7 +4110,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "IMPRS on Cognitive NeuroImaging",
@@ -3417,7 +4133,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Neuroscience Graduate Program (McGill University)",
@@ -3436,7 +4156,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Graduate Program (University of Michigan)",
@@ -3455,7 +4179,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Graduate Programme (University of Tokyo)",
@@ -3474,7 +4202,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience Interdepartmental Program (UCLA)",
@@ -3493,7 +4225,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience MSc/PhD (Queen's University)",
@@ -3512,7 +4248,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience PhD (Johns Hopkins)",
@@ -3531,7 +4271,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience PhD (UC Berkeley)",
@@ -3550,7 +4294,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience PhD (UCL)",
@@ -3569,7 +4317,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience PhD (University of Pennsylvania)",
@@ -3588,7 +4340,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NIPS SOKENDAI PhD Courses",
@@ -3607,7 +4363,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NTU Neuroscience PhD Programme",
@@ -3626,7 +4386,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "PhD in Brain and Cognitive Sciences (MIT)",
@@ -3645,7 +4409,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "PiN PhD Program (Harvard Medical School)",
@@ -3664,7 +4432,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "RIKEN CBS Joint Graduate School Program",
@@ -3683,7 +4455,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Stanford Neurosciences IDP",
@@ -3702,7 +4478,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "FENS School Network Programme Directory",
@@ -3721,7 +4501,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience PhD Programs (Grad School Navigator)",
@@ -3740,7 +4524,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Andy's Brain Book",
@@ -3759,7 +4547,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "Computational Cognitive Neuroscience",
@@ -3778,7 +4570,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "CC-BY-4.0",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Computational Neuroscience",
@@ -3797,7 +4593,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Computational Neuroscience: Neuronal Dynamics of Cognition",
@@ -3816,7 +4616,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Computational-Neuroscience-UW",
@@ -3835,7 +4639,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "Fundamental Neuroscience for Neuroimaging",
@@ -3854,7 +4662,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Human Neuroanatomy",
@@ -3873,7 +4685,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Mathematical Tools for Neuroscience",
@@ -3892,7 +4708,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "Medical Neuroscience",
@@ -3911,7 +4731,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neural Data Science",
@@ -3930,7 +4754,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuromarketing",
@@ -3949,7 +4777,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Neuronal Dynamics",
@@ -3968,7 +4800,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuronal Dynamics",
@@ -3987,7 +4823,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience and Neuroimaging",
@@ -4006,7 +4846,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "Neuroscience Online",
@@ -4025,7 +4869,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UCY7GiWDPV-JrrrUt-eVOyow"
+    "youtubeUrl": "https://www.youtube.com/channel/UCY7GiWDPV-JrrrUt-eVOyow",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "neuroscience_tutorials",
@@ -4044,7 +4892,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-2-Clause",
+    "modality": "eeg",
+    "platform": "jupyter"
   },
   {
     "name": "Understanding the Brain",
@@ -4063,7 +4915,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brain",
@@ -4082,7 +4938,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cerebral Cortex",
@@ -4101,7 +4961,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "eLife",
@@ -4120,7 +4984,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "eNeuro",
@@ -4139,7 +5007,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Frontiers in Neuroscience",
@@ -4158,7 +5030,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "IEEE Transactions on Biomedical Engineering",
@@ -4177,7 +5053,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Journal of Neural Engineering",
@@ -4196,7 +5076,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Journal of Neurophysiology",
@@ -4215,7 +5099,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Journal of Neuroscience",
@@ -4234,7 +5122,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Nature Neuroscience",
@@ -4253,7 +5145,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Nature Reviews Neuroscience",
@@ -4272,7 +5168,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroethics",
@@ -4291,7 +5191,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroImage",
@@ -4310,7 +5214,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Neuron",
@@ -4329,7 +5237,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience & Biobehavioral Reviews",
@@ -4348,7 +5260,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "PLOS Computational Biology",
@@ -4367,7 +5283,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Trends in Cognitive Sciences",
@@ -4386,7 +5306,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "American Academy of Neurology",
@@ -4405,7 +5329,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroscience Society",
@@ -4424,7 +5352,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "COSYNE",
@@ -4443,7 +5375,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@cosynetalks"
+    "youtubeUrl": "https://www.youtube.com/@cosynetalks",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "European Academy of Neurology",
@@ -4462,7 +5398,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Federation of European Neuroscience Societies",
@@ -4481,7 +5421,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "IEEE Engineering in Medicine and Biology Society",
@@ -4500,7 +5444,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "International Brain Research Organization",
@@ -4519,7 +5467,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Organization for Human Brain Mapping",
@@ -4538,7 +5490,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Society for Neuroscience",
@@ -4557,7 +5513,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "World Federation of Neurology",
@@ -4576,7 +5536,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Center for Neuroscience and Society",
@@ -4595,7 +5559,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "International Neuroethics Society",
@@ -4614,7 +5582,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroRights Foundation",
@@ -4633,7 +5605,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "ieeg",
+    "platform": ""
   },
   {
     "name": "Stanford Center for Biomedical Ethics",
@@ -4652,7 +5628,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BrainCheck",
@@ -4671,7 +5651,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Cambridge Cognition",
@@ -4690,7 +5674,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "CogniFit",
@@ -4709,7 +5697,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Cogstate",
@@ -4728,7 +5720,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Neurotrack",
@@ -4747,7 +5743,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Posit Science",
@@ -4766,7 +5766,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "QbTech",
@@ -4785,7 +5789,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Altoida",
@@ -4804,7 +5812,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "ALZPath",
@@ -4823,7 +5835,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "C2N Diagnostics",
@@ -4842,7 +5858,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Prenuvo",
@@ -4861,7 +5881,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Quanterix",
@@ -4880,7 +5904,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Cognito Therapeutics",
@@ -4899,7 +5927,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Flow NeuroScience",
@@ -4918,7 +5950,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Galvani Bioelectronics",
@@ -4937,7 +5973,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "LivaNova",
@@ -4956,7 +5996,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Neurolief",
@@ -4975,7 +6019,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Neuromod",
@@ -4994,7 +6042,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "NeuroPace",
@@ -5013,7 +6065,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Neuvana",
@@ -5032,7 +6088,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "SetPoint Medical",
@@ -5051,7 +6111,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Soterix Medical",
@@ -5070,7 +6134,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "neuromodulation",
+    "platform": ""
   },
   {
     "name": "Apollo Neuro",
@@ -5089,7 +6157,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "BrainCo",
@@ -5108,7 +6180,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "EMOTIV",
@@ -5127,7 +6203,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Muse (InteraXon)",
@@ -5146,7 +6226,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "NAOX",
@@ -5165,7 +6249,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Neurable",
@@ -5184,7 +6272,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Neuroelectrics",
@@ -5203,7 +6295,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;neuromodulation",
+    "platform": ""
   },
   {
     "name": "NeuroSky",
@@ -5222,7 +6318,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Setu Labs",
@@ -5241,7 +6341,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Chan Zuckerberg Initiative",
@@ -5260,7 +6364,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Gatsby Charitable Foundation",
@@ -5279,7 +6387,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Kavli Foundation",
@@ -5298,7 +6410,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Simons Foundation",
@@ -5317,7 +6433,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Wellcome",
@@ -5336,7 +6456,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Human Brain Project",
@@ -5355,7 +6479,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NIH BRAIN Initiative",
@@ -5374,7 +6502,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Center for Open Science",
@@ -5393,7 +6525,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "IEEE BRAIN",
@@ -5412,7 +6548,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "International Brain Initiative",
@@ -5431,7 +6571,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Protocols.io",
@@ -5450,7 +6594,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "AbbVie",
@@ -5469,7 +6617,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Acadia Pharmaceuticals",
@@ -5488,7 +6640,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Akili Interactive",
@@ -5507,7 +6663,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Alkermes",
@@ -5526,7 +6686,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Axsome Therapeutics",
@@ -5545,7 +6709,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Biogen",
@@ -5564,7 +6732,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Eisai",
@@ -5583,7 +6755,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Eli Lilly",
@@ -5602,7 +6778,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Genentech",
@@ -5621,7 +6801,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Lundbeck",
@@ -5640,7 +6824,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Novartis",
@@ -5659,7 +6847,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Ono Pharmaceutical",
@@ -5678,7 +6870,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Otsuka",
@@ -5697,7 +6893,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Roche",
@@ -5716,7 +6916,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Sage Therapeutics",
@@ -5735,7 +6939,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Supernus Pharmaceuticals",
@@ -5754,7 +6962,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "UCB",
@@ -5773,7 +6985,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Allen Institute",
@@ -5792,7 +7008,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/user/AllenInstitute"
+    "youtubeUrl": "https://www.youtube.com/user/AllenInstitute",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Champalimaud Foundation",
@@ -5811,7 +7031,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Francis Crick Institute",
@@ -5830,7 +7054,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Gatsby Computational Neuroscience Unit",
@@ -5849,7 +7077,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Janelia Research Campus",
@@ -5868,7 +7100,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Max Planck Institute for Human Cognitive and Brain Sciences",
@@ -5887,7 +7123,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "McGovern Institute",
@@ -5906,7 +7146,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Montreal Neurological Institute",
@@ -5925,7 +7169,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "RIKEN Center for Brain Science",
@@ -5944,7 +7192,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Sainsbury Wellcome Centre",
@@ -5963,7 +7215,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Human Connectome Project",
@@ -5982,7 +7238,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "International Brain Laboratory",
@@ -6001,7 +7261,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "PLORAS",
@@ -6020,7 +7284,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Brain-Score",
@@ -6039,7 +7307,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "CEBRA",
@@ -6058,7 +7330,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "behavior",
+    "platform": "python"
   },
   {
     "name": "LFADS",
@@ -6077,7 +7353,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "NDT3",
@@ -6096,7 +7376,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroAI",
@@ -6115,7 +7399,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "NeuroGym",
@@ -6134,7 +7422,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "POYO",
@@ -6153,7 +7445,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "ezTrack",
@@ -6172,7 +7468,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "https://github.com/denisecailab/ezTrack",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "behavior",
+    "platform": "jupyter"
   },
   {
     "name": "CaImAn",
@@ -6191,7 +7491,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-2.0",
+    "modality": "calcium-imaging;behavior",
+    "platform": "python"
   },
   {
     "name": "DeepInterpolation",
@@ -6210,7 +7514,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "calcium-imaging;behavior",
+    "platform": ""
   },
   {
     "name": "DeepLabCut",
@@ -6229,7 +7537,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "LGPL-3.0",
+    "modality": "calcium-imaging;behavior",
+    "platform": "python"
   },
   {
     "name": "MiniAn",
@@ -6248,7 +7560,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "https://github.com/miniscope/minian",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "calcium-imaging;behavior",
+    "platform": "python"
   },
   {
     "name": "Sima",
@@ -6267,7 +7583,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "calcium-imaging;behavior",
+    "platform": ""
   },
   {
     "name": "SLEAP",
@@ -6286,7 +7606,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "calcium-imaging;behavior",
+    "platform": ""
   },
   {
     "name": "Suite2p",
@@ -6305,7 +7629,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "calcium-imaging;behavior",
+    "platform": "python"
   },
   {
     "name": "VAME",
@@ -6324,7 +7652,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "calcium-imaging;behavior",
+    "platform": ""
   },
   {
     "name": "AllenSDK",
@@ -6343,7 +7675,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "BIDS",
@@ -6362,7 +7698,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "CC-BY-4.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "DataJoint",
@@ -6381,7 +7721,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "https://github.com/datajoint/datajoint-python",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "heudiconv",
@@ -6400,7 +7744,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "Neurodata Without Borders",
@@ -6419,7 +7767,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NiBabel",
@@ -6438,7 +7790,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "pybids",
@@ -6457,7 +7813,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "BrainIAK",
@@ -6476,7 +7836,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri;connectomics",
+    "platform": "python"
   },
   {
     "name": "Connectome Workbench",
@@ -6495,7 +7859,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "Neurosynth",
@@ -6514,7 +7882,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "mri;connectomics",
+    "platform": "python"
   },
   {
     "name": "PyMVPA",
@@ -6533,7 +7905,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "connectomics",
+    "platform": "python"
   },
   {
     "name": "autoreject",
@@ -6552,7 +7928,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "eeg;meg",
+    "platform": ""
   },
   {
     "name": "Brainstorm",
@@ -6571,7 +7951,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "eeg;meg;fnirs",
+    "platform": "matlab"
   },
   {
     "name": "EEGLAB",
@@ -6590,7 +7974,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg;meg",
+    "platform": "matlab"
   },
   {
     "name": "ERPLAB",
@@ -6609,7 +7997,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "eeg;meg",
+    "platform": "matlab"
   },
   {
     "name": "FieldTrip",
@@ -6628,7 +8020,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "ieeg;eeg;meg",
+    "platform": "matlab"
   },
   {
     "name": "LSL",
@@ -6647,7 +8043,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg;meg",
+    "platform": ""
   },
   {
     "name": "MNE-Python",
@@ -6666,7 +8066,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "eeg;meg",
+    "platform": "python"
   },
   {
     "name": "OpenViBE",
@@ -6685,7 +8089,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg;meg",
+    "platform": ""
   },
   {
     "name": "YASA",
@@ -6704,7 +8112,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "eeg;meg",
+    "platform": "python"
   },
   {
     "name": "Bombcell",
@@ -6723,7 +8135,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "electrophysiology",
+    "platform": "jupyter"
   },
   {
     "name": "Elephant",
@@ -6742,7 +8158,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "electrophysiology;connectomics",
+    "platform": "python"
   },
   {
     "name": "Kilosort",
@@ -6761,7 +8181,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "Neo",
@@ -6780,7 +8204,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "Open Ephys",
@@ -6799,7 +8227,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "electrophysiology",
+    "platform": "cpp"
   },
   {
     "name": "Phy",
@@ -6818,7 +8250,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "PyNWB",
@@ -6837,7 +8273,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "SpikeGLX",
@@ -6856,7 +8296,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "SpikeInterface",
@@ -6875,7 +8319,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "spyglass",
@@ -6894,7 +8342,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "electrophysiology",
+    "platform": "jupyter"
   },
   {
     "name": "Trodes",
@@ -6913,7 +8365,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "expyriment",
@@ -6932,7 +8388,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "behavior",
+    "platform": "python"
   },
   {
     "name": "jsPsych",
@@ -6951,7 +8411,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "behavior",
+    "platform": "typescript"
   },
   {
     "name": "OpenSesame",
@@ -6970,7 +8434,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "PsychoPy",
@@ -6989,7 +8457,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "Psychtoolbox-3",
@@ -7008,7 +8480,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": "c"
   },
   {
     "name": "AFNI",
@@ -7027,7 +8503,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "fmri;mri",
+    "platform": "c"
   },
   {
     "name": "ANTS",
@@ -7046,7 +8526,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "cpp"
   },
   {
     "name": "ANTsPy",
@@ -7065,7 +8549,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "BrainChop",
@@ -7084,7 +8572,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "mri",
+    "platform": "javascript"
   },
   {
     "name": "C-PAC",
@@ -7103,7 +8595,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "LGPL-3.0",
+    "modality": "fmri;mri;connectomics",
+    "platform": "python"
   },
   {
     "name": "Clinica",
@@ -7122,7 +8618,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "dcm2niix",
@@ -7141,7 +8641,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "cpp"
   },
   {
     "name": "DIPY",
@@ -7160,7 +8664,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": "python"
   },
   {
     "name": "fMRIPrep",
@@ -7179,7 +8687,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "FreeSurfer",
@@ -7198,7 +8710,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "cpp"
   },
   {
     "name": "FSL",
@@ -7217,7 +8733,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "GIFT-Cloud",
@@ -7236,7 +8756,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "MRIQC",
@@ -7255,7 +8779,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri;mri",
+    "platform": "python"
   },
   {
     "name": "MRtrix3",
@@ -7274,7 +8802,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MPL-2.0",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": "cpp"
   },
   {
     "name": "Nilearn",
@@ -7293,7 +8825,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "NiMARE",
@@ -7312,7 +8848,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "Nipype",
@@ -7331,7 +8871,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "qsiprep",
@@ -7350,7 +8894,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "diffusion-mri;mri",
+    "platform": ""
   },
   {
     "name": "SPM",
@@ -7369,7 +8917,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-2.0",
+    "modality": "mri",
+    "platform": "matlab"
   },
   {
     "name": "TractSeg",
@@ -7388,7 +8940,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "Arbor",
@@ -7407,7 +8963,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "",
+    "platform": "cpp"
   },
   {
     "name": "BindsNET",
@@ -7426,7 +8986,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "AGPL-3.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "Brian2",
@@ -7445,7 +9009,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "DynaSim",
@@ -7464,7 +9032,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "HNN",
@@ -7483,7 +9055,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "eeg;meg",
+    "platform": "python"
   },
   {
     "name": "Jaxley",
@@ -7502,7 +9078,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "LFPy",
@@ -7521,7 +9101,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "electrophysiology",
+    "platform": "python"
   },
   {
     "name": "MOOSE",
@@ -7540,7 +9124,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Nengo",
@@ -7559,7 +9147,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "NEST",
@@ -7578,7 +9170,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-2.0",
+    "modality": "",
+    "platform": "cpp"
   },
   {
     "name": "neurolib",
@@ -7597,7 +9193,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "NEURON",
@@ -7616,7 +9216,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "PyNN",
@@ -7635,7 +9239,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "sPyNNaker",
@@ -7654,7 +9262,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "Dcode.AI",
@@ -7673,7 +9285,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "Neuroeconomics Lab",
@@ -7692,7 +9308,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "NeurIPS",
@@ -7711,7 +9331,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "3D Slicer",
@@ -7730,7 +9354,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "cpp"
   },
   {
     "name": "BrainSuite",
@@ -7749,7 +9377,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "diffusion-mri;mri",
+    "platform": ""
   },
   {
     "name": "CAT",
@@ -7768,7 +9400,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-2.0",
+    "modality": "mri",
+    "platform": "matlab"
   },
   {
     "name": "CONN",
@@ -7787,7 +9423,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;mri;connectomics",
+    "platform": "matlab"
   },
   {
     "name": "DSI Studio",
@@ -7806,7 +9446,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": "cpp"
   },
   {
     "name": "ITK-SNAP",
@@ -7825,7 +9469,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "mri",
+    "platform": "cpp"
   },
   {
     "name": "MRIcroGL",
@@ -7844,7 +9492,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "MRIcron",
@@ -7863,7 +9515,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "BrainNet Viewer",
@@ -7882,7 +9538,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "mri;connectomics",
+    "platform": ""
   },
   {
     "name": "Camino",
@@ -7901,7 +9561,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": ""
   },
   {
     "name": "Spinal Cord Toolbox",
@@ -7920,7 +9584,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "LGPL-3.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "Mindboggle",
@@ -7939,7 +9607,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "BrainVISA",
@@ -7958,7 +9630,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "pyAFQ",
@@ -7977,7 +9653,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-2-Clause",
+    "modality": "diffusion-mri;mri",
+    "platform": "python"
   },
   {
     "name": "AMICO",
@@ -7996,7 +9676,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "diffusion-mri;mri",
+    "platform": "cython"
   },
   {
     "name": "ExploreASL",
@@ -8015,7 +9699,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri",
+    "platform": "matlab"
   },
   {
     "name": "hMRI Toolbox",
@@ -8034,7 +9722,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-2.0",
+    "modality": "mri",
+    "platform": "matlab"
   },
   {
     "name": "FastSurfer",
@@ -8053,7 +9745,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "SynthSeg",
@@ -8072,7 +9768,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "TORTOISE",
@@ -8091,7 +9791,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "diffusion-mri;mri",
+    "platform": "cpp"
   },
   {
     "name": "NiftyReg",
@@ -8110,7 +9814,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "mri",
+    "platform": "c"
   },
   {
     "name": "CMTK",
@@ -8129,7 +9837,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "PALM",
@@ -8148,7 +9860,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "mri",
+    "platform": "matlab"
   },
   {
     "name": "tedana",
@@ -8167,7 +9883,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "LGPL-2.1",
+    "modality": "fmri;mri",
+    "platform": "python"
   },
   {
     "name": "Network-Based Statistic",
@@ -8186,7 +9906,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri;connectomics",
+    "platform": ""
   },
   {
     "name": "dMRIPrep",
@@ -8205,7 +9929,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "diffusion-mri;mri",
+    "platform": "python"
   },
   {
     "name": "sMRIPrep",
@@ -8224,7 +9952,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "QSIRecon",
@@ -8243,7 +9975,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": "python"
   },
   {
     "name": "XCP-D",
@@ -8262,7 +9998,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "fmri;mri;connectomics",
+    "platform": "python"
   },
   {
     "name": "NiBabies",
@@ -8281,7 +10021,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri;mri",
+    "platform": "python"
   },
   {
     "name": "HCP Pipelines",
@@ -8300,7 +10044,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "mri;connectomics",
+    "platform": "shell"
   },
   {
     "name": "BIDScoin",
@@ -8319,7 +10067,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "mri",
+    "platform": "python"
   },
   {
     "name": "NiiVue",
@@ -8338,7 +10090,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": "typescript"
   },
   {
     "name": "Surf Ice",
@@ -8357,7 +10113,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-2-Clause",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": ""
   },
   {
     "name": "TemplateFlow",
@@ -8376,7 +10136,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "Scalable Brain Atlas",
@@ -8395,7 +10159,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "ADNI",
@@ -8414,7 +10182,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "genomics",
+    "platform": ""
   },
   {
     "name": "ABIDE",
@@ -8433,7 +10205,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "OASIS",
@@ -8452,7 +10228,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "IXI Dataset",
@@ -8471,7 +10251,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "1000 Functional Connectomes Project",
@@ -8490,7 +10274,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;connectomics",
+    "platform": ""
   },
   {
     "name": "brainlife.io",
@@ -8509,7 +10297,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NeuroDebian",
@@ -8528,7 +10320,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "shenmeyisi.me",
@@ -8547,7 +10343,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "OBrian",
@@ -8566,7 +10366,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "ieeg;eeg;meg;fnirs;fmri",
+    "platform": "python"
   },
   {
     "name": "Braindecode",
@@ -8585,7 +10389,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "BSD-3-Clause",
+    "modality": "eeg;meg",
+    "platform": "python"
   },
   {
     "name": "Universal Brain",
@@ -8604,7 +10412,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "ieeg;eeg;meg;fnirs;fmri",
+    "platform": "jupyter"
   },
   {
     "name": "Brain-OF",
@@ -8623,7 +10435,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "eeg;meg;fmri",
+    "platform": "python"
   },
   {
     "name": "BrainOmni",
@@ -8642,7 +10458,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg;meg",
+    "platform": "jupyter"
   },
   {
     "name": "BrainLM",
@@ -8661,7 +10481,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "fmri",
+    "platform": "jupyter"
   },
   {
     "name": "Brain-JEPA",
@@ -8680,7 +10504,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "CortexMAE",
@@ -8699,7 +10527,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri",
+    "platform": "jupyter"
   },
   {
     "name": "NeuroSTORM",
@@ -8718,7 +10550,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "Omni-fMRI",
@@ -8737,7 +10573,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "SwiFT",
@@ -8756,7 +10596,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "NeuroMamba",
@@ -8775,7 +10619,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "fmri;mri",
+    "platform": "python"
   },
   {
     "name": "BrainGFM",
@@ -8794,7 +10642,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "fMRI-LM",
@@ -8813,7 +10665,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "Brain-Semantoks",
@@ -8832,7 +10688,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "Brain-DiT",
@@ -8851,7 +10711,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "diffusion-mri;fmri",
+    "platform": "python"
   },
   {
     "name": "BrainMass",
@@ -8870,7 +10734,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;connectomics",
+    "platform": "python"
   },
   {
     "name": "BrainSymphony",
@@ -8889,7 +10757,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "fmri;connectomics",
+    "platform": "python"
   },
   {
     "name": "Brain Harmony",
@@ -8908,7 +10780,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "MnemoDyn",
@@ -8927,7 +10803,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "TABLeT",
@@ -8946,7 +10826,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "BENDR",
@@ -8965,7 +10849,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "BIOT",
@@ -8984,7 +10872,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "LaBraM",
@@ -9003,7 +10895,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "LaBraM at Scale",
@@ -9022,7 +10918,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "NeuroLM",
@@ -9041,7 +10941,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "EEGPT",
@@ -9060,7 +10964,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "CBraMod",
@@ -9079,7 +10987,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "EEGMamba",
@@ -9098,7 +11010,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "NeuroGPT",
@@ -9117,7 +11033,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "GPL-3.0",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "CodeBrain",
@@ -9136,7 +11056,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "BrainPro",
@@ -9155,7 +11079,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "BrainCodes",
@@ -9174,7 +11102,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "REVE",
@@ -9193,7 +11125,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "LUNA",
@@ -9212,7 +11148,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "LEGEND",
@@ -9231,7 +11171,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "SPOTR",
@@ -9250,7 +11194,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "ieeg;eeg",
+    "platform": "python"
   },
   {
     "name": "LEAF",
@@ -9269,7 +11217,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "NeuroRVQ",
@@ -9288,7 +11240,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "MENDR",
@@ -9307,7 +11263,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "ieeg;eeg",
+    "platform": "python"
   },
   {
     "name": "HEAR",
@@ -9326,7 +11286,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "MIND-EEG",
@@ -9345,7 +11309,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "EEG-X",
@@ -9364,7 +11332,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "eeg",
+    "platform": "jupyter"
   },
   {
     "name": "LEAD",
@@ -9383,7 +11355,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "jupyter"
   },
   {
     "name": "OmniEEG",
@@ -9402,7 +11378,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "SingLEM",
@@ -9421,7 +11401,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "DenoLEM",
@@ -9440,7 +11424,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "SPERA",
@@ -9459,7 +11447,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "EEGDM",
@@ -9478,7 +11470,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "eeg;diffusion-mri",
+    "platform": "python"
   },
   {
     "name": "LingSante-Pulse",
@@ -9497,7 +11493,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "python"
   },
   {
     "name": "EEG-VJEPA",
@@ -9516,7 +11516,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "EEG-FM Masking",
@@ -9535,7 +11539,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "eeg",
+    "platform": "python"
   },
   {
     "name": "Mantis",
@@ -9554,7 +11562,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "eeg",
+    "platform": "jupyter"
   },
   {
     "name": "BrainBERT",
@@ -9573,7 +11585,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "ieeg",
+    "platform": "jupyter"
   },
   {
     "name": "Brant",
@@ -9592,7 +11608,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "Apache-2.0",
+    "modality": "ieeg",
+    "platform": ""
   },
   {
     "name": "PopT",
@@ -9611,7 +11631,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "ieeg",
+    "platform": "python"
   },
   {
     "name": "BaRISTA",
@@ -9630,7 +11654,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "other",
+    "modality": "ieeg",
+    "platform": "python"
   },
   {
     "name": "MEG-GPT",
@@ -9649,7 +11677,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "meg",
+    "platform": "python"
   },
   {
     "name": "Neuralace",
@@ -9668,7 +11700,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "eeg",
+    "platform": ""
   },
   {
     "name": "F-BERT",
@@ -9687,7 +11723,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "fmri;connectomics",
+    "platform": ""
   },
   {
     "name": "Introduction to Neural Computation",
@@ -9706,7 +11746,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Introduction to Computational Neuroscience",
@@ -9725,7 +11769,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "NPTEL Computational Neuroscience",
@@ -9744,7 +11792,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cajal Course in Computational Neuroscience",
@@ -9763,7 +11815,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuroscience for Machine Learners",
@@ -9782,7 +11838,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "Machine Learning for Neuroscience",
@@ -9801,7 +11861,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": "jupyter"
   },
   {
     "name": "Advanced Neural Data Analysis",
@@ -9820,7 +11884,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "Intro to Neural Spike Analysis in Python",
@@ -9839,7 +11907,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "electrophysiology",
+    "platform": ""
   },
   {
     "name": "DartBrains",
@@ -9858,7 +11930,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": "python"
   },
   {
     "name": "NI-edu",
@@ -9877,7 +11953,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "MIT",
+    "modality": "fmri",
+    "platform": "jupyter"
   },
   {
     "name": "Practice and Theory of Brain Imaging",
@@ -9896,7 +11976,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
   },
   {
     "name": "Whole-Brain Modelling",
@@ -9915,7 +11999,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "connectomics",
+    "platform": ""
   },
   {
     "name": "Neuroimaging Connectomics",
@@ -9934,7 +12022,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "diffusion-mri;fmri;mri;connectomics",
+    "platform": ""
   },
   {
     "name": "Essentials of Neuroscience with MATLAB",
@@ -9953,7 +12045,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Computational Cognitive Neuroscience (Edinburgh)",
@@ -9972,7 +12068,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Computational Psychiatry Course",
@@ -9991,7 +12091,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Principles of fMRI 1",
@@ -10010,7 +12114,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "fmri",
+    "platform": ""
   },
   {
     "name": "Principles of fMRI 2",
@@ -10029,7 +12137,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "fmri;connectomics",
+    "platform": ""
   },
   {
     "name": "Introduction to Neurohacking in R",
@@ -10048,7 +12160,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
   },
   {
     "name": "EEG and MEG Analysis with MNE",
@@ -10067,7 +12183,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "eeg;meg;connectomics",
+    "platform": ""
   },
   {
     "name": "Bing Wen Brunton",
@@ -10086,7 +12206,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@bingsbrain"
+    "youtubeUrl": "https://www.youtube.com/@bingsbrain",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Huberman Lab",
@@ -10105,7 +12229,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@hubermanlab"
+    "youtubeUrl": "https://www.youtube.com/@hubermanlab",
+    "access": "free",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Neuroscientifically Challenged",
@@ -10124,7 +12252,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@neurochallenged"
+    "youtubeUrl": "https://www.youtube.com/@neurochallenged",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neuro Transmissions",
@@ -10143,7 +12275,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@neurotransmissions"
+    "youtubeUrl": "https://www.youtube.com/@neurotransmissions",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "BrainCraft",
@@ -10162,7 +12298,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@braincraft"
+    "youtubeUrl": "https://www.youtube.com/@braincraft",
+    "access": "free",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "BrainFacts.org",
@@ -10181,7 +12321,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@BrainFactsorg"
+    "youtubeUrl": "https://www.youtube.com/@BrainFactsorg",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Soton Brain Hub",
@@ -10200,7 +12344,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UC-_JaCxgqtv-4ugFhpPYkZg"
+    "youtubeUrl": "https://www.youtube.com/channel/UC-_JaCxgqtv-4ugFhpPYkZg",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "MITCBMM",
@@ -10219,7 +12367,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@MITCBMM"
+    "youtubeUrl": "https://www.youtube.com/@MITCBMM",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Neural Reckoning",
@@ -10238,7 +12390,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@neuralreckoning"
+    "youtubeUrl": "https://www.youtube.com/@neuralreckoning",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Open Neuromorphic",
@@ -10257,7 +12413,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@openneuromorphic"
+    "youtubeUrl": "https://www.youtube.com/@openneuromorphic",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cellular Mechanisms of Brain Function",
@@ -10276,7 +12436,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UCmB_Ytx1-QmOE52Ch5QjFIA"
+    "youtubeUrl": "https://www.youtube.com/channel/UCmB_Ytx1-QmOE52Ch5QjFIA",
+    "access": "free",
+    "license": "",
+    "modality": "behavior",
+    "platform": ""
   },
   {
     "name": "Brain Inspired",
@@ -10295,7 +12459,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UCZCA4LUirmPL61KHeUC0YRQ"
+    "youtubeUrl": "https://www.youtube.com/channel/UCZCA4LUirmPL61KHeUC0YRQ",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brain Science Podcast with Ginger Campbell",
@@ -10314,7 +12482,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/c/BrainSciencePodcast"
+    "youtubeUrl": "https://www.youtube.com/c/BrainSciencePodcast",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Brain Matters",
@@ -10333,7 +12505,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UCXm-dlQiyj7tF4ob8QIxMgw"
+    "youtubeUrl": "https://www.youtube.com/channel/UCXm-dlQiyj7tF4ob8QIxMgw",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Sense of Mind",
@@ -10352,7 +12528,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@senseofmindshow"
+    "youtubeUrl": "https://www.youtube.com/@senseofmindshow",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "The Transmitter",
@@ -10371,7 +12551,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@The_Transmitter/"
+    "youtubeUrl": "https://www.youtube.com/@The_Transmitter/",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "World Wide Neuro",
@@ -10390,7 +12574,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/@WorldWideNeuro"
+    "youtubeUrl": "https://www.youtube.com/@WorldWideNeuro",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Kavli Institute for Systems Neuroscience",
@@ -10409,7 +12597,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/c/KavliInstituteforSystemsNeuroscience"
+    "youtubeUrl": "https://www.youtube.com/c/KavliInstituteforSystemsNeuroscience",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "INCF",
@@ -10428,7 +12620,11 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/INCForg"
+    "youtubeUrl": "https://www.youtube.com/INCForg",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
   },
   {
     "name": "Cognitive Neuroscience Compendium",
@@ -10447,6 +12643,240 @@
     "linkedinUrl": "",
     "instagramUrl": "",
     "twitterUrl": "",
-    "youtubeUrl": "https://www.youtube.com/channel/UCF44YYwYYn1CUAcLuk-rhZA"
+    "youtubeUrl": "https://www.youtube.com/channel/UCF44YYwYYn1CUAcLuk-rhZA",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
+  },
+  {
+    "name": "SPM Course for MRI",
+    "id": "spm-course-mri",
+    "description": "UCL course on MRI and fMRI experimental design, preprocessing, VBM, GLM statistics and dynamic causal modelling with SPM",
+    "city": "London",
+    "country": "UK",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "spm-course-mri",
+    "url": "https://www.fil.ion.ucl.ac.uk/spm/docs/courses/fmri_vbm/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "fmri;mri",
+    "platform": ""
+  },
+  {
+    "name": "FSL Course",
+    "id": "fsl-course",
+    "description": "Oxford course combining lectures and hands-on practicals for structural, functional and diffusion MRI analysis with FSL",
+    "city": "Oxford",
+    "country": "UK",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "fsl-course",
+    "url": "https://pages.fmrib.ox.ac.uk/fslcourse/website/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "diffusion-mri;mri",
+    "platform": ""
+  },
+  {
+    "name": "AFNI Training Bootcamp",
+    "id": "afni-training-bootcamp",
+    "description": "MIT OpenCourseWare bootcamp introducing AFNI workflows for processing, quality control and statistical analysis of fMRI data",
+    "city": "Cambridge",
+    "country": "USA",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "afni-training-bootcamp",
+    "url": "https://ocw.mit.edu/courses/res-9-006-afni-training-bootcamp-spring-2018/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "fmri",
+    "platform": ""
+  },
+  {
+    "name": "CONN Workshop",
+    "id": "conn-workshop",
+    "description": "Fifteen-week online workshop on functional connectivity MRI preprocessing, denoising, connectivity estimation and statistical inference with CONN",
+    "city": "",
+    "country": "",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "conn-workshop",
+    "url": "https://courses.conn-toolbox.org/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "",
+    "license": "",
+    "modality": "mri;connectomics",
+    "platform": ""
+  },
+  {
+    "name": "Teach Yourself FreeSurfer",
+    "id": "teach-yourself-freesurfer",
+    "description": "Self-paced FreeSurfer curriculum covering cortical reconstruction, group analysis, ROI analysis, longitudinal analysis and multimodal imaging",
+    "city": "Boston",
+    "country": "USA",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "teach-yourself-freesurfer",
+    "url": "https://freesurfer.net/fswiki/TeachYourselfFreeSurfer",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "",
+    "platform": ""
+  },
+  {
+    "name": "HCP Course: Exploring the Human Connectome",
+    "id": "hcp-course-exploring-human-connectome",
+    "description": "Intensive Human Connectome Project training in multimodal MRI acquisition, preprocessing pipelines, analysis and visualization",
+    "city": "",
+    "country": "",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "hcp-course-exploring-human-connectome",
+    "url": "https://store.humanconnectome.org/courses/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "freemium",
+    "license": "",
+    "modality": "mri;connectomics",
+    "platform": ""
+  },
+  {
+    "name": "Foundations of Neuroimaging",
+    "id": "foundations-of-neuroimaging",
+    "description": "UCSD online course of 58 lectures covering MRI physics, pulse sequences, fMRI, diffusion imaging and neuroimaging methods",
+    "city": "San Diego",
+    "country": "USA",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "foundations-of-neuroimaging",
+    "url": "https://pages.ucsd.edu/~msereno/neuroimaging/lectures.html",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "diffusion-mri;fmri;mri",
+    "platform": ""
+  },
+  {
+    "name": "Neuroimaging Analysis within R",
+    "id": "neuroimaging-analysis-r",
+    "description": "Short course materials for MRI visualization, registration, segmentation, normalization, lesion segmentation and harmonization in R",
+    "city": "Baltimore",
+    "country": "USA",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "neuroimaging-analysis-r",
+    "url": "https://johnmuschelli.com/imaging_in_r/index.html",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri",
+    "platform": ""
+  },
+  {
+    "name": "ABCD-ReproNim Course",
+    "id": "abcd-repronim-course",
+    "description": "Free semester-long virtual course on responsible, reproducible analysis of ABCD Study neuroimaging and behavioural data",
+    "city": "",
+    "country": "",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "abcd-repronim-course",
+    "url": "https://www.abcd-repronim.org/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "free",
+    "license": "",
+    "modality": "mri;behavior",
+    "platform": ""
+  },
+  {
+    "name": "DIPY Workshop",
+    "id": "dipy-workshop",
+    "description": "Five-day online workshop covering structural and diffusion MRI preprocessing, reconstruction, tractography and analytics with DIPY",
+    "city": "",
+    "country": "",
+    "category": "Education",
+    "subcategory": "Textbooks & Courses",
+    "status": "unknown",
+    "lastVerified": "2026-12-28",
+    "type": "Course",
+    "slug": "dipy-workshop",
+    "url": "https://workshop.dipy.org/",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "twitterUrl": "",
+    "youtubeUrl": "",
+    "access": "paid",
+    "license": "",
+    "modality": "diffusion-mri;mri;connectomics",
+    "platform": ""
   }
 ]

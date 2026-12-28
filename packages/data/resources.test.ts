@@ -10,7 +10,7 @@ import {
 } from './resources.ts';
 
 const HEADER =
-  'name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url';
+  'name,id,description,city,country,category,subcategory,status,last_verified,url,github_url,linkedin_url,instagram_url,twitter_url,youtube_url,access,license,modality,platform';
 
 const row = (overrides: Partial<Record<string, string>> = {}): string => {
   const cols: Record<string, string> = {
@@ -29,6 +29,10 @@ const row = (overrides: Partial<Record<string, string>> = {}): string => {
     instagram_url: '',
     twitter_url: '',
     youtube_url: '',
+    access: 'free',
+    license: 'MIT',
+    modality: 'eeg;meg',
+    platform: 'python',
     ...overrides,
   };
   return [
@@ -47,6 +51,10 @@ const row = (overrides: Partial<Record<string, string>> = {}): string => {
     cols.instagram_url,
     cols.twitter_url,
     cols.youtube_url,
+    cols.access,
+    cols.license,
+    cols.modality,
+    cols.platform,
   ].join(',');
 };
 
@@ -73,6 +81,14 @@ describe('parseResources', () => {
     );
     assert.equal(item.status, 'active');
     assert.equal(item.lastVerified, '2025-01-15');
+  });
+
+  it('maps decision metadata columns', () => {
+    const [item] = parseResources(`${HEADER}\n${row()}`);
+    assert.equal(item.access, 'free');
+    assert.equal(item.license, 'MIT');
+    assert.equal(item.modality, 'eeg;meg');
+    assert.equal(item.platform, 'python');
   });
 
   it('throws when a required column is missing', () => {
