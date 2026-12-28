@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-406-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-450-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **406** resources | **13** categories | **17** types | **23** countries |
+| **450** resources | **13** categories | **17** types | **23** countries |
 
 ## Explore categories
 
@@ -29,16 +29,16 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [BCI](#bci) | 15 |
 | [Biotech](#biotech) | 21 |
 | [Books & Papers](#books--papers) | 70 |
-| [Data & Repositories](#data--repositories) | 21 |
-| [Education](#education) | 87 |
+| [Data & Repositories](#data--repositories) | 29 |
+| [Education](#education) | 88 |
 | [Journals & Societies](#journals--societies) | 28 |
 | [Neuroethics / Policy](#neuroethics--policy) | 4 |
 | [Neuroimaging](#neuroimaging) | 12 |
 | [Neurotechnology](#neurotechnology) | 19 |
-| [Open Science & Funding](#open-science--funding) | 11 |
+| [Open Science & Funding](#open-science--funding) | 12 |
 | [Pharma](#pharma) | 17 |
 | [Research Institutes](#research-institutes) | 14 |
-| [Software](#software) | 87 |
+| [Software](#software) | 121 |
 
 ## Featured collections
 
@@ -248,6 +248,11 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[OpenNeuro](https://openneuro.org)** — Free repository for BIDS-compliant neuroimaging datasets · _Stanford, USA_ · [GitHub](https://github.com/OpenNeuroOrg)
 - **[OpenNeuro Datasets](https://github.com/OpenNeuroDatasets/)** — Community repository of shared datasets on the OpenNeuro platform · _Stanford, USA_ · [GitHub](https://github.com/OpenNeuroDatasets/)
 - **[PhysioNet](https://physionet.org/)** — Open repository of physiological signals and clinical data for computational physiology research · _Boston, USA_
+- **[ADNI](https://adni.loni.usc.edu/)** — Longitudinal multimodal imaging, clinical, biomarker and genetic data for Alzheimer's disease research · _Los Angeles, USA_
+- **[ABIDE](https://fcon_1000.projects.nitrc.org/indi/abide/)** — Multisite collection of resting-state fMRI, structural MRI and phenotypic data for autism research · _New York, USA_
+- **[OASIS](https://sites.wustl.edu/oasisbrains/)** — Open access series of cross-sectional and longitudinal brain MRI datasets · _Saint Louis, USA_
+- **[IXI Dataset](https://brain-development.org/ixi-dataset/)** — Nearly 600 multimodal MRI scans from healthy volunteers collected at three London hospitals · _London, UK_
+- **[1000 Functional Connectomes Project](https://fcon_1000.projects.nitrc.org/)** — Open multisite resting-state fMRI data-sharing project for functional connectomics · _New York, USA_
 
 ### Repositories
 
@@ -258,6 +263,9 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[NeuroMorpho](https://neuromorpho.org)** — Curated repository of digitally reconstructed neuron morphologies · _Ashburn, USA_
 - **[OpenWorm](https://openworm.org)** — Open project simulating the C. elegans nervous system · _Global, Worldwide_
 - **[Whole Brain Catalog](https://wholebraincatalog.org)** — Virtual catalog of a complete mouse brain with registered data · _Los Angeles, USA_
+- **[TemplateFlow](https://www.templateflow.org/)** — Version-controlled archive of brain templates and atlases for human and nonhuman neuroimaging · [GitHub](https://github.com/templateflow/templateflow)
+- **[Scalable Brain Atlas](https://scalablebrainatlas.incf.org/)** — Interactive web atlas viewer providing access to brain parcellations across species
+- **[NeuroDebian](https://neuro.debian.net/)** — Debian/Ubuntu package repository for neuroscience research software · [GitHub](https://github.com/neurodebian/neurodebian)
 
 ## Education
 
@@ -368,6 +376,10 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Neuroscience Online](https://neuroscienceonline.org)** — Open-access electronic textbook and interactive courseware in neuroscience · _Houston, USA_
 - **[neuroscience_tutorials](https://github.com/wmvanvliet/neuroscience_tutorials)** — Python/Jupyter tutorials for neuroscience students (EEG, ERP, RSA, BCI) · _Davis, USA_ · [GitHub](https://github.com/wmvanvliet/neuroscience_tutorials)
 - **[Understanding the Brain](https://www.coursera.org/learn/neurobiology)** — University of Chicago Coursera course on neurobiology of everyday life: sensation, action and neurological disorders · _Chicago, USA_
+
+### Learning Resources
+
+- **[shenmeyisi.me](https://shenmeyisi.me/)** — Public-facing explainers on déjà vu, memory, sleep science and epilepsy auras
 
 ## Journals & Societies
 
@@ -482,6 +494,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[IEEE BRAIN](https://brain.ieee.org/)** — IEEE initiative developing standards and policy for neurotechnology and brain-computer interfaces · _New York, USA_
 - **[International Brain Initiative](https://www.thebraininitiative.org/)** — Global network coordinating brain research programmes and data sharing across countries · _Worldwide, Worldwide_
 - **[Protocols.io](https://www.protocols.io/)** — Open platform for creating, sharing and running scientific protocols · _Austin, USA_
+- **[brainlife.io](https://brainlife.io/)** — Open cloud platform for analyzing, sharing and publishing neuroscience data and derivatives · _Austin, USA_ · [GitHub](https://github.com/brainlife)
 
 ## Pharma
 
@@ -564,6 +577,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Neurodata Without Borders](https://nwb.org)** — Open standard data format for cellular neurophysiology · _Berkeley, USA_ · [GitHub](https://github.com/NeurodataWithoutBorders/nwb)
 - **[NiBabel](https://nipy.org/nibabel/)** — Read/write access to common neuroimaging file formats (NIfTI, ANALYZE, GIFTI) · _Cambridge, UK_ · [GitHub](https://github.com/nipy/nibabel)
 - **[pybids](https://bids-standard.github.io/pybids/)** — Python tools for querying and manipulating datasets formatted to the BIDS standard · _Stanford, USA_ · [GitHub](https://github.com/bids-standard/pybids)
+- **[BIDScoin](https://bidscoin.readthedocs.io/)** — Python application suite for converting raw neuroimaging data to BIDS · _Nijmegen, Netherlands_ · [GitHub](https://github.com/Donders-Institute/bidscoin)
 
 ### Decoding & Connectomics
 
@@ -617,7 +631,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[dcm2niix](https://github.com/rordenlab/dcm2niix)** — Command-line DICOM to NIfTI conversion tool for neuroimaging data · _Halifax, Canada_ · [GitHub](https://github.com/rordenlab/dcm2niix)
 - **[DIPY](https://dipy.org)** — Python library for diffusion MRI processing and tractography · _Santa Cruz, USA_ · [GitHub](https://github.com/dipy/dipy)
 - **[fMRIPrep](https://fmriprep.org)** — Robust preprocessing pipeline for fMRI data (nipreps) · _Philadelphia, USA_ · [GitHub](https://github.com/nipreps/fmriprep)
-- **[FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurfer)** — Automated brain MRI segmentation and cortical surface reconstruction · _Boston, USA_ · [GitHub](https://github.com/freesurfer/freesurfer)
+- **[FreeSurfer](https://surfer.nmr.mgh.harvard.edu/)** — Automated brain MRI segmentation and cortical surface reconstruction · _Boston, USA_ · [GitHub](https://github.com/freesurfer/freesurfer)
 - **[FSL](https://fsl.fmrib.ox.ac.uk/fsl/)** — FMRIB Software Library — neuroimaging analysis tools · _Oxford, UK_ · [GitHub](https://github.com/andersonwinkler/FSL)
 - **[GIFT-Cloud](https://www.nitrc.org/projects/giftci/)** — GIFT parcellation and ICA analysis for fMRI · _Frankfurt, Germany_
 - **[MRIQC](https://github.com/nipreps/mriqc)** — Automated quality control for structural and functional MRI · _Philadelphia, USA_ · [GitHub](https://github.com/nipreps/mriqc)
@@ -628,6 +642,39 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[qsiprep](https://qsiprep.readthedocs.io)** — Preprocessing pipeline for diffusion MRI data (nipreps) · _Philadelphia, USA_ · [GitHub](https://github.com/nipreps/qsiprep)
 - **[SPM](https://www.fil.ion.ucl.ac.uk/spm/)** — Statistical Parametric Mapping — MATLAB neuroimaging analysis · _London, UK_ · [GitHub](https://github.com/spm/spm)
 - **[TractSeg](https://github.com/MIC-DKFZ/TractSeg)** — Deep-learning tool for white-matter bundle segmentation · _Heidelberg, Germany_ · [GitHub](https://github.com/MIC-DKFZ/TractSeg)
+- **[3D Slicer](https://slicer.org/)** — Free open-source platform for visualization, segmentation, registration and analysis of medical images · [GitHub](https://github.com/Slicer/Slicer)
+- **[BrainSuite](https://brainsuite.org/)** — Open-source MRI processing suite for cortical surface extraction, segmentation and diffusion analysis · _Los Angeles, USA_
+- **[CAT](https://neuro-jena.github.io/cat/)** — SPM toolbox for voxel-, surface- and region-based morphometry of structural MRI · _Jena, Germany_ · [GitHub](https://github.com/ChristianGaser/cat12)
+- **[CONN](https://web.conn-toolbox.org/)** — SPM-based toolbox for functional connectivity analysis of task and resting-state fMRI · _Boston, USA_ · [GitHub](https://github.com/alfnie/conn)
+- **[DSI Studio](https://dsi-studio.labsolver.org/)** — Diffusion MRI reconstruction, tractography and connectome analysis software · _Pittsburgh, USA_ · [GitHub](https://github.com/frankyeh/DSI-Studio)
+- **[ITK-SNAP](https://www.itksnap.org/pmwiki/pmwiki.php)** — Interactive application for segmenting structures in 3D and 4D biomedical images · _Philadelphia, USA_ · [GitHub](https://github.com/pyushkevich/itksnap)
+- **[MRIcroGL](https://www.nitrc.org/projects/mricrogl/)** — Cross-platform application for voxel-based neuroimaging visualization, overlays and regions of interest · _Columbia, USA_ · [GitHub](https://github.com/rordenlab/MRIcroGL)
+- **[MRIcron](https://www.nitrc.org/projects/mricron/)** — Cross-platform NIfTI image viewer with lesion drawing and legacy DICOM conversion tools · _Columbia, USA_ · [GitHub](https://github.com/neurolabusc/MRIcron)
+- **[BrainNet Viewer](https://www.nitrc.org/projects/bnv/)** — MATLAB and Python application for visualizing brain networks, surfaces, atlases and connectivity matrices · _Beijing, China_ · [GitHub](https://github.com/mingruixia/BrainNet-Viewer)
+- **[Camino](https://sourceforge.net/projects/camino/)** — Open-source toolkit for diffusion MRI simulation, reconstruction and tractography · _London, UK_
+- **[Spinal Cord Toolbox](https://spinalcordtoolbox.com/)** — Open-source command-line tools for processing and analyzing spinal cord MRI data · _Montreal, Canada_ · [GitHub](https://github.com/spinalcordtoolbox/spinalcordtoolbox)
+- **[Mindboggle](https://mindboggle.info/)** — Open-source platform for automated anatomical labeling and shape analysis of human brain MRI · [GitHub](https://github.com/nipy/mindboggle)
+- **[BrainVISA](https://brainvisa.info/)** — Modular neuroimaging software platform for mass data analysis and interactive 3D visualization · _Gif-sur-Yvette, France_ · [GitHub](https://github.com/brainvisa)
+- **[pyAFQ](https://tractometry.org/pyAFQ/)** — Python pipeline for automated fiber quantification and tractometry in diffusion MRI · _Seattle, USA_ · [GitHub](https://github.com/tractometry/pyAFQ)
+- **[AMICO](https://github.com/daducci/AMICO)** — Framework for accelerated microstructure imaging model fitting in diffusion MRI · _Verona, Italy_ · [GitHub](https://github.com/daducci/AMICO)
+- **[ExploreASL](https://www.exploreasl.org/)** — Pipeline and toolbox for processing arterial spin labeling perfusion MRI · _Amsterdam, Netherlands_ · [GitHub](https://github.com/ExploreASL/ExploreASL)
+- **[hMRI Toolbox](https://hmri-group.github.io/hMRI-toolbox/)** — SPM toolbox for quantitative MRI parameter mapping and in vivo histology · _Leipzig, Germany_ · [GitHub](https://github.com/hMRI-group/hMRI-toolbox)
+- **[FastSurfer](https://deep-mi.org/research/fastsurfer/)** — Deep-learning pipeline for rapid brain MRI segmentation and cortical surface reconstruction · _Bonn, Germany_ · [GitHub](https://github.com/Deep-MI/FastSurfer)
+- **[SynthSeg](https://freesurfer.net/fswiki/SynthSeg)** — Deep-learning tool for segmentation of brain MRI scans across contrasts and resolutions · [GitHub](https://github.com/BBillot/SynthSeg)
+- **[TORTOISE](https://tortoisedti.nichd.nih.gov/)** — NIH software package for diffusion MRI preprocessing, tensor fitting and distortion correction · _Bethesda, USA_ · [GitHub](https://github.com/eurotomania/TORTOISEV4)
+- **[NiftyReg](https://github.com/KCL-BMEIS/niftyreg)** — Command-line tools for rigid, affine and nonlinear medical image registration · _London, UK_ · [GitHub](https://github.com/KCL-BMEIS/niftyreg)
+- **[CMTK](https://www.nitrc.org/projects/cmtk/)** — Toolkit for biomedical image registration, correction, segmentation and morphometry
+- **[PALM](https://fsl.fmrib.ox.ac.uk/fsl/docs/statistics/palm/)** — Permutation inference tool for linear models in neuroimaging and non-imaging data · _Oxford, UK_ · [GitHub](https://github.com/andersonwinkler/PALM)
+- **[tedana](https://tedana.readthedocs.io/)** — Python library for TE-dependent denoising of multi-echo fMRI data · [GitHub](https://github.com/ME-ICA/tedana)
+- **[Network-Based Statistic](https://www.nitrc.org/projects/nbs/)** — MATLAB toolbox for network-based statistical inference on brain connectivity matrices · _Melbourne, Australia_
+- **[dMRIPrep](https://www.nipreps.org/dmriprep/)** — Preprocessing pipeline for diffusion MRI data following the NiPreps framework · [GitHub](https://github.com/nipreps/dmriprep)
+- **[sMRIPrep](https://www.nipreps.org/smriprep/)** — Structural MRI preprocessing pipeline for anatomical images in the NiPreps framework · [GitHub](https://github.com/nipreps/smriprep)
+- **[QSIRecon](https://qsirecon.readthedocs.io/)** — Reconstruction workflows for tractography, tractometry and connectivity from preprocessed diffusion MRI · _Philadelphia, USA_ · [GitHub](https://github.com/PennLINC/qsirecon)
+- **[XCP-D](https://xcp-d.readthedocs.io/)** — Postprocessing pipeline producing denoised BOLD data and functional connectivity derivatives · _Philadelphia, USA_ · [GitHub](https://github.com/PennLINC/xcp_d)
+- **[NiBabies](https://nibabies.readthedocs.io/)** — NiPreps pipeline for anatomical and functional MRI preprocessing in infants · [GitHub](https://github.com/nipreps/nibabies)
+- **[HCP Pipelines](https://www.humanconnectome.org/software/hcp-mr-pipelines/)** — Processing pipelines implementing the Human Connectome Project minimal preprocessing workflows · _Saint Louis, USA_ · [GitHub](https://github.com/Washington-University/HCPpipelines)
+- **[NiiVue](https://niivue.com/)** — Browser-based medical imaging viewer for volumes, surfaces, tractography and connectomes · _Columbia, USA_ · [GitHub](https://github.com/niivue/mono)
+- **[Surf Ice](https://www.nitrc.org/projects/surfice/)** — Surface renderer for neuroimaging meshes, tractography streamlines and connectomes · _Columbia, USA_ · [GitHub](https://github.com/neurolabusc/surf-ice)
 
 ### Neural Simulation
 
