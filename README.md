@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-510-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-530-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **510** resources | **13** categories | **17** types | **23** countries |
+| **530** resources | **13** categories | **17** types | **24** countries |
 
 ## Explore categories
 
@@ -30,7 +30,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Biotech](#biotech) | 21 |
 | [Books & Papers](#books--papers) | 70 |
 | [Data & Repositories](#data--repositories) | 29 |
-| [Education](#education) | 88 |
+| [Education](#education) | 108 |
 | [Journals & Societies](#journals--societies) | 28 |
 | [Neuroethics / Policy](#neuroethics--policy) | 4 |
 | [Neuroimaging](#neuroimaging) | 12 |
@@ -377,6 +377,26 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Neuroscience Online](https://neuroscienceonline.org)** — Open-access electronic textbook and interactive courseware in neuroscience · _Houston, USA_
 - **[neuroscience_tutorials](https://github.com/wmvanvliet/neuroscience_tutorials)** — Python/Jupyter tutorials for neuroscience students (EEG, ERP, RSA, BCI) · _Davis, USA_ · [GitHub](https://github.com/wmvanvliet/neuroscience_tutorials)
 - **[Understanding the Brain](https://www.coursera.org/learn/neurobiology)** — University of Chicago Coursera course on neurobiology of everyday life: sensation, action and neurological disorders · _Chicago, USA_
+- **[Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/)** — MIT OpenCourseWare course introducing quantitative models of neurons, networks, inference and neural data analysis · _Cambridge, USA_
+- **[Introduction to Computational Neuroscience](https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/)** — MIT OpenCourseWare course on mathematical neural coding, dynamics, information theory and reinforcement learning · _Cambridge, USA_
+- **[NPTEL Computational Neuroscience](https://nptel.ac.in/courses/102105100)** — Twelve-week IIT Kharagpur course on quantitative models of neuronal activity, information representation and plasticity · _Kharagpur, India_
+- **[Cajal Course in Computational Neuroscience](https://training.incf.org/course/cajal-course-computational-neuroscience)** — Lecture and tutorial series covering central methods in modern computational neuroscience and neural data analysis
+- **[Neuroscience for Machine Learners](https://neuro4ml.github.io/)** — Free Imperial College course introducing neuroscience concepts to machine-learning researchers with videos and exercises · _London, UK_ · [GitHub](https://github.com/neuro4ml/neuro4ml.github.io)
+- **[Machine Learning for Neuroscience](https://ml4ns.github.io/)** — Imperial College course on supervised, unsupervised and deep-learning methods for neuroscience data · _London, UK_ · [GitHub](https://github.com/ml4ns/ml4ns.github.io)
+- **[Advanced Neural Data Analysis](https://learn.ibots-bonn.de/docs/anda-course/)** — Open Python course on statistical and computational analysis of high-dimensional electrophysiology data · _Bonn, Germany_
+- **[Intro to Neural Spike Analysis in Python](https://learn.ibots-bonn.de/docs/spike_analysis/)** — Hands-on Python course for visualizing, simulating, sorting and statistically analyzing neural spike trains · _Bonn, Germany_
+- **[DartBrains](https://dartbrains.org/)** — Open Dartmouth course teaching human fMRI methods and analysis with Python · _Hanover, USA_ · [GitHub](https://github.com/ljchang/dartbrains)
+- **[NI-edu](https://github.com/lukassnoek/NI-edu)** — Open University of Amsterdam course materials for fMRI analysis, decoding and representational similarity analysis · _Amsterdam, Netherlands_ · [GitHub](https://github.com/lukassnoek/NI-edu)
+- **[Practice and Theory of Brain Imaging](https://textbook.nipraxis.org/intro.html)** — Hands-on open course teaching reproducible fMRI data analysis with Python and git
+- **[Whole-Brain Modelling](https://training.incf.org/course/whole-brain-modelling)** — INCF course introducing neural population models and simulation of whole-brain activity from connectivity · _Toronto, Canada_
+- **[Neuroimaging Connectomics](https://training.incf.org/course/neuroimaging-connectomics)** — INCF course on computing and analyzing brain connectomes from fMRI and diffusion MRI · _Toronto, Canada_
+- **[Essentials of Neuroscience with MATLAB](https://training.incf.org/collection/essentials-neuroscience-matlab)** — INCF MATLAB course collection for processing, analyzing and visualizing neuroscience datasets
+- **[Computational Cognitive Neuroscience (Edinburgh)](https://opencourse.inf.ed.ac.uk/ccn)** — University of Edinburgh open course on computational models of perception, learning, decision-making and mental illness · _Edinburgh, UK_
+- **[Computational Psychiatry Course](https://translationalneuromodeling.org/cpc/)** — University of Zurich and ETH Zurich course teaching computational modeling methods for psychiatry and neuroscience · _Zurich, Switzerland_ · [GitHub](https://github.com/computational-psychiatry-course)
+- **[Principles of fMRI 1](https://www.coursera.org/learn/functional-mri)** — Coursera course covering fMRI design, acquisition, preprocessing and general linear models · _Baltimore, USA_
+- **[Principles of fMRI 2](https://www.coursera.org/learn/functional-mri-2)** — Coursera course covering statistical analysis, connectivity and multivoxel pattern analysis of fMRI data · _Baltimore, USA_
+- **[Introduction to Neurohacking in R](https://www.coursera.org/learn/neurohacking)** — Coursera course on manipulating, processing and analyzing structural MRI data in R · _Baltimore, USA_
+- **[EEG and MEG Analysis with MNE](https://learn.ibots-bonn.de/docs/mne/)** — Hands-on Python course for EEG and MEG preprocessing, time-frequency analysis, connectivity and neural encoding models · _Bonn, Germany_
 
 ### Learning Resources
 

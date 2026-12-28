@@ -527,7 +527,27 @@
         "neuroscience-tutorials",
         "understanding-the-brain",
         "neurohackademy",
-        "neuromatch-academy"
+        "neuromatch-academy",
+        "introduction-to-neural-computation",
+        "introduction-to-computational-neuroscience-mit",
+        "nptel-computational-neuroscience",
+        "cajal-course-computational-neuroscience",
+        "neuroscience-for-machine-learners",
+        "machine-learning-for-neuroscience",
+        "advanced-neural-data-analysis",
+        "intro-neural-spike-analysis-python",
+        "dartbrains",
+        "ni-edu",
+        "practice-and-theory-of-brain-imaging",
+        "whole-brain-modelling",
+        "neuroimaging-connectomics",
+        "essentials-neuroscience-matlab",
+        "computational-cognitive-neuroscience-edinburgh",
+        "computational-psychiatry-course",
+        "principles-of-fmri-1",
+        "principles-of-fmri-2",
+        "introduction-to-neurohacking-r",
+        "eeg-meg-analysis-mne"
       ]
     },
     {
