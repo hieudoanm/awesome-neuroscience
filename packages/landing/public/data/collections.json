@@ -551,6 +551,37 @@
       ]
     },
     {
+      "slug": "neuroscience-video-channels",
+      "title": "Neuroscience Video Channels",
+      "description": "YouTube channels and video lecture series covering neuroscience, brain health, neuroanatomy, computation and brain-inspired AI.",
+      "ids": [
+        "bings-brain",
+        "huberman-lab",
+        "neuroscientifically-challenged",
+        "neuro-transmissions",
+        "braincraft",
+        "brain-inspired",
+        "brainfacts-org",
+        "soton-brain-hub",
+        "cellular-mechanisms-of-brain-function",
+        "neuroscience-online",
+        "neuromatch-academy",
+        "mitcbmm",
+        "neural-reckoning",
+        "open-neuromorphic",
+        "allen-institute",
+        "brain-science-podcast",
+        "brain-matters",
+        "sense-of-mind",
+        "the-transmitter",
+        "world-wide-neuro",
+        "kavli-institute-for-systems-neuroscience",
+        "incf",
+        "cosyne",
+        "cognitive-neuroscience-compendium"
+      ]
+    },
+    {
       "slug": "neuromodulation",
       "title": "Neuromodulation",
       "description": "Companies developing implantable and non-invasive devices that stimulate or modulate neural activity.",

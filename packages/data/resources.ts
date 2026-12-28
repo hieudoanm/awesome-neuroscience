@@ -100,6 +100,7 @@ export const deriveType = (category: string, subcategory: string): string => {
     case 'Education':
       if (subcategory === 'Community') return 'Community';
       if (subcategory === 'Program Directories') return 'Directory';
+      if (subcategory === 'Video Channels') return 'Video Channel';
       if (subcategory.includes('Program')) return 'Program';
       return 'Course';
     case 'Journals & Societies':

@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-![resources](https://img.shields.io/badge/resources-530-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
+![resources](https://img.shields.io/badge/resources-550-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hieudoanm/awesome-neuroscience/blob/master/LICENSE) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience) [![CI](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/awesome-neuroscience/actions/workflows/ci.yaml)
 
 ![Awesome Neuroscience — an open knowledge directory for neuroscience](assets/banner.svg)
 
@@ -20,7 +20,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                 |              |                |                |
 | --------------- | ------------ | -------------- | -------------- |
-| **530** resources | **13** categories | **17** types | **24** countries |
+| **550** resources | **13** categories | **18** types | **25** countries |
 
 ## Explore categories
 
@@ -30,7 +30,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | [Biotech](#biotech) | 21 |
 | [Books & Papers](#books--papers) | 70 |
 | [Data & Repositories](#data--repositories) | 29 |
-| [Education](#education) | 108 |
+| [Education](#education) | 128 |
 | [Journals & Societies](#journals--societies) | 28 |
 | [Neuroethics / Policy](#neuroethics--policy) | 4 |
 | [Neuroimaging](#neuroimaging) | 12 |
@@ -65,6 +65,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 - **[Neuroscience Master's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-masters-programs)** — Taught and research master's programmes in neuroscience and cognitive science.
 - **[Neuroscience Bachelor's Programs](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-bachelors-programs)** — Undergraduate degrees and concentrations in neuroscience, neurobiology and neural computation.
 - **[Neuroscience Courses & Textbooks](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-courses)** — Online courses, lecture series and textbooks for learning neuroscience at every level.
+- **[Neuroscience Video Channels](https://hieudoanm.github.io/awesome-neuroscience/collections/neuroscience-video-channels)** — YouTube channels and video lecture series covering neuroscience, brain health, neuroanatomy, computation and brain-inspired AI.
 - **[Neuromodulation](https://hieudoanm.github.io/awesome-neuroscience/collections/neuromodulation)** — Companies developing implantable and non-invasive devices that stimulate or modulate neural activity.
 - **[Consumer EEG & Wearables](https://hieudoanm.github.io/awesome-neuroscience/collections/consumer-eeg-wearables)** — Headbands, earbuds and wearable devices that measure brain activity for consumers and prosumers.
 - **[Neuropharmaceuticals](https://hieudoanm.github.io/awesome-neuroscience/collections/neuropharmaceuticals)** — Companies developing drugs for neurological and psychiatric conditions.
@@ -301,7 +302,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 ### Courses & Programs
 
 - **[NeuroHackademy](https://neurohackademy.org/)** — Two-week neuroimaging and data science summer course at the University of Washington, also held online with a hackathon second week · _Seattle, USA_ · [GitHub](https://github.com/neurohackademy)
-- **[Neuromatch Academy](https://neuromatch.io/)** — Free virtual summer courses in computational neuroscience, deep learning and AI for science, with open curriculum on GitHub · _Beaverton, USA_ · [GitHub](https://github.com/NeuromatchAcademy)
+- **[Neuromatch Academy](https://neuromatch.io/)** — Free virtual summer courses in computational neuroscience, deep learning and AI for science, with open curriculum on GitHub · _Beaverton, USA_ · [GitHub](https://github.com/NeuromatchAcademy) · [YouTube](https://www.youtube.com/@neuromatchacademy)
 
 ### Master's Programs
 
@@ -374,7 +375,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 - **[Neuronal Dynamics](https://neuronaldynamics.epfl.ch)** — Open-access EPFL textbook on computational and theoretical neuroscience · _Lausanne, Switzerland_
 - **[Neuronal Dynamics](https://www.edx.org/learn/neuroscience/ecole-polytechnique-federale-de-lausanne-neuronal-dynamics)** — EPFL edX course introducing theoretical and computational neuroscience via single-neuron models · _Lausanne, Switzerland_
 - **[Neuroscience and Neuroimaging](https://www.coursera.org/specializations/computational-neuroscience)** — Johns Hopkins Coursera specialization: neuroanatomy, neuroimaging principles, fMRI and neurohacking in R · _Baltimore, USA_
-- **[Neuroscience Online](https://neuroscienceonline.org)** — Open-access electronic textbook and interactive courseware in neuroscience · _Houston, USA_
+- **[Neuroscience Online](https://neuroscienceonline.org)** — Open-access electronic textbook and interactive courseware in neuroscience · _Houston, USA_ · [YouTube](https://www.youtube.com/channel/UCY7GiWDPV-JrrrUt-eVOyow)
 - **[neuroscience_tutorials](https://github.com/wmvanvliet/neuroscience_tutorials)** — Python/Jupyter tutorials for neuroscience students (EEG, ERP, RSA, BCI) · _Davis, USA_ · [GitHub](https://github.com/wmvanvliet/neuroscience_tutorials)
 - **[Understanding the Brain](https://www.coursera.org/learn/neurobiology)** — University of Chicago Coursera course on neurobiology of everyday life: sensation, action and neurological disorders · _Chicago, USA_
 - **[Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/)** — MIT OpenCourseWare course introducing quantitative models of neurons, networks, inference and neural data analysis · _Cambridge, USA_
@@ -402,6 +403,29 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 
 - **[shenmeyisi.me](https://shenmeyisi.me/)** — Public-facing explainers on déjà vu, memory, sleep science and epilepsy auras
 
+### Video Channels
+
+- **[Bing Wen Brunton](https://www.youtube.com/@bingsbrain)** — University of Washington professor Bing Brunton's video lectures on neuroscience, data science, dynamical systems and scientific visualization · _Seattle, USA_ · [YouTube](https://www.youtube.com/@bingsbrain)
+- **[Huberman Lab](https://www.youtube.com/@hubermanlab)** — Long-form video podcast episodes from Stanford neuroscientist Andrew Huberman on brain function, behavior and health · _Stanford, USA_ · [YouTube](https://www.youtube.com/@hubermanlab)
+- **[Neuroscientifically Challenged](https://www.youtube.com/@neurochallenged)** — Short accessible neuroscience explainers and deeper dives by Penn State professor Marc Dingman · _University Park, USA_ · [YouTube](https://www.youtube.com/@neurochallenged)
+- **[Neuro Transmissions](https://www.youtube.com/@neurotransmissions)** — Accessible neuroscience and psychology videos hosted by neuroscientist Alie Astrocyte and therapist Micah · _San Diego, USA_ · [YouTube](https://www.youtube.com/@neurotransmissions)
+- **[BrainCraft](https://www.youtube.com/@braincraft)** — Animated videos by Vanessa Hill connecting neuroscience, psychology, sleep research and everyday behavior · [YouTube](https://www.youtube.com/@braincraft)
+- **[BrainFacts.org](https://www.youtube.com/@BrainFactsorg)** — Public neuroscience education videos produced with the Society for Neuroscience and leading brain researchers · _Washington, USA_ · [YouTube](https://www.youtube.com/@BrainFactsorg)
+- **[Soton Brain Hub](https://www.youtube.com/channel/UC-_JaCxgqtv-4ugFhpPYkZg)** — University of Southampton videos on neuroanatomy, neurophysiology, clinical skills and neurological disease · _Southampton, UK_ · [YouTube](https://www.youtube.com/channel/UC-_JaCxgqtv-4ugFhpPYkZg)
+- **[MITCBMM](https://www.youtube.com/@MITCBMM)** — MIT Center for Brains, Minds and Machines lectures on intelligence, computation, neuroscience and AI · _Cambridge, USA_ · [YouTube](https://www.youtube.com/@MITCBMM)
+- **[Neural Reckoning](https://www.youtube.com/@neuralreckoning)** — Computational neuroscience talks and lectures from Imperial College London's Neural Reckoning group · _London, UK_ · [YouTube](https://www.youtube.com/@neuralreckoning)
+- **[Open Neuromorphic](https://www.youtube.com/@openneuromorphic)** — Workshops and talks on neuromorphic computing, spiking neural networks and brain-inspired hardware · [YouTube](https://www.youtube.com/@openneuromorphic)
+- **[Cellular Mechanisms of Brain Function](https://www.youtube.com/channel/UCmB_Ytx1-QmOE52Ch5QjFIA)** — EPFL video lectures linking cellular and synaptic mechanisms to neuronal circuits and behavior · _Lausanne, Switzerland_ · [YouTube](https://www.youtube.com/channel/UCmB_Ytx1-QmOE52Ch5QjFIA)
+- **[Brain Inspired](https://www.youtube.com/channel/UCZCA4LUirmPL61KHeUC0YRQ)** — Long-form interviews with neuroscientists and AI researchers on intelligence, brain dynamics and computation · [YouTube](https://www.youtube.com/channel/UCZCA4LUirmPL61KHeUC0YRQ)
+- **[Brain Science Podcast with Ginger Campbell](https://www.youtube.com/c/BrainSciencePodcast)** — Long-running interviews and book discussions with leading neuroscientists, hosted by physician Ginger Campbell · _USA_ · [YouTube](https://www.youtube.com/c/BrainSciencePodcast)
+- **[Brain Matters](https://www.youtube.com/channel/UCXm-dlQiyj7tF4ob8QIxMgw)** — Archived podcast conversations with neuroscientists about their research, careers and brain science · _Austin, USA_ · [YouTube](https://www.youtube.com/channel/UCXm-dlQiyj7tF4ob8QIxMgw)
+- **[Sense of Mind](https://www.youtube.com/@senseofmindshow)** — Evidence-informed videos on neuroscience, psychology, consciousness, attention, mental health and human flourishing · _USA_ · [YouTube](https://www.youtube.com/@senseofmindshow)
+- **[The Transmitter](https://www.youtube.com/@The_Transmitter/)** — Neuroscience news, research explainers and scientist perspectives from the nonprofit publication The Transmitter · _New York, USA_ · [YouTube](https://www.youtube.com/@The_Transmitter/)
+- **[World Wide Neuro](https://www.youtube.com/@WorldWideNeuro)** — Open-science virtual seminar recordings spanning systems, computational and theoretical neuroscience · [YouTube](https://www.youtube.com/@WorldWideNeuro)
+- **[Kavli Institute for Systems Neuroscience](https://www.youtube.com/c/KavliInstituteforSystemsNeuroscience)** — Lectures and public videos from NTNU's Kavli Institute on systems neuroscience, neural data and grid cells · _Trondheim, Norway_ · [YouTube](https://www.youtube.com/c/KavliInstituteforSystemsNeuroscience)
+- **[INCF](https://www.youtube.com/INCForg)** — Training videos, seminars and neuroinformatics congress recordings on open, FAIR and reproducible neuroscience · _Stockholm, Sweden_ · [YouTube](https://www.youtube.com/INCForg)
+- **[Cognitive Neuroscience Compendium](https://www.youtube.com/channel/UCF44YYwYYn1CUAcLuk-rhZA)** — Narrated expert videos on cognitive neuroscience methods, memory, consciousness, language and cognitive control · _Madison, USA_ · [YouTube](https://www.youtube.com/channel/UCF44YYwYYn1CUAcLuk-rhZA)
+
 ## Journals & Societies
 
 ### Journals
@@ -428,7 +452,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 
 - **[American Academy of Neurology](https://www.aan.com/)** — Largest US professional organization for neurologists and neuroscience professionals · _Chicago, USA_
 - **[Cognitive Neuroscience Society](https://www.cogneurosociety.org/)** — Society for research on the neural basis of cognition, publisher of Cognitive, Affective and Behavioral Neuroscience · _San Diego, USA_
-- **[COSYNE](https://www.cosyne.org/)** — Computational and Systems Neuroscience conference — the central community meeting · _Global, Worldwide_
+- **[COSYNE](https://www.cosyne.org/)** — Computational and Systems Neuroscience conference — the central community meeting · _Global, Worldwide_ · [YouTube](https://www.youtube.com/@cosynetalks)
 - **[European Academy of Neurology](https://www.ean.org/)** — Pan-European professional society for neurology and clinical neuroscience · _Vienna, Austria_
 - **[Federation of European Neuroscience Societies](https://www.fens.org/)** — Umbrella organization coordinating neuroscience societies across Europe · _Brussels, Belgium_
 - **[IEEE Engineering in Medicine and Biology Society](https://www.embs.org/)** — World's largest biomedical engineering society with neurotechnology focus groups · _Piscataway, USA_
@@ -543,7 +567,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. The [w
 
 ### Institutes & Centers
 
-- **[Allen Institute](https://alleninstitute.org/)** — Independent research institute advancing brain science through open data, tools and collaboration · _Seattle, USA_
+- **[Allen Institute](https://alleninstitute.org/)** — Independent research institute advancing brain science through open data, tools and collaboration · _Seattle, USA_ · [YouTube](https://www.youtube.com/user/AllenInstitute)
 - **[Champalimaud Foundation](https://fchampalimaud.org/)** — Lisbon research centre combining neuroscience, immunology, oncology and engineering in one open campus · _Lisbon, Portugal_
 - **[Francis Crick Institute](https://www.crick.ac.uk/)** — UK biomedical research institute with major programmes in neuroscience, cancer and infection · _London, UK_
 - **[Gatsby Computational Neuroscience Unit](https://www.gatsby.ucl.ac.uk/)** — UCL unit dedicated to theoretical and computational neuroscience · _London, UK_

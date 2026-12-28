@@ -96,6 +96,7 @@ describe('deriveType', () => {
     );
     assert.equal(deriveType('Books & Papers', 'Books'), 'Book');
     assert.equal(deriveType('Books & Papers', 'Research Papers'), 'Paper');
+    assert.equal(deriveType('Education', 'Video Channels'), 'Video Channel');
     assert.equal(deriveType('BCI', 'Non-Invasive'), 'Company');
   });
 });
