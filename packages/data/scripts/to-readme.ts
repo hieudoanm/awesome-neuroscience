@@ -217,7 +217,7 @@ const markdown = `# Awesome Neuroscience [![Awesome](https://awesome.re/badge.sv
 
 ${badge('resources', String(items.length), '2dd4bf')} ${badge('categories', String(categories.length), '7c6cf0')} [![Contributors](https://img.shields.io/github/contributors/${REPO.replace('https://github.com/', '')})](${REPO}/graphs/contributors) [![Stars](https://img.shields.io/github/stars/${REPO.replace('https://github.com/', '')}?style=flat)](${REPO})
 
-![Awesome Neuroscience — a structured neuroscience database](assets/banner.svg)
+![Awesome Neuroscience — a structured neuroscience database](assets/branding/svg/og.svg)
 
 A structured, machine-readable database of the neuroscience ecosystem.
 
