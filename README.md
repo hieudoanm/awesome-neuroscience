@@ -1,6 +1,6 @@
 # Awesome Neuroscience [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![resources](https://img.shields.io/badge/resources-560-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience)
+![resources](https://img.shields.io/badge/resources-561-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience)
 
 ![Awesome Neuroscience — a structured neuroscience database](assets/banner.svg)
 
@@ -44,7 +44,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 
 |                   |                   |              |                  |
 | ----------------- | ----------------- | ------------ | ---------------- |
-| **560** resources | **13** categories | **18** types | **25** countries |
+| **561** resources | **13** categories | **18** types | **26** countries |
 
 ## Explore categories
 
@@ -54,7 +54,7 @@ The catalogue is maintained as structured data — one row per resource in `pack
 | Biotech                |        21 |
 | Books & Papers         |        70 |
 | Data & Repositories    |        29 |
-| Education              |       138 |
+| Education              |       139 |
 | Journals & Societies   |        28 |
 | Neuroethics / Policy   |         4 |
 | Neuroimaging           |        12 |
@@ -436,6 +436,7 @@ The full catalogue below is generated from `packages/data/resources.csv`. Parent
 ### Learning Resources
 
 - [shenmeyisi.me](https://shenmeyisi.me/) - Public-facing explainers on déjà vu, memory, sleep science and epilepsy auras.
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Browser-private PHQ-9, GAD-7, MDQ, PQ-B, ICHD-3 migraine and sleep tools plus dementia, migraine and brain-health quizzes (educational reference, Zero-PHI). · _Ho Chi Minh City, Vietnam_ · (access:free · license:CC-BY-4.0) · [GitHub](https://github.com/healthvietnam/healthvietnam.com).
 
 ### Video Channels
 

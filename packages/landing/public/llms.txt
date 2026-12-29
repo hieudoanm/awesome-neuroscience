@@ -1,6 +1,6 @@
 # Awesome Neuroscience
 
-> A structured, machine-readable database of the neuroscience ecosystem — tools, datasets, research, institutions and education with stable identifiers, taxonomy and evidence-based decision metadata. 560 resources in 13 categories, maintained as open data.
+> A structured, machine-readable database of the neuroscience ecosystem — tools, datasets, research, institutions and education with stable identifiers, taxonomy and evidence-based decision metadata. 561 resources in 13 categories, maintained as open data.
 
 - Repository: https://github.com/hieudoanm/awesome-neuroscience
 - Site: https://hieudoanm.github.io/awesome-neuroscience/
