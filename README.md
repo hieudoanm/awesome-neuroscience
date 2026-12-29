@@ -2,7 +2,7 @@
 
 ![resources](https://img.shields.io/badge/resources-560-2dd4bf) ![categories](https://img.shields.io/badge/categories-13-7c6cf0) [![Contributors](https://img.shields.io/github/contributors/hieudoanm/awesome-neuroscience)](https://github.com/hieudoanm/awesome-neuroscience/graphs/contributors) [![Stars](https://img.shields.io/github/stars/hieudoanm/awesome-neuroscience?style=flat)](https://github.com/hieudoanm/awesome-neuroscience)
 
-![Awesome Neuroscience — a structured neuroscience database](assets/banner.svg)
+![Awesome Neuroscience — a structured neuroscience database](assets/branding/svg/og.svg)
 
 A structured, machine-readable database of the neuroscience ecosystem.
 
